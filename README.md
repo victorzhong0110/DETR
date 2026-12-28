@@ -1,3 +1,21 @@
+# DETR 本科研究项目
+
+本项目研究目标尺度、可用细节与检测性能的关系。多尺度特征融合是一项[待验证假设](experiments/plans/fusion-hypothesis.json)。实验需要回答增加细节在什么条件下有用、能否稳定优化，以及性能收益能否抵消成本。
+
+**每次实验必须入库，包括失败、中断、无提升和负结果。**
+
+[实验库](experiments/runs/) · [数据库查询与运行规范](experiments/README.md) · [首批记录与代码来源](experiments/BOOTSTRAP.md) · [协作要求](AGENTS.md)
+
+```bash
+python3 ledger.py query
+python3 ledger.py verify
+python3 ledger.py index
+```
+
+训练、评估和独立分析统一通过记录器执行。原始代码历史见[未修改的源码快照](https://github.com/victorzhong0110/DETR/tree/4a36a52f87db2bcaa4b291dbcd57a39de07973b3)。下方为保留的上游说明，论文数值属于原作者。上游示例中的训练和评估命令需遵守本项目记录规范，输出目录由记录器分配。
+
+---
+
 **DE⫶TR**: End-to-End Object Detection with Transformers
 ========
 

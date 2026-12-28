@@ -1,0 +1,67 @@
+{
+  "7eef581ac75dda5bdd1dd1403bf6b52e51fda1fc": {
+    "github": "4a36a52f87db2bcaa4b291dbcd57a39de07973b3",
+    "tree": "01eb12b735ff1a26c29eee14434ed5dfe66d943a",
+    "local_commit": "tree 01eb12b735ff1a26c29eee14434ed5dfe66d943a\nauthor Codex <codex@openai.com> 1798423992 -0800\ncommitter Codex <codex@openai.com> 1798423992 -0800\n\nImport exact DETR tree 29901c5 from provided archive\n"
+  },
+  "85b2206ca300322f61a653a40a9d662365d48c60": {
+    "github": "8e26960920f83fa676c391d0b0bc02be168d0a96",
+    "tree": "9626cf5e8d5e42b24816e92b4391d97a89122213",
+    "local_commit": "tree 9626cf5e8d5e42b24816e92b4391d97a89122213\nparent 7eef581ac75dda5bdd1dd1403bf6b52e51fda1fc\nauthor Codex <codex@openai.com> 1798424180 -0800\ncommitter Codex <codex@openai.com> 1798424180 -0800\n\nAdd append-only experiment ledger and instrument DETR training and evaluation\n"
+  },
+  "61c7c6a9f38f9be4d67fe1c59aa6e959110e79f5": {
+    "github": "7295ca1674b9ca711d692a3a9aee71e0925c9307",
+    "tree": "3efbc4d91636b2d50677ec2c2ab40f4b1d48f25a",
+    "local_commit": "tree 3efbc4d91636b2d50677ec2c2ab40f4b1d48f25a\nparent 85b2206ca300322f61a653a40a9d662365d48c60\nauthor Codex <codex@openai.com> 1798424203 -0800\ncommitter Codex <codex@openai.com> 1798424203 -0800\n\nRegister 20261228T021643Z-7ccf07eba60e before execution\n"
+  },
+  "243ce46567eaac14fb66b31a57e973c3779d17ad": {
+    "github": "6c213a84e2f3c6cdbf4232affb1e46a939e6875c",
+    "tree": "32d69b71a5a4af1ff027577d17f84ddf332a838b",
+    "local_commit": "tree 32d69b71a5a4af1ff027577d17f84ddf332a838b\nparent 61c7c6a9f38f9be4d67fe1c59aa6e959110e79f5\nauthor Codex <codex@openai.com> 1798424208 -0800\ncommitter Codex <codex@openai.com> 1798424208 -0800\n\nSeal 20261228T021643Z-7ccf07eba60e (completed)\n"
+  },
+  "ab781b34fd57dbc2d894433a5f9a59594fb4c2ab": {
+    "github": "da7f38ba60fb0aa991323eae2389ddbad847812c",
+    "tree": "335fcc8fe961f951c97a570d67640a3ba647546c",
+    "local_commit": "tree 335fcc8fe961f951c97a570d67640a3ba647546c\nparent 243ce46567eaac14fb66b31a57e973c3779d17ad\nauthor Codex <codex@openai.com> 1798424222 -0800\ncommitter Codex <codex@openai.com> 1798424222 -0800\n\nAnnotate 20261228T021643Z-7ccf07eba60e (engineering)\n"
+  },
+  "eeec2be70666d248ac10e0a9b187ba7d60ca2c8d": {
+    "github": "08f0bd073c2779ad7c955bfceb32cec344aa06f4",
+    "tree": "a9bac3892e0df18b023d41bb35209a227d6beca6",
+    "local_commit": "tree a9bac3892e0df18b023d41bb35209a227d6beca6\nparent ab781b34fd57dbc2d894433a5f9a59594fb4c2ab\nauthor Codex <codex@openai.com> 1798424307 -0800\ncommitter Codex <codex@openai.com> 1798424307 -0800\n\nVerify append-only history, support confirmed sync, and test failures and LFS recovery\n"
+  },
+  "a5b6067f5263ef9ba92fa3ddad5447e96b61fec1": {
+    "github": "e946dd83866a48e5b3fd6dc594b53fe923c2c5ad",
+    "tree": "b4b1d35075ae5dc6f62805f5aee186525e1af909",
+    "local_commit": "tree b4b1d35075ae5dc6f62805f5aee186525e1af909\nparent eeec2be70666d248ac10e0a9b187ba7d60ca2c8d\nauthor Codex <codex@openai.com> 1798424312 -0800\ncommitter Codex <codex@openai.com> 1798424312 -0800\n\nRegister 20261228T021832Z-9939a9ad4811 before execution\n"
+  },
+  "680ee2794eaa574a3c24d74e282f0a39c88f4361": {
+    "github": "868d2c34436ce3aab268a83b99f766af6c02011e",
+    "tree": "abcb121cc10e58f2bb928d42d29436b7c1e64ba0",
+    "local_commit": "tree abcb121cc10e58f2bb928d42d29436b7c1e64ba0\nparent a5b6067f5263ef9ba92fa3ddad5447e96b61fec1\nauthor Codex <codex@openai.com> 1798424319 -0800\ncommitter Codex <codex@openai.com> 1798424319 -0800\n\nSeal 20261228T021832Z-9939a9ad4811 (completed)\n"
+  },
+  "e92af35e7054c664e796ba948c00faac72a9b9cb": {
+    "github": "4b3ee57e0926553a3cdc4bf0d9acd2d0470d77e7",
+    "tree": "890da2f3187babd792b56c97cd0c9959e4678aa0",
+    "local_commit": "tree 890da2f3187babd792b56c97cd0c9959e4678aa0\nparent 680ee2794eaa574a3c24d74e282f0a39c88f4361\nauthor Codex <codex@openai.com> 1798424323 -0800\ncommitter Codex <codex@openai.com> 1798424323 -0800\n\nAnnotate 20261228T021832Z-9939a9ad4811 (engineering)\n"
+  },
+  "a5fc69c10a2e4498cf168eba4a30291acad54d34": {
+    "github": "e7458d6b266aa11717a7758968512a1d42a76b94",
+    "tree": "416f09e386d969a5c79bb0d4dbfd9b38dd943e52",
+    "local_commit": "tree 416f09e386d969a5c79bb0d4dbfd9b38dd943e52\nparent e92af35e7054c664e796ba948c00faac72a9b9cb\nauthor Codex <codex@openai.com> 1798424332 -0800\ncommitter Codex <codex@openai.com> 1798424332 -0800\n\nRegister the local DETR dependency probe specification\n"
+  },
+  "97733ec8fb3b635130d24246424e561a39c383cc": {
+    "github": "d8a07bd49ebcda1df98a198d0ccef4b0af7aa46a",
+    "tree": "7fd2b17d529d018781936a28aeb39b86f24d0f47",
+    "local_commit": "tree 7fd2b17d529d018781936a28aeb39b86f24d0f47\nparent a5fc69c10a2e4498cf168eba4a30291acad54d34\nauthor Codex <codex@openai.com> 1798424332 -0800\ncommitter Codex <codex@openai.com> 1798424332 -0800\n\nRegister 20261228T021852Z-8b7530e003da before execution\n"
+  },
+  "d6dea6df4bfca3d745b90c296a300aa54fe65f41": {
+    "github": "1d408cb0cceea45776477738c021ab709f2a8f82",
+    "tree": "eb11cf492e6fa463faad7151e583fbc0c42e1686",
+    "local_commit": "tree eb11cf492e6fa463faad7151e583fbc0c42e1686\nparent 97733ec8fb3b635130d24246424e561a39c383cc\nauthor Codex <codex@openai.com> 1798424332 -0800\ncommitter Codex <codex@openai.com> 1798424332 -0800\n\nSeal 20261228T021852Z-8b7530e003da (failed)\n"
+  },
+  "3cd8e68e73ddb125568e6655eaa649ddfb5ffdbc": {
+    "github": "236b1948e9501b0ea805cc66f6bf301e18101428",
+    "tree": "0cf6db377e2a128aa960a414677c931791ecd4fb",
+    "local_commit": "tree 0cf6db377e2a128aa960a414677c931791ecd4fb\nparent d6dea6df4bfca3d745b90c296a300aa54fe65f41\nauthor Codex <codex@openai.com> 1798424339 -0800\ncommitter Codex <codex@openai.com> 1798424339 -0800\n\nAnnotate 20261228T021852Z-8b7530e003da (engineering)\n"
+  }
+}
