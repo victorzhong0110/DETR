@@ -448,12 +448,14 @@
     ],
     "new_topics": [
       "single input resolution (A1)",
-      "on-demand local zoom (A2)",
       "train-test resolution consistency (A3)",
       "shallow high-res detail net gain (A4)",
       "learnable fusion weights (A5)",
-      "token/location importance estimation (A6)",
       "NMS & evaluation protocol (A11)"
+    ],
+    "partial_overlaps": [
+      "A2 on-demand local zoom vs PR#2 item 9 (where to sample next)",
+      "A6 token/location importance vs PR#2 items 7-9 (query count, set scoring, where to look)"
     ]
   }
 }
