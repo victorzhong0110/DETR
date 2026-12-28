@@ -1,6 +1,6 @@
 # DETR 文献清单全文 PDF（176 条）
 
-更新：2026-12-28 · 已下载 168 / 176 · 待补 8
+更新：2026-12-28 · 已下载 176 / 176 · 待补 0
 
 对应清单：[DETR-bibliography.md](../DETR-bibliography.md)。文件按清单编号命名（`<编号>.pdf`），每条对应一篇论文。`source_url` 为本次下载实际使用的地址；`manifest.json` 记录字节数、页数与 SHA-256。
 
@@ -8,16 +8,7 @@ PDF 版权归原作者与出版方所有，仅用于个人学习与研究；仓�
 
 ## 待补（需学校图书馆）
 
-|编号|题名|出处|链接|原因|
-|---|---|---|---|---|
-|R01|Stimulus type, level of categorization, and spatial-frequencies utilization: implications for perceptual categorization hierarchies|JEP: HPP|https://pubmed.ncbi.nlm.nih.gov/19653764/|图书馆 aTrust 代理登录失效/接口 400（2026-12-28 11:10 复查）|
-|R03|How many pixels make an image?|Visual Neuroscience|https://pubmed.ncbi.nlm.nih.gov/19216820/|图书馆 aTrust 代理登录失效/接口 400（2026-12-28 11:10 复查）|
-|R04|Atoms of recognition in human and computer vision|PNAS|https://pubmed.ncbi.nlm.nih.gov/26884200/|图书馆 aTrust 代理登录失效/接口 400（2026-12-28 11:10 复查）|
-|R05|Optimal eye movement strategies in visual search|Nature|https://pubmed.ncbi.nlm.nih.gov/15772663/|图书馆 aTrust 代理登录失效/接口 400（2026-12-28 11:10 复查）|
-|R22|TS-DETR: Multi-scale DETR for traffic sign detection and recognition|Pattern Recognition Letters|https://doi.org/10.1016/j.patrec.2025.01.027|图书馆 aTrust 代理登录失效/接口 400（2026-12-28 11:10 复查）|
-|R28|Selective region enlargement network for fast object detection in high resolution images|Neurocomputing|https://doi.org/10.1016/j.neucom.2021.08.015|图书馆 aTrust 代理登录失效/接口 400（2026-12-28 11:10 复查）|
-|R51|Adaptive DETR: A framework with dynamic sampling points and feature-guided adaptive attention updates|CVIU|https://doi.org/10.1016/j.cviu.2025.104481|图书馆 aTrust 代理登录失效/接口 400（2026-12-28 11:10 复查）|
-|R52|DG-DETR: Density-guided dynamic query detection transformer for efficient tiny object detection|Image and Vision Computing|https://doi.org/10.1016/j.imavis.2026.106190|图书馆 aTrust 代理登录失效/接口 400（2026-12-28 11:10 复查）|
+无。
 
 ## 全部条目
 
@@ -143,11 +134,11 @@ PDF 版权归原作者与出版方所有，仅用于个人学习与研究；仓�
 |S28|† NeurIPS 2021|DynamicViT: Efficient Vision Transformers with Dynamic Token Sparsification|Yongming Rao|[S28.pdf](S28.pdf)|arXiv|
 |S29|† ICML 2017|On Calibration of Modern Neural Networks|Chuan Guo|[S29.pdf](S29.pdf)|arXiv|
 |S30|† NeurIPS 2020|Gradient Surgery for Multi-Task Learning|Tianhe Yu|[S30.pdf](S30.pdf)|arXiv|
-|R01|JEP: HPP|Stimulus type, level of categorization, and spatial-frequencies utilization: implications for perceptual categorization hierarchies|Harel & Bentin|— 待补|学校图书馆|
+|R01|JEP: HPP|Stimulus type, level of categorization, and spatial-frequencies utilization: implications for perceptual categorization hierarchies|Harel & Bentin|[R01.pdf](R01.pdf)|PMC（作者稿）|
 |R02|Frontiers in Psychology|Object Categorization in Finer Levels Relies More on Higher Spatial Frequencies and Takes Longer|Ashtiani 等|[R02.pdf](R02.pdf)|Frontiers|
-|R03|Visual Neuroscience|How many pixels make an image?|Torralba|— 待补|学校图书馆|
-|R04|PNAS|Atoms of recognition in human and computer vision|Ullman 等|— 待补|学校图书馆|
-|R05|Nature|Optimal eye movement strategies in visual search|Najemnik & Geisler|— 待补|学校图书馆|
+|R03|Visual Neuroscience|How many pixels make an image?|Torralba|[R03.pdf](R03.pdf)|CiteSeerX（作者稿）|
+|R04|PNAS|Atoms of recognition in human and computer vision|Ullman 等|[R04.pdf](R04.pdf)|PNAS|
+|R05|Nature|Optimal eye movement strategies in visual search|Najemnik & Geisler|[R05.pdf](R05.pdf)|作者主页|
 |R06|NeurIPS|Dynamic Resolution Network|M. Zhu 等|[R06.pdf](R06.pdf)|arXiv|
 |R07|CVPR|Resolution Adaptive Networks for Efficient Inference|L. Yang 等|[R07.pdf](R07.pdf)|arXiv|
 |R08|arXiv|AdaScale: Towards Real-time Video Object Detection Using Adaptive Scaling|Chin 等|[R08.pdf](R08.pdf)|arXiv|
@@ -164,13 +155,13 @@ PDF 版权归原作者与出版方所有，仅用于个人学习与研究；仓�
 |R19|CVPR|Lite DETR: An Interleaved Multi-Scale Encoder for Efficient DETR|F. Li 等|[R19.pdf](R19.pdf)|arXiv|
 |R20|CVPR|DETRs Beat YOLOs on Real-time Object Detection|Zhao 等|[R20.pdf](R20.pdf)|arXiv|
 |R21|arXiv|Small Object Detection by DETR via Information Augmentation and Adaptive Feature Fusion|J. Huang & H. Wang|[R21.pdf](R21.pdf)|arXiv|
-|R22|Pattern Recognition Letters|TS-DETR: Multi-scale DETR for traffic sign detection and recognition|Cui、Han、Guo|— 待补|学校图书馆|
+|R22|Pattern Recognition Letters|TS-DETR: Multi-scale DETR for traffic sign detection and recognition|Cui、Han、Guo|[R22.pdf](R22.pdf)|ScienceDirect（图书馆代理）|
 |R23|ICLR|Sparse DETR: Efficient End-to-End Object Detection with Learnable Sparsity|Roh 等|[R23.pdf](R23.pdf)|arXiv|
 |R24|ECCV|DQ-DETR: DETR with Dynamic Query for Tiny Object Detection|Y.-X. Huang 等|[R24.pdf](R24.pdf)|arXiv|
 |R25|CVPR|Dynamic Zoom-in Network for Fast Object Detection in Large Images|Gao 等|[R25.pdf](R25.pdf)|arXiv|
 |R26|ICCV|AutoFocus: Efficient Multi-Scale Inference|Najibi 等|[R26.pdf](R26.pdf)|CVF Open Access|
 |R27|WACV|Efficient Object Detection in Large Images using Deep Reinforcement Learning|Uzkent、Yeh、Ermon|[R27.pdf](R27.pdf)|arXiv|
-|R28|Neurocomputing|Selective region enlargement network for fast object detection in high resolution images|Leng、Liu、Gao|— 待补|学校图书馆|
+|R28|Neurocomputing|Selective region enlargement network for fast object detection in high resolution images|Leng、Liu、Gao|[R28.pdf](R28.pdf)|ScienceDirect（图书馆代理）|
 |R29|IEEE TMM|AdaZoom: Towards Scale-Aware Large Scene Object Detection|Xu、Li、Wang|[R29.pdf](R29.pdf)|学校图书馆（待补）|
 |R30|ICCV|FOVEA: Foveated Image Magnification for Autonomous Navigation|Thavamani 等|[R30.pdf](R30.pdf)|arXiv|
 |R31|CVPR|QueryDet: Cascaded Sparse Query for Accelerating High-Resolution Small Object Detection|C. Yang 等|[R31.pdf](R31.pdf)|arXiv|
@@ -193,8 +184,8 @@ PDF 版权归原作者与出版方所有，仅用于个人学习与研究；仓�
 |R48|CVPR|V*: Guided Visual Search as a Core Mechanism in Multimodal LLMs|Wu & Xie|[R48.pdf](R48.pdf)|arXiv|
 |R49|NeurIPS|Glance and Focus: a Dynamic Approach to Reducing Spatial Redundancy in Image Classification|Y. Wang 等|[R49.pdf](R49.pdf)|arXiv|
 |R50|arXiv|Dynamic Neural Networks: A Survey|Y. Han 等|[R50.pdf](R50.pdf)|arXiv|
-|R51|CVIU|Adaptive DETR: A framework with dynamic sampling points and feature-guided adaptive attention updates|B. Li 等|— 待补|学校图书馆|
-|R52|Image and Vision Computing|DG-DETR: Density-guided dynamic query detection transformer for efficient tiny object detection|S. Wang & W. Yang|— 待补|学校图书馆|
+|R51|CVIU|Adaptive DETR: A framework with dynamic sampling points and feature-guided adaptive attention updates|B. Li 等|[R51.pdf](R51.pdf)|ScienceDirect（图书馆代理）|
+|R52|Image and Vision Computing|DG-DETR: Density-guided dynamic query detection transformer for efficient tiny object detection|S. Wang & W. Yang|[R52.pdf](R52.pdf)|ScienceDirect（图书馆代理）|
 |R53|arXiv|Dynamic Query as Budgeting for Tiny Object Detection|Y. Zhang 等|[R53.pdf](R53.pdf)|arXiv|
 |R54|arXiv|Look Again, Then Trust: Question-Conditioned Zooming for Low-Resolution VLM Inference|Do、Nguyen、Truong|[R54.pdf](R54.pdf)|arXiv|
 |R55|CVPR|Multi-Scale Aligned Distillation for Low-Resolution Detection|Qi 等|[R55.pdf](R55.pdf)|CVF Open Access|
