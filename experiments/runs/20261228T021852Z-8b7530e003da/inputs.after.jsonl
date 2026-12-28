@@ -1,0 +1,2 @@
+{"bytes": 224, "file": "requirements.txt", "role": "dependencies", "sha256": "ec919d476f3335b36c01289d5ab4d0c935b91ce4572a73341292fb5275d5e0fd"}
+{"bytes": 12022, "file": "main.py", "role": "entrypoint", "sha256": "bc865870f9dca98a02d3752be4c72489a617b9ded447840c1be38d49c59d423b"}
