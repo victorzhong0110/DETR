@@ -1,0 +1,11 @@
+test_crash_recovery_and_exclusion (test_ledger.LedgerTest.test_crash_recovery_and_exclusion) ... ok
+test_direct_training_blocked_and_dirty_preflight (test_ledger.LedgerTest.test_direct_training_blocked_and_dirty_preflight) ... ok
+test_interrupted_and_missing_command (test_ledger.LedgerTest.test_interrupted_and_missing_command) ... ok
+test_large_binary_and_timestamp_order (test_ledger.LedgerTest.test_large_binary_and_timestamp_order) ... ok
+test_modified_inputs_and_tampering (test_ledger.LedgerTest.test_modified_inputs_and_tampering) ... ok
+test_raw_bytes_failure_review_parent_and_sql (test_ledger.LedgerTest.test_raw_bytes_failure_review_parent_and_sql) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 4.736s
+
+OK
