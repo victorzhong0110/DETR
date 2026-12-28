@@ -1,0 +1,18 @@
+{
+  "kind": "research",
+  "question": "冻结样本清单与获取数据",
+  "baseline": "COCO DETR-R50 frozen e632da11, non-DC5, eval FP32, 100 queries",
+  "change": "按预先划分取图，不允许按检测结果替换",
+  "metric": "哈希、大小、数量",
+  "decision_rule": "不完整则停止并另行登记重试",
+  "stop_rule": "一次固定清单。输入缺失、非有限、等价检查失败即停，保留记录。",
+  "seed": 42,
+  "dataset": "COCO 2017 bbox",
+  "split": "val2017 预定 SHA256 顺序。0–255 开发、1000–4999 留出。train2017 另用 detr-train-v1。",
+  "inputs": {
+    "source": "../data/train.json"
+  },
+  "external_weights": true,
+  "source": "https://dl.fbaipublicfiles.com/detr/detr-r50-e632da11.pth",
+  "parameters": {}
+}
