@@ -1,0 +1,459 @@
+{
+  "generated": "2026-12-28",
+  "title": "DETR 主流检测方法共同依赖的隐含假设：独立提取（第 2 轮）",
+  "round": "independent-2",
+  "language": "zh",
+  "corpus": {
+    "source": "Zotero collection 'DETR 文献 176 篇（全文 · 2026-12-28）'",
+    "papers": 176,
+    "chars": 10119207,
+    "pages": 2658,
+    "explicit_assume_hits": {
+      "assume/assumption": {
+        "papers": 45,
+        "occurrences": 90
+      },
+      "hypothes*/premise": {
+        "papers": 32,
+        "occurrences": 56
+      },
+      "popular_belief/common_practice": {
+        "papers": 31,
+        "occurrences": 40
+      }
+    }
+  },
+  "method": [
+    "Scan full-text corpus for explicit assumption language; because such language is rare, infer implicit premises from the default design choices at each pipeline stage.",
+    "Each assumption must: (i) be relied on by multiple mainstream methods, (ii) have >=2 in-corpus textual supports, (iii) have >=1 in-corpus boundary/counterexample, (iv) have a pre-declarable falsification test.",
+    "Independent of PR #2 (which read 36 papers); this round uses all 176 full texts and a resolution/fusion/supervision/evaluation pipeline lens."
+  ],
+  "counts": {
+    "assumptions": 12,
+    "layers": {
+      "observation": 3,
+      "representation": 3,
+      "supervision": 3,
+      "inference_eval_attribution": 3
+    }
+  },
+  "assumptions": [
+    {
+      "id": "A1",
+      "layer": "observation",
+      "title": "单一全局输入分辨率足够",
+      "statement": "一张图用一个全局输入分辨率（以及网络内部的特征分辨率）就足以承载所有目标所需的判别信息；分辨率是新方法可默认固定的给定条件。",
+      "relied_on_by": [
+        "R13",
+        "R17",
+        "R20",
+        "S20",
+        "R31",
+        "R18",
+        "S04"
+      ],
+      "evidence": [
+        "R13 (item 28) FPN: 'a feature pyramid that has rich semantics at all levels and is built quickly from a single input image scale.'",
+        "R31 (item 45) QueryDet: 'The most common and effective way to promote small object detection is to use high-resolution images or feature maps. However, both approaches induce costly computation since the computational cost grows squarely as the size of images and features increases.'",
+        "R03 (item 18): 32x32 color thumbnails suffice for scene semantic category; observers report 4-5 objects at 80% accuracy.",
+        "R02 (item 17): finer-level object categorization relies more on higher spatial frequencies and takes longer; R01 (item 16): subordinate-level airplane categorization is more harmed by missing high frequencies.",
+        "R35 (item 49): 'much of the benefit attributed to slicing is a resolution effect ... at equal compute a higher resolution helps more than a larger model.'"
+      ],
+      "counter_evidence": [
+        "R37 (item 51): same YOLO26n + P2 head, 45 fine classes mAP@0.5 73.1->72.7; merging to 3 coarse classes 89.7%.",
+        "R06 (item 21) DRNet: predictor learns the smallest resolution that retains or exceeds original accuracy per image.",
+        "R08 (item 23) AdaScale: lower resolution sometimes gives better accuracy (+1.3/+2.7 mAP, 1.6x/1.8x speedup).",
+        "R35: on VisDrone single pass at 2048 beats 1280+tiles by 2.8-3.5 AP(val); on DOTA tiles+SCAHI beat single pass by 4.3-5.6 mAP50."
+      ],
+      "falsification_test": "Sweep train resolution x test resolution ({640,1280,2048}^2) on one detector, report AP/AP@0.5/AP@0.5:0.95 by size bin and latency; check whether raising test resolution still helps when train resolution matches and compute is matched.",
+      "relevance_to_repo": "决定了‘多尺度/浅层特征’研究的前提：若分辨率本身是隐变量，则任何关于特征融合的结论都要先控制它。"
+    },
+    {
+      "id": "A2",
+      "layer": "observation",
+      "title": "局部集中计算的边际收益为正且区域可由低代价线索估出",
+      "statement": "把计算集中到更可能含目标的局部区域（放大、级联、稀疏查询）的边际收益为正，而且‘该看哪里’可以从当前低代价表征/置信度中估出。",
+      "relied_on_by": [
+        "R25",
+        "R26",
+        "R27",
+        "R28",
+        "R29",
+        "R30",
+        "R31",
+        "R33",
+        "R34",
+        "R36",
+        "R41",
+        "R54",
+        "R56"
+      ],
+      "evidence": [
+        "R31 (item 45) QueryDet: coarse location on low-res features, accurate detection on high-res; +1.0 mAP, +2.0 AP_s, 3.0x speedup (COCO), 2.3x (VisDrone).",
+        "R29 (item 43) AdaZoom: +4.64% AP on VisDrone2019.",
+        "R34 (item 48) MRU-YOLO: +2.32 / +3.28 percentage points mAP50-95 over YOLO11n-640 on SeaDronesSee ODv2 / VisDrone2019-DET.",
+        "R56 (item 70) ZoomDet: >8.4 absolute mAP gain on SeaDronesSee with Faster R-CNN, ~3 ms extra latency.",
+        "R41 (item 55): confidence-based deferral 'often works remarkably well in practice' but can be significantly improved when (i) downstream models are specialists, (ii) label noise, (iii) train-test distribution shift."
+      ],
+      "counter_evidence": [
+        "R35 (item 49): at matched resolution (2048 on VisDrone) single pass beats 1280+tiles+box fusion by 2.8-3.5 AP(val); standard SAHI is weakest; tiling pays only when images far exceed trainable resolution (DOTA).",
+        "R37 (item 51): coarse-to-fine cascade gains 16.4 points over baseline but from category granularity (coarse 3-class already 89.7%), not extra pixels.",
+        "R53 (item 67): dynamic query acts as budgeting; PAQI advantage concentrated on rare high-density tail and obscured by overall AP.",
+        "R36 (item 50): only under call-matched budget comparison is selection meaningful; fixed 2x2 tile wastes budget."
+      ],
+      "falsification_test": "Under equal pixel/latency budget compare {confidence selection, density selection, uniform exploration, single full pass}; count the fraction of whole-image-missed instances covered by selected regions, split into no-response vs low-score cases.",
+      "relevance_to_repo": "对应仓库中动态分辨率/区域放大的假设；要求任何放大收益对照 matched-resolution 或 matched-compute 的单次前向。"
+    },
+    {
+      "id": "A3",
+      "layer": "observation",
+      "title": "训练与推理时目标所见的像素尺寸分布一致",
+      "statement": "训练与推理时目标所见的像素尺寸/分辨率分布一致，或偏移不影响方法比较的结论。",
+      "relied_on_by": [
+        "R17",
+        "R20",
+        "S20",
+        "R14",
+        "R16",
+        "R32",
+        "R35",
+        "R55"
+      ],
+      "evidence": [
+        "R16 (item 31): 'existing augmentations induce a significant discrepancy between the size of the objects seen by the classifier at train and test time: in fact, a lower train resolution improves the classification at test time!'",
+        "R14 (item 29) SNIP: 'Contrary to the popular belief that deep neural networks can learn to cope with large variations in scale given enough training data, we show that SNIP offers significant improvements (3.5%)'.",
+        "R35 (item 49): slicing 'gains are usually measured against low-resolution baselines'; uses calibration-only tuning + single held-out test.",
+        "R32 (item 46) SAHI: +SF fine-tuning cumulative +12.7%/13.4%/14.5% AP (FCOS/VFNet/TOOD).",
+        "R55 (item 69): identifies the challenge of KD when teacher and student act on different input resolutions."
+      ],
+      "counter_evidence": [
+        "R08 (item 23): lower resolution at test sometimes improves mAP (so ‘matching’ is not ‘higher is better’).",
+        "R06 (item 21): one global resolution cannot be optimal for every image.",
+        "R44 (item 58): conditional calibration breaks under distribution shift (see A10)."
+      ],
+      "falsification_test": "Train x test resolution matrix with fixed other variables; if test-resolution gains vanish/reverse when train resolution matches, the conclusion depends on train-test mismatch.",
+      "relevance_to_repo": "直接对应‘动态分辨率’与多尺度假设：需要控制训练-测试尺寸一致性，否则分辨率效应会污染融合/浅层特征的结论。"
+    },
+    {
+      "id": "A4",
+      "layer": "representation",
+      "title": "浅层高分辨率细节是净收益",
+      "statement": "浅层高分辨率特征提供的是净收益；一旦把这一渠道接入，只会补充有用细节，不会带来不可控的噪声或混淆。",
+      "relied_on_by": [
+        "R13",
+        "R18",
+        "S04",
+        "N74",
+        "N16",
+        "R21",
+        "R22",
+        "N15",
+        "R51"
+      ],
+      "evidence": [
+        "R13 (item 28) FPN: combines low-resolution semantically strong features with high-resolution semantically weak features via top-down pathway and lateral connections; rich semantics at all levels.",
+        "N74 (item 328) Mask DINO Table 10 (COCO 50 epoch, box/mask AP): single scale 1/8 45.8/45.1; 3 scales 50.5/45.8; 4 scales 50.5/46.0; 'using more feature scales in the decoder consistently improves the performance'.",
+        "N16 (item 212) ReDHF: 'the highest-resolution feature preserves rich local details for tiny objects, DETR-like detectors often discard it due to its large computational cost, while directly reintroducing this feature also brings dense background noise.' Gains +1.4/+1.6/+1.5 AP on AI-TOD-v2/VisDrone/SODA-D.",
+        "N67 (item 314) Plain DETR: single scale P3 matches multi-scale (49.7 vs 49.6 without MIM; 50.9 vs 51.1 with MIM); 'using high-resolution feature maps can match or even surpass the performance of using multi-scale feature maps'; BoxRPB +8.9 mAP over 37.2 baseline; MIM crucial.",
+        "R21 (item 35): RT-DETR's transformer receives only final-layer backbone features and ignores edges/texture/colour gradients important for small-object localization."
+      ],
+      "counter_evidence": [
+        "R37 (item 51) TT100K Table 2: +P2 head 73.15->72.73 mAP@0.5 (down), but 54.30->55.04 mAP@0.5:0.95 (up); coarse 3-class 88.72->89.66; cascade 89.5% mAP@0.5 (+16.4 over YOLO26n, 4.11M, 3.77 GFLOPs).",
+        "N16 itself: direct reintroduction of highest-resolution feature brings dense background noise, requiring CSDF/EGSS suppression.",
+        "R35: resolution effect responsible for much of slicing/detail gains.",
+        "N67: with hierarchical Swin backbone + global attention + BoxRPB + MIM, decoder multi-scale is unnecessary."
+      ],
+      "falsification_test": "2x2x2 factorial on one detector at equal budget: {P2/P3 shallow injection on/off} x {fine/coarse category granularity} x {small/medium/large object size}; report mAP@0.5, mAP@0.5:0.95 and per-size AP.",
+      "relevance_to_repo": "直接对应 AGENTS.md 第 7 条‘加入浅层特征有效’：条件性是核心，不是单点 mAP 差值。"
+    },
+    {
+      "id": "A5",
+      "layer": "representation",
+      "title": "尺度变化的统一解是可学的特征融合且同一规则跨图像泛化",
+      "statement": "尺度变化由统一的可学特征融合（同一套融合权重/规则，按图像或空间自适应）解决，并且这套规则能跨图像泛化。",
+      "relied_on_by": [
+        "R15",
+        "R20",
+        "N18",
+        "N16",
+        "R51",
+        "N01",
+        "R22"
+      ],
+      "evidence": [
+        "R15 (item 30) ASFF: 'Pyramidal feature representation is the common practice to address the challenge of scale variation ... the inconsistency across different feature scales is a primary limitation ... adaptively spatial feature fusion (ASFF) learns the way to spatially filter conflictive information ... improving the scale-invariance of features, and introduces nearly free inference overhead.'",
+        "N18 (item 216) DAMoE-DETR: 'Existing density-guided detectors mainly use density to reweight or select features or to adapt object queries, while retaining largely shared feature transformations across spatial locations. We therefore recast density from an importance cue into a routing signal...'",
+        "N16 (item 212) CSDF constructs a semantically enhanced highest-resolution feature and injects fine-grained details into the shallow feature at moderate cost.",
+        "R51 (item 65) Adaptive DETR: dynamic sampling points and feature-guided adaptive attention updates.",
+        "N01 (item 182) PaQ-DETR: attacks query utilization imbalance of fixed learnable queries with shared latent patterns + content-conditioned weighting."
+      ],
+      "counter_evidence": [
+        "N67 (item 314) Plain DETR reaches 63.9 mAP (Swin-L + O365) without multi-scale fusion when backbone/pretraining/BoxRPB are adequate.",
+        "R37 (item 51): category granularity confound; fusion changes do not address it.",
+        "No in-corpus controlled comparison of fixed vs dynamic fusion at equal data/training/tuning budget; ASFF-style works report only positive adaptive results; R53 shows dynamic gains may come from budget allocation."
+      ],
+      "falsification_test": "Four-arm factorial per repo ledger: {original, fixed fusion, shared scalar weights, input-conditional dynamic weights}, equal data/training/tuning budget, >=3 seeds; pre-declare margin (e.g. >=+0.5 AP and <=10% latency increase). Allow the hypothesis to be rejected.",
+      "relevance_to_repo": "直接对应 AGENTS.md 第 7 条‘动态权重优于固定融合’；文献不能替它作答，必须自测。"
+    },
+    {
+      "id": "A6",
+      "layer": "representation",
+      "title": "token/候选位置的重要性可由当前层响应低成本估出",
+      "statement": "token、位置或候选查询的重要性可以由当前层的响应（置信度、注意力、分类分数）以低代价估计出来，并据此决定谁被更新/选中。",
+      "relied_on_by": [
+        "R23",
+        "N65",
+        "S28",
+        "R31",
+        "N52",
+        "R24",
+        "R52",
+        "N46",
+        "N01",
+        "R53",
+        "N02"
+      ],
+      "evidence": [
+        "S28 (item 416) DynamicViT: 'the final prediction in vision transformers is only based on a subset of most informative tokens ... a lightweight prediction module to estimate the importance score of each token given the current features.'",
+        "R23 (item 37) Sparse DETR: 'detection performance hardly deteriorates even if only a part of the encoder token is updated'; better than Deformable DETR with only 10% encoder tokens; -38% compute, +42% FPS.",
+        "R31 (item 45) QueryDet predicts coarse small-object locations on low-res features then computes high-res only there.",
+        "N52 (item 284) Salience DETR: 'suboptimal two-stage selection strategies result in scale bias and redundancy due to the mismatch between selected queries and objects in two-stage initialization.'"
+      ],
+      "counter_evidence": [
+        "N65 (item 310) Focus-DETR: sparse methods 'rely on unreliable model statistics'; 'simply reducing the token population hinders detection performance to a large extent'; alpha=0.3: DINO 50.9->48.2, DN 48.6->47.4, Deformable(learnable) 45.4->43.5; DAM-foreground correlation 0.5176-0.5784.",
+        "R53 (item 67) BUTR: dynamic query acts as budgeting rather than selection; fixed query count DDQ-style spatial selection == confidence Top-K overall AP; fixed Top-K 600 35.1 == PAQI 35.1 on AI-TOD-v2; K=300/600/900 -> 34.6/35.0/35.1; VisDrone 300/400/600 -> 29.1/29.3/29.4.",
+        "N51 (item 282): DINO QE sparsity 58% vs ~4% for DETR/DDETR; static content queries ablated still +0.03 mgIoU/+1.15 F1.",
+        "N02 (item 184): suppressor 46.8->47.8 (+1.0) shows same-target competition is not captured by scores/attention alone."
+      ],
+      "falsification_test": "Fix trained detector; 2x2 over {fixed K in {300,600}} x {confidence Top-K, DDQ-style spatial selection, density budget K(x)}; report selector recall of GT centers, overlap with final positive queries, AP, AP_vt/AP_t, dense/sparse subset AP, FPS, plus oracle-selection diagnostic.",
+      "relevance_to_repo": "动态 query/稀疏化方向需要把‘预算’与‘选择器’拆开测。"
+    },
+    {
+      "id": "A7",
+      "layer": "supervision",
+      "title": "一对一二分匹配的最优对应就是最好的学习信号",
+      "statement": "一对一二分匹配求出的‘最优对应’就是最好的监督分配；匹配中的歧义/跨层不稳定只是优化细节，可以被后续训练吸收。",
+      "relied_on_by": [
+        "R17",
+        "R18",
+        "S02",
+        "S03",
+        "S04",
+        "R20",
+        "S09",
+        "S19",
+        "N68",
+        "N07",
+        "N40"
+      ],
+      "evidence": [
+        "R17 (item 13) DETR: 'bipartite matching uniquely assigns predictions with ground truth boxes. Prediction with no match should yield a no-object class prediction.'",
+        "N68 (item 316): 'unstable matching in DETR is caused by a multi-optimization path problem, which is highlighted by the one-to-one matching design'; fixed DINO-R50 50.4/51.5 AP (1x/2x), Swin-L 63.8 test-dev.",
+        "S03 (item 366) DN-DETR: 'slow convergence results from the instability of bipartite graph matching which causes inconsistent optimization goals in early training stages'.",
+        "N07 (item 194): Hungarian 'introduces computational overhead and complicates the training dynamics' -> match-free cross-attention supervision.",
+        "S05 (item 370): 'the naive one-to-many assignment does not work for DETR'; S06/S07/N36/N43 add auxiliary one-to-many supervision.",
+        "N42 (item 264): 'Dense O2O ... introduces numerous low-quality matches that could affect performance' -> MAL."
+      ],
+      "counter_evidence": [
+        "N07, N68, N40: remove / stabilize / soften the one-to-one optimal matching.",
+        "N42: more positive samples can hurt without a quality-aware loss.",
+        "S30 (item 420) Gradient Surgery: multi-task shared parameters can suffer detrimental gradient interference."
+      ],
+      "falsification_test": "Find ambiguous samples where optimal vs runner-up matching costs are close; change only those assignments/soft weights, keeping batch/augmentation/epochs/loss scale identical, compare independent-data AP, convergence, and TIDE error decomposition.",
+      "relevance_to_repo": "DETR 类实验（无论结构假设怎么定）都绕不开匹配与监督；设计对照组时需固定匹配规则与损失尺度。"
+    },
+    {
+      "id": "A8",
+      "layer": "supervision",
+      "title": "单标注框+类别足以定义目标；漏标歧义可忽略；mAP 反映可用性",
+      "statement": "一个标注框加类别标签足以定义目标；漏标与标注歧义相对预测误差可忽略；聚合 mAP 足以反映方法的实际可用性。",
+      "relied_on_by": [
+        "S10",
+        "R17",
+        "R43",
+        "N23",
+        "R44",
+        "R37",
+        "N21"
+      ],
+      "evidence": [
+        "S10 (item 380) COCO: per-instance segmentation labels; '91 objects types that would be easily recognizable by a 4 year old'.",
+        "N23 (item 226): 'all existing object detectors implicitly require access to ground truth annotations for either training or evaluation'; annotator disagreement exists for ambiguous objects.",
+        "R44 (item 58): conditional histogram binning calibration 40.10 -> 35.71 mAP (-4.39), mAP50 58.82 -> 53.25 (-5.57); linear interpolation 37.54 (-2.56); 'This result seems to contradict our initial reasoning and formal proof.'",
+        "R37 (item 51): mAP@0.5 vs mAP@0.5:0.95 move in opposite directions under P2 head (73.15->72.73 vs 54.30->55.04).",
+        "R43 (item 57) TIDE: six error types isolate each error's contribution; COCO allows 100 detections per image and many detectors emit many low-score detections.",
+        "R10 (item 25): small objects have 'poor visual appearance and noisy representation caused by the intrinsic structure of small targets'."
+      ],
+      "counter_evidence": [
+        "N23: annotator disagreement is systematic, requiring multiple annotators / probabilistic detectors.",
+        "R44: size-conditional calibration changes AP ranking of confident detections.",
+        "R43: aggregate mAP mixes classification/localization/duplicate/background/miss errors.",
+        "R37: threshold choice reverses the conclusion."
+      ],
+      "falsification_test": "Controlled label perturbation: hide boxes randomly or by size (simulated misses) and coarsen/fine the class taxonomy; measure AP under both thresholds and TIDE error decomposition.",
+      "relevance_to_repo": "对实验指标设计有直接约束：AP50 与 AP、按尺寸分桶、误差分解应同时报告。"
+    },
+    {
+      "id": "A9",
+      "layer": "supervision",
+      "title": "额外监督、预训练、蒸馏的知识可迁移且辅助代价可移除",
+      "statement": "额外的正监督、预训练与蒸馏知识可迁移到主分支并有益；与之相伴的辅助分支/额外头在推理时可以无损移除。",
+      "relied_on_by": [
+        "S05",
+        "S06",
+        "S07",
+        "N36",
+        "N43",
+        "N42",
+        "N56",
+        "N13",
+        "N67",
+        "N86",
+        "N45",
+        "N44",
+        "N79",
+        "N63",
+        "S09"
+      ],
+      "evidence": [
+        "S06 (item 372) H-DETR: 'In inference, only the original one-to-one match branch is used, thus maintaining the end-to-end merit and the same inference efficiency of DETR.'",
+        "S07 (item 374) Co-DETR: 'In inference, these auxiliary heads are discarded and thus our method introduces no additional parameters and computational cost.'",
+        "N36 (item 252) Mr. DETR: 'The auxiliary routes are removed during inference, ensuring no impact on model architecture or inference cost.'",
+        "S05 (item 370) Group DETR: 'The inference process is the same as DETR'.",
+        "N13 (item 206) Le-DETR: 'strong performance without the need for complex and computationally expensive pretraining'; 'saving about 80% images in pre-training stage'; 52.9/54.3/55.1 mAP; abstract 4.45 vs intro 4.73 ms inconsistency.",
+        "N67 (item 314) Plain DETR: MIM 'proves crucial for remedying dependencies on the multi-scale feature maps'; Table 5c C5->P4 48.0 (no MIM) -> 50.9 (MIM).",
+        "N45 (item 270) DEIMv2: 'applying FGL and DDF losses to ultra-lightweight models degrades performance'; X/L/M/S use DINOv3-pretrained/distilled backbones."
+      ],
+      "counter_evidence": [
+        "S09 (item 378) D-FINE Table 5: baseline 53.0; Logit Mimicking 52.6; Feature Imitation 52.9; baseline+FDR 53.8; GO-LSD 54.5.",
+        "N44 (item 268) RT-DETRv4 Table 3 (DEIM-L 53.8): aligning S3 53.7, S4 53.7, S5 53.8, S3+S4+S5 53.7, hybrid 53.8; only AIFI F5 54.3 (+0.5). Table 6 (DEIM-M 52.5): MSE 52.7 (+0.2), Cosine 53.7 (+1.2).",
+        "N63 (item 306) KD-DETR Table 1: baseline 36.2; inconsistent points 35.1 (-1.1); Similar Foreground 37.2; Similar General 37.4.",
+        "S30: gradient interference shows auxiliary supervision is not automatically beneficial."
+      ],
+      "falsification_test": "One student/backbone, fixed epoch/data/eval: {none, aux head, MIM, O365, distill}; report training cost and memory; for distillation report teacher correctness on the distilled subsets; check aux removal is indeed AP-neutral and latency-free.",
+      "relevance_to_repo": "预训练/蒸馏的外推必须写明预训练类型与教师条件，不能把不同含义的‘预训练有效/无效’混在一起比较。"
+    },
+    {
+      "id": "A10",
+      "layer": "inference",
+      "title": "置信度分数同类内跨图像可比且高分候选边际价值更高",
+      "statement": "置信度分数在同类别内跨图像、跨尺寸可比；高分候选的边际价值更高，因此排序、阈值、Top-K 与 NMS 都由分数正确驱动。",
+      "relied_on_by": [
+        "S29",
+        "R44",
+        "N21",
+        "N23",
+        "R41",
+        "N70",
+        "R53",
+        "N35"
+      ],
+      "evidence": [
+        "S29 (item 418): 'modern neural networks, unlike those from a decade ago, are poorly calibrated'; temperature scaling is surprisingly effective.",
+        "R44 (item 58): calibration degrades mAP 40.10->35.71 (see A8).",
+        "N21 (item 222): 'deep neural networks are prone to overconfident predictions ... calibrated confidence scores for box-level accuracy failing to capture the localization accuracy of coordinates of box.'",
+        "N23 (item 226): ambiguous ground truth requires uncertainty-aware scores.",
+        "N70 (item 320) Rank-DETR: 'top-ranked bounding boxes suffer from less accurate localization quality due to the misalignment between classification scores and localization accuracy'.",
+        "R53 (item 67): fixed Top-K 600 35.1 equals PAQI overall 35.1; PAQI gain concentrated on dense tail."
+      ],
+      "counter_evidence": [
+        "R44: size-conditional calibration drops AP by 4.4 points -> score meaning drifts with box size.",
+        "N21: calibration depends on coordinate/direction, not just IoU.",
+        "R53: marginal value of high-scoring candidates is dominated by density, not score alone.",
+        "N35 (item 250): SA's dedup gain is 'comparable to NMS'."
+      ],
+      "falsification_test": "Fix boxes and classes, change only confidence: {original, temperature scaling (monotone), global binning, size-conditional binning}; report AP, ECE, recall at fixed false positives; stratify by size/density.",
+      "relevance_to_repo": "评测与小目标分桶分析时，分数的尺寸偏差会改变结论。"
+    },
+    {
+      "id": "A11",
+      "layer": "evaluation",
+      "title": "后处理与评测协议只是细节",
+      "statement": "NMS、最大检出数、AP 阈值与数据划分只是实现细节，不会改变方法排序或结论方向。",
+      "relied_on_by": [
+        "R20",
+        "S20",
+        "N35",
+        "R37",
+        "R43",
+        "N78",
+        "R35",
+        "R36"
+      ],
+      "evidence": [
+        "R20 (item 34) RT-DETR: 'the speed and accuracy of YOLOs are negatively affected by the NMS ... RT-DETR ... eliminating NMS'.",
+        "S20 (item 400) YOLOv10: 'the reliance on NMS for post-processing hampers the end-to-end deployment of YOLOs and adversely impacts the inference latency'.",
+        "N35 (item 250) DS-Det: SA dedup gain 'comparable to NMS'.",
+        "R43 (item 57) TIDE: 'since COCO allows 100 detections per image', evaluation truncation changes error definitions.",
+        "R37 (item 51): mAP@0.5 vs mAP@0.5:0.95 opposite directions.",
+        "R35 (item 49): uses 'pre-specified hypotheses, calibration-only tuning and a single evaluation on held-out test data'; 'all comparisons use one evaluation code path per data'.",
+        "N78 (item 336) detrex: 'the current field lacks a unified and comprehensive benchmark specifically tailored for DETR-based models'.",
+        "R36 (item 50): comparison under call-matched budget rather than fixed tiles."
+      ],
+      "counter_evidence": [
+        "Every item above is a counterexample: changing maxDets, AP threshold, NMS, or budget matching can flip ranking or conclusions.",
+        "R35: DOTA vs VisDrone results give opposite rankings for tiling vs single pass, depending on data regime."
+      ],
+      "falsification_test": "Protocol matrix: maxDets in {100,300,1500} x NMS on/off x (AP vs AP50) x unified eval code path; re-evaluate the same models and check whether rankings flip.",
+      "relevance_to_repo": "设计跨方法比较或自测时，必须固定评测协议并报告 maxDets/NMS/阈值/数据划分。"
+    },
+    {
+      "id": "A12",
+      "layer": "attribution",
+      "title": "单模块消融的 AP 变化可归因于其声称机制且跨设置可比",
+      "statement": "单模块消融带来的 AP 变化可归因于该模块所声称的机制；并且不同训练设置/论文报告中的 AP 可直接比较。",
+      "relied_on_by": [
+        "R23",
+        "N65",
+        "N51",
+        "R53",
+        "R35",
+        "R37",
+        "N44",
+        "R44",
+        "N74",
+        "N67",
+        "N42"
+      ],
+      "evidence": [
+        "N65 (item 310) vs R23 (item 37): same alpha=0.3 gives different outcomes; Sparse DETR claims 10% tokens beats Deformable DETR; Focus-DETR: DINO 50.9->48.2, DN 48.6->47.4, Deformable(learnable) 45.4->43.5; 'these methods tend to rely on unreliable model statistics'.",
+        "N51 (item 282) Knife: 'model-specific resilience patterns: while DETR is particularly sensitive to ablations in encoder MHSA and decoder MHCA, DDETR's multi-scale deformable attention enhances robustness, and DINO exhibits the greatest resilience'.",
+        "R53 (item 67) BUTR: mask/NMS removed -> AP unchanged (+-0.0); split removed -> -2.3/-0.1; reframes dynamic query as budgeting rather than selection.",
+        "R35 (item 49): 'much of the benefit attributed to slicing is a resolution effect'.",
+        "R37 (item 51): category granularity hidden variable.",
+        "N44 (item 268): alignment position (F5 only) and loss (cosine 1.2 vs MSE 0.2) decide distillation effectiveness.",
+        "R44 (item 58): 'This result seems to contradict our initial reasoning and formal proof.'"
+      ],
+      "counter_evidence": [
+        "All above: single-arm AP differences cannot prove mechanisms; need pre-declared intermediates, factorial design and fixed budget.",
+        "N42: Dense O2O gains are reshaped by MAL loss -> the source of gain depends on the loss."
+      ],
+      "falsification_test": "Pre-register expected intermediate changes; run 2x2/factorial design with fixed batch/augmentation/epochs/loss scale; report final AP + intermediates + TIDE decomposition; check whether a controllable variable (resolution, granularity, pretraining) reproduces most of the gain.",
+      "relevance_to_repo": "对应仓库的 ledger 规程：事前判据、唯一改动、原始记录；任何‘机制’结论都应有中间量支持。"
+    }
+  ],
+  "priority_for_repo": [
+    "Resolution & test distribution (A1+A3): train/test resolution matrix and single-2048 vs tiles; cheapest, hardest test.",
+    "Shallow features & fusion (A4+A5): 2x2x2 factorial (shallow injection x category granularity x size) and 4-arm fusion comparison; per AGENTS.md both hypotheses may be rejected.",
+    "Selector vs budget & eval protocol (A6+A11+A12): 2x2 {fixed K} x {Top-K, spatial selection, density budget} with fixed maxDets/AP threshold/NMS."
+  ],
+  "relation_to_pr2": {
+    "pr2_scope": "36 papers (31 repo PDFs + public versions), query/matching/evidence chain lens, 12 assumptions",
+    "this_round": "176 full texts, pipeline lens (observation/resolution/representation/supervision/evaluation), 12 assumptions",
+    "overlap": [
+      "matching (A7 vs PR#2 items 4-5)",
+      "labels/supervision (A8 vs items 1,3)",
+      "confidence comparability (A10 vs item 11)",
+      "mechanism attribution (A12 vs item 12)"
+    ],
+    "new_topics": [
+      "single input resolution (A1)",
+      "on-demand local zoom (A2)",
+      "train-test resolution consistency (A3)",
+      "shallow high-res detail net gain (A4)",
+      "learnable fusion weights (A5)",
+      "token/location importance estimation (A6)",
+      "NMS & evaluation protocol (A11)"
+    ]
+  }
+}
