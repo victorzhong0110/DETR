@@ -1,0 +1,31 @@
+{
+  "kind": "research",
+  "question": "核验标准入口",
+  "baseline": "DETR-R50 e632da11 非 DC5、FP32、100 查询，或指定原表未加组件行",
+  "change": "关闭辅助输出前八张",
+  "metric": "FP32末层输出",
+  "seed": 42,
+  "dataset": "COCO 2017 val bbox 或指定文献原表，详见输入角色",
+  "split": "SHA256 detr-v1|42|图号，按序前8/后248，校准128+128。文献按表内条件配对。",
+  "decision_rule": "严格加载并核验有限性",
+  "stop_rule": "一次指定配置，输入异常或非有限立即停。仅开发筛查，不因方向改阈值，不训练。",
+  "inputs": {
+    "list": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs/images.json",
+    "weights": "../data/model.pth",
+    "0": "../data/images/000000404678.jpg",
+    "1": "../data/images/000000031735.jpg",
+    "2": "../data/images/000000545958.jpg",
+    "3": "../data/images/000000572408.jpg",
+    "4": "../data/images/000000030504.jpg",
+    "5": "../data/images/000000471789.jpg",
+    "6": "../data/images/000000532071.jpg",
+    "7": "../data/images/000000474881.jpg"
+  },
+  "external_weights": true,
+  "protocol": "docs/DETR-low-cost-experiments.md",
+  "sources": [
+    "https://huggingface.co/datasets/merve/coco/resolve/main/annotations/instances_val2017.json",
+    "https://dl.fbaipublicfiles.com/detr/detr-r50-e632da11.pth",
+    "https://github.com/victorzhong0110/DETR/blob/2950279f1a23a7c441fdea71e36a1c430ad62b81/docs/DETR-contradictions-and-assumptions.md"
+  ]
+}
