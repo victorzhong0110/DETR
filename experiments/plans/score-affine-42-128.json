@@ -1,0 +1,25 @@
+{
+  "kind": "research",
+  "question": "Q23 是否可保序降低ECE？",
+  "baseline": "COCO DETR-R50 frozen e632da11, non-DC5, eval FP32, 100 queries",
+  "change": "affine标量校准头，AdamW 0.03。仅更新附加参数。",
+  "metric": "P128 ECE 与 BCE",
+  "decision_rule": "BCE低于初值才续训。8步为工程检查，重置后独立训练。",
+  "stop_rule": "第33至128步。输入缺失、非有限、等价检查失败即停，保留记录。",
+  "seed": 42,
+  "dataset": "COCO 2017 bbox",
+  "split": "val2017 预定 SHA256 顺序。0–255 开发、1000–4999 留出。train2017 另用 detr-train-v1。",
+  "inputs": {
+    "data": "experiments/runs/20261228T205035Z-74ff372f55c4/outputs",
+    "restore": "experiments/runs/20261228T205100Z-69621c29bb16/outputs/summary.json",
+    "protocol": "confirm.md"
+  },
+  "external_weights": true,
+  "source": "https://dl.fbaipublicfiles.com/detr/detr-r50-e632da11.pth",
+  "parameters": {
+    "label": "score-affine-42-128",
+    "arm": "affine",
+    "begin": 32,
+    "end": 128
+  }
+}

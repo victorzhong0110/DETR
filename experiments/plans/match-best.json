@@ -1,0 +1,26 @@
+{
+  "kind": "research",
+  "question": "E07 近似平局是否有更好的单步监督？",
+  "baseline": "COCO DETR-R50 frozen e632da11, non-DC5, eval FP32, 100 queries",
+  "change": "仅更新分类头副本，best",
+  "metric": "P128步后统一损失差",
+  "decision_rule": "比最优指派损失更低才有局部支持。重置批次分列，不能推长期AP。",
+  "stop_rule": "8批每批一步。输入缺失、非有限、等价检查失败即停，保留记录。",
+  "seed": 42,
+  "dataset": "COCO 2017 bbox",
+  "split": "val2017 预定 SHA256 顺序。0–255 开发、1000–4999 留出。train2017 另用 detr-train-v1。",
+  "inputs": {
+    "cache0": "experiments/runs/20261228T201916Z-b4c578b29898/outputs",
+    "cache1": "experiments/runs/20261228T202216Z-cc1e1d4806a3/outputs",
+    "cache2": "experiments/runs/20261228T203136Z-0ab05c47368f/outputs",
+    "cache3": "experiments/runs/20261228T204411Z-ce94cd15215d/outputs",
+    "subset": "experiments/runs/20261228T201819Z-c535523b0ec1/outputs/subset.json",
+    "weights": "../data/model.pth",
+    "protocol": "confirm.md"
+  },
+  "external_weights": true,
+  "source": "https://dl.fbaipublicfiles.com/detr/detr-r50-e632da11.pth",
+  "parameters": {
+    "label": "match-best"
+  }
+}
