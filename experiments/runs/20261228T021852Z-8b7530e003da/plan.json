@@ -1,0 +1,13 @@
+{
+  "kind": "environment",
+  "question": "当前工作环境能否正常导入 DETR 并展示参数帮助？",
+  "baseline": "main.py 入口应成功加载依赖，帮助命令应退出 0",
+  "change": "集成实验记录后首次检查当前 Python 环境",
+  "dataset": "无，命令不读取数据",
+  "split": "不适用",
+  "seed": 42,
+  "metric": "程序退出码和原始帮助或异常信息",
+  "decision_rule": "若未成功显示帮助，保留异常，不能视作运行了训练",
+  "stop_rule": "打印帮助或首次异常退出",
+  "inputs": {"entrypoint": "main.py", "dependencies": "requirements.txt"}
+}
