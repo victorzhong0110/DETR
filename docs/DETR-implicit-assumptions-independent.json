@@ -221,7 +221,7 @@
       ],
       "counter_evidence": [
         "N65 (item 310) Focus-DETR: sparse methods 'rely on unreliable model statistics'; 'simply reducing the token population hinders detection performance to a large extent'; alpha=0.3: DINO 50.9->48.2, DN 48.6->47.4, Deformable(learnable) 45.4->43.5; DAM-foreground correlation 0.5176-0.5784.",
-        "R53 (item 67) BUTR: dynamic query acts as budgeting rather than selection; fixed query count DDQ-style spatial selection == confidence Top-K overall AP; fixed Top-K 600 35.1 == PAQI 35.1 on AI-TOD-v2; K=300/600/900 -> 34.6/35.0/35.1; VisDrone 300/400/600 -> 29.1/29.3/29.4.",
+        "R53 (item 67) BUTR: dynamic query acts as budgeting rather than selection; fixed query count DDQ-style spatial selection == confidence Top-K overall AP; fixed Top-K K=300/600/900/1500 -> 34.6/35.0/35.1/35.1 vs PAQI 35.1 on AI-TOD-v2; VisDrone 300/400/600/1200 -> 29.1/29.3/29.4/29.5; dense subset AI-TOD-v2 at fixed K=600: 23.4 vs PAQI 29.9 (-6.5).",
         "N51 (item 282): DINO QE sparsity 58% vs ~4% for DETR/DDETR; static content queries ablated still +0.03 mgIoU/+1.15 F1.",
         "N02 (item 184): suppressor 46.8->47.8 (+1.0) shows same-target competition is not captured by scores/attention alone."
       ],
@@ -354,7 +354,7 @@
         "N21 (item 222): 'deep neural networks are prone to overconfident predictions ... calibrated confidence scores for box-level accuracy failing to capture the localization accuracy of coordinates of box.'",
         "N23 (item 226): ambiguous ground truth requires uncertainty-aware scores.",
         "N70 (item 320) Rank-DETR: 'top-ranked bounding boxes suffer from less accurate localization quality due to the misalignment between classification scores and localization accuracy'.",
-        "R53 (item 67): fixed Top-K 600 35.1 equals PAQI overall 35.1; PAQI gain concentrated on dense tail."
+        "R53 (item 67): fixed Top-K 900/1500 35.1 equals PAQI overall 35.1 (K=600: 35.0); dense subset at fixed K=600: 23.4 vs PAQI 29.9 (-6.5); PAQI gain concentrated on dense tail."
       ],
       "counter_evidence": [
         "R44: size-conditional calibration drops AP by 4.4 points -> score meaning drifts with box size.",

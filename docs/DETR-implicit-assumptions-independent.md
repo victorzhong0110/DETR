@@ -170,7 +170,7 @@
 **边界 / 反例**
 
 - N65（item 310）Focus-DETR：「these methods tend to rely on unreliable model statistics. Moreover, simply reducing the token population hinders the detection performance to a large extent」；Table 3（α=0.3）：DINO 50.9→48.2（-2.7）、DN-Deformable 48.6→47.4（-1.2）、Deformable(learnable) 45.4→43.5（-1.9）；DAM 与保留前景的相关性仅 0.5176–0.5784。
-- R53（item 67）BUTR：「dynamic query primarily acts as budgeting—allocating decoder query capacity according to object density—rather than intricate query selection」；固定 query 数下 DDQ-style 空间选择与 confidence Top-K 的总 AP 相同；固定 Top-K 600 在 AI-TOD-v2 上 35.1，与 PAQI 的 35.1 持平（优势集中在少见的稠密长尾）；固定 Top-K 300/600/900 为 34.6/35.0/35.1；VisDrone 300/400/600 为 29.1/29.3/29.4。
+- R53（item 67）BUTR：「dynamic query primarily acts as budgeting—allocating decoder query capacity according to object density—rather than intricate query selection」；固定 query 数下 DDQ-style 空间选择与 confidence Top-K 的总 AP 相同；AI-TOD-v2 上固定 Top-K 300/600/900/1500 为 34.6/35.0/35.1/35.1（PAQI 35.1），VisDrone 300/400/600/1200 为 29.1/29.3/29.4/29.5；但 AI-TOD-v2 稠密子集上固定 K=600 仅 23.4（比 PAQI 的 29.9 低 6.5）——优势集中在少见的稠密长尾、被总 AP 稀释。
 - N51（item 282）Knife：DINO 的 query embedding 稀疏度 58%，DETR/DDETR 仅约 4%；完全消融 static content queries 仍 +0.03 mgIoU / +1.15 F1（不掉点）。
 - N02（item 184）Dual-R-DETR：抑制同目标 query 之间的竞争（suppressor）就 +1.0 mAP（Deformable-DETR++ 46.8→47.8）——说明「当前分数/注意力」并不能完整表达「这个候选与谁重复」。
 
@@ -275,7 +275,7 @@
 - N23（item 226）：标注歧义下，「ground truth」本身不唯一，分数需要表达预测不确定性。
 - N70（item 320）Rank-DETR：「DETR ... sort them by their classification confidence scores, and select the top-ranked predictions as the final detection results ... top-ranked bounding boxes suffer from less accurate localization quality due to the misalignment between classification scores and localization accuracy」。
 - R41（item 55）：见假设 2，置信度级联在「下游专家、标签噪声、分布偏移」下失效。
-- R53（item 67）：固定 Top-K 600 在 AI-TOD-v2 上 35.1 = PAQI 总体 35.1；PAQI 的优势集中在稠密长尾——单看总 AP 会得出「高分者价值都差不多」的错误印象。
+- R53（item 67）：AI-TOD-v2 上固定 Top-K 900/1500 均 35.1 = PAQI 的 35.1（K=600 为 35.0）；但稠密子集上固定 K=600 掉到 23.4（PAQI 29.9）——PAQI 的优势集中在稠密长尾、被总 AP 稀释；单看总 AP 会得出「高分者价值都差不多」的错误印象。
 
 **边界 / 反例**
 
@@ -346,7 +346,7 @@
 
 1. **分辨率与测试分布（假设 1 + 3）**：先做「训练分辨率 × 测试分辨率」矩阵与「单次高分辨率 vs 切片」对照。这能一次性回答：所谓的切片收益是否只是分辨率效应；在什么分辨率匹配条件下结论翻转。这是 E1 的前置，成本最低、结论最硬。
 2. **浅层特征与融合方式（假设 4 + 5）**：按 `AGENTS.md` 的原文，分别检验「加入浅层特征有效」与「动态权重优于固定融合」，允许两项都被否定。做法是 2×2×2 因子（浅层注入 × 类别粒度 × 尺寸）和四臂融合对照（原版/固定/共享标量/动态）；报告 AP@0.5、AP@0.5:0.95 与按尺寸分桶 AP，而不是只报一个总 mAP。
-3. **选择器 vs 预算 + 评测协议（假设 6 + 11 + 12）**：在 AI-TOD-v2 / VisDrone 上用 {固定 K} × {confidence Top-K, 空间选择, 密度预算} 的 2×2 对照，同时固定 maxDets/AP 阈值/NMS 协议。若固定 K=600 就能复现绝大多数「动态 query」的 AP，则该方向应让位给「预算」而非「选择机制」。
+3. **选择器 vs 预算 + 评测协议（假设 6 + 11 + 12）**：在 AI-TOD-v2 / VisDrone 上用 {固定 K} × {confidence Top-K, 空间选择, 密度预算} 的 2×2 对照，同时固定 maxDets/AP 阈值/NMS 协议。若固定 K=900/1500 就能复现总 AP（且稠密子集不掉点），则该方向应让位给「预算」而非「选择机制」。
 
 ---
 
