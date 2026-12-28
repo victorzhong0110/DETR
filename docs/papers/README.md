@@ -162,7 +162,7 @@ PDF 版权归原作者与出版方所有，仅用于个人学习与研究；仓�
 |R26|ICCV|AutoFocus: Efficient Multi-Scale Inference|Najibi 等|[R26.pdf](R26.pdf)|CVF Open Access|
 |R27|WACV|Efficient Object Detection in Large Images using Deep Reinforcement Learning|Uzkent、Yeh、Ermon|[R27.pdf](R27.pdf)|arXiv|
 |R28|Neurocomputing|Selective region enlargement network for fast object detection in high resolution images|Leng、Liu、Gao|[R28.pdf](R28.pdf)|ScienceDirect（图书馆代理）|
-|R29|IEEE TMM|AdaZoom: Towards Scale-Aware Large Scene Object Detection|Xu、Li、Wang|[R29.pdf](R29.pdf)|学校图书馆（待补）|
+|R29|IEEE TMM|AdaZoom: Towards Scale-Aware Large Scene Object Detection|Xu、Li、Wang|[R29.pdf](R29.pdf)|arXiv|
 |R30|ICCV|FOVEA: Foveated Image Magnification for Autonomous Navigation|Thavamani 等|[R30.pdf](R30.pdf)|arXiv|
 |R31|CVPR|QueryDet: Cascaded Sparse Query for Accelerating High-Resolution Small Object Detection|C. Yang 等|[R31.pdf](R31.pdf)|arXiv|
 |R32|arXiv|Slicing Aided Hyper Inference and Fine-tuning for Small Object Detection|Akyon 等|[R32.pdf](R32.pdf)|arXiv|

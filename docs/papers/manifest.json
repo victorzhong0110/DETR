@@ -2080,8 +2080,8 @@
   "bytes": 5939601,
   "pages": 10,
   "sha256": "43912a1079af27fa8ad34079b027f41f8e196b3dcd503a0a84442b59d3fdb4ab",
-  "source": "学校图书馆（待补）",
-  "source_url": null,
+  "source": "arXiv",
+  "source_url": "https://arxiv.org/pdf/2106.10409",
   "status": "downloaded",
   "year": 2023
  },
