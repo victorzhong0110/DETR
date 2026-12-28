@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/1ac2d75f9825/DETR/stage.py", line 188, in <module>
+    pr=pairs(i,c,y,K,t,ag);key=('any' if ag else 'same')+str(t)
+       ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/1ac2d75f9825/DETR/stage.py", line 127, in pairs
+    return {int(j):int(k) for j,k in zip(b,order[a]) if good[k,j]}
+                                           ~~~~~^^^
+TypeError: only integer scalar arrays can be converted to a scalar index

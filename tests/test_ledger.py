@@ -51,6 +51,11 @@ class LedgerTest(unittest.TestCase):
         d, = set(self.runs.glob("*")) - ids
         return d, ret, json.loads((d / "end.json").read_bytes())
 
+    def test_historical_rank_array_preserves_payload(self):
+        self.execute(PY, "-c", "import experiment_log as l; l.emit('rank', rank=[0.2, 0.9]); l.emit('rank', rank_scores=[0.1])")
+        query = self.cli("query", "SELECT rank,json_extract(payload,'$.rank') FROM events ORDER BY rowid")
+        self.assertEqual(query.stdout.decode().splitlines()[1:], ["None\t[0.2,0.9]", "0\t0"])
+
     def test_raw_bytes_failure_review_parent_and_sql(self):
         d, result, end = self.execute(PY, "-c",
             r"import os,sys;os.write(1,b'\xff\r\n\0');os.write(2,b'error\r');sys.exit(17)", rc=17)

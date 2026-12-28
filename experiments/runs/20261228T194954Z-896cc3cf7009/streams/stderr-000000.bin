@@ -1,0 +1,15 @@
+test_crash_recovery_and_exclusion (test_ledger.LedgerTest.test_crash_recovery_and_exclusion) ... ok
+test_direct_training_blocked_and_dirty_preflight (test_ledger.LedgerTest.test_direct_training_blocked_and_dirty_preflight) ... ok
+test_historical_rank_array_preserves_payload (test_ledger.LedgerTest.test_historical_rank_array_preserves_payload) ... ok
+test_interrupted_and_missing_command (test_ledger.LedgerTest.test_interrupted_and_missing_command) ... ok
+test_large_binary_and_timestamp_order (test_ledger.LedgerTest.test_large_binary_and_timestamp_order) ... ok
+test_lfs_binary_restore_on_fresh_clone (test_ledger.LedgerTest.test_lfs_binary_restore_on_fresh_clone) ... ok
+test_missing_input_and_nonfinite_trace (test_ledger.LedgerTest.test_missing_input_and_nonfinite_trace) ... ok
+test_modified_inputs_and_tampering (test_ledger.LedgerTest.test_modified_inputs_and_tampering) ... ok
+test_raw_bytes_failure_review_parent_and_sql (test_ledger.LedgerTest.test_raw_bytes_failure_review_parent_and_sql) ... ok
+test_sync_to_bare_origin_and_rebuild (test_ledger.LedgerTest.test_sync_to_bare_origin_and_rebuild) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 7.507s
+
+OK

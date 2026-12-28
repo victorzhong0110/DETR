@@ -405,8 +405,13 @@ def index(db):
                 for line in f:
                     try:
                         event = json.loads(line)
+                        # Early D256 tie diagnostics used "rank" for an array of
+                        # scores. Preserve the raw JSON and leave process ID unknown.
+                        rank = event["rank"]
+                        if event["phase"] == "rank" and isinstance(rank, list):
+                            rank = None
                         db.execute("INSERT INTO events VALUES (?,?,?,?,?,?,?)", (
-                            d.name, event["at"], event["phase"], event["rank"],
+                            d.name, event["at"], event["phase"], rank,
                             event.get("epoch"), event.get("step"), line.decode()))
                     except (ValueError, KeyError, TypeError):
                         if end.get("status") == "completed":
