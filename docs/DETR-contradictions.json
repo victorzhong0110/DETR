@@ -1,0 +1,699 @@
+{
+  "generated": "2026-12-28",
+  "language": "zh",
+  "corpus": {
+    "repo": "victorzhong0110/DETR",
+    "bibliography": "docs/DETR-bibliography.md",
+    "papers_total": 176,
+    "zotero_collection": "DETR 文献 176 篇（全文 · 2026-12-28）",
+    "zotero_items_with_pdf": 176,
+    "extracted_chars": 10119207,
+    "extracted_pages": 2658,
+    "repo_vs_zotero": "176 vs 176 篇一致；但书目把 R22/R28/R51/R52 标为『待补全文』，本地 Zotero 这 4 篇已有全文，仓库文档落后于 Zotero 导入状态。"
+  },
+  "taxonomy": {
+    "A": "同一任务/基准上方向相反，且对照实验直接检验了同一机制",
+    "B": "结论相反但存在明确控制变量，泛化宣称被限制",
+    "C": "对同一现象给出不同的『主要原因』，彼此不完全互斥但无同设置互证"
+  },
+  "counts": {"total": 12, "A": 2, "B": 8, "C": 1, "B/C": 1, "excluded": 6},
+  "contradictions": [
+    {
+      "id": "C01",
+      "title": "切片推理是否有效：切片增益 vs 单次高分辨率",
+      "topic": "small object detection / slicing / resolution",
+      "severity": "A",
+      "conflict_statement": "SAHI 等报告切片推理显著提升 VisDrone 小目标 AP；R35 在同一基准上报告单次高分辨率（2048）胜过 1280+切片+box fusion，标准 SAHI 是最弱配置，认为切片收益多为分辨率效应。",
+      "sides": [
+        {
+          "label": "切片推理有效",
+          "code": "R32",
+          "item_id": 46,
+          "paper": "Slicing Aided Hyper Inference and Fine-tuning for Small Object Detection",
+          "authors": "Akyon 等",
+          "year": 2022,
+          "link": "https://arxiv.org/abs/2202.06934",
+          "evidence": [
+            "原句：'As seen from Table 1, SAHI increases object detection AP by 6.8%, 5.1% and 5.3%.'（FCOS/VFNet/TOOD）",
+            "加 SF 后累计 +12.7% / 13.4% / 14.5%；切片 640×640 与 400×400，25% overlap",
+            "基线为常规全图推理（低分辨率）"
+          ]
+        },
+        {
+          "label": "同向阵营（基线为低分辨率整图）",
+          "code": "R34",
+          "item_id": 48,
+          "paper": "MRU-YOLO: Marginal-Utility-Guided Selective Local Re-Observation for Small-Object Detection in UAV Imagery",
+          "authors": "J. Chen 等",
+          "year": 2026,
+          "link": "https://www.mdpi.com/2072-4292/18/16/2680",
+          "evidence": ["相对 YOLO11n-640，mAP50–95 在 SeaDronesSee ODv2 +2.32、VisDrone2019-DET +3.28 个百分点（三次独立运行）"]
+        },
+        {
+          "label": "单次高分辨率胜切片",
+          "code": "R35",
+          "item_id": 49,
+          "paper": "When Does Sliced Inference Pay Off? Resolution, Tiling and Dense Fusion for Small Object Detection",
+          "authors": "Becker 等",
+          "year": 2026,
+          "link": "https://arxiv.org/abs/2611.12657",
+          "evidence": [
+            "原句：'For every detector that could be trained at 2048 px (all but YOLOv12m), the single pass beats the 1280 px pass with tiles and box fusion, by 2.8–3.5 AP on val and 1.8–3.1 AP on test-dev (Tab. 1); standard SAHI is the weakest configuration.'",
+            "等算力：YOLOv10s@2048（128 GFLOPs）胜 YOLOv10m@1280（136 GFLOPs）+1.7 val / +1.6 test-dev；YOLO26s@2048 胜 YOLO26m@1280 +1.0 / +0.6，且算力少 20%（126 vs 157 GFLOPs）",
+            "DOTA 反例边界：'tiles with SCAHI beat the best single pass for every detector, by 4.3 to 5.6 mAP50 at 2048 px'"
+          ]
+        }
+      ],
+      "assessment": "分辨率与切片被混用：SAHI 基线是低分辨率整图，而每次切片分辨率固定时（640 tile @原生尺度 ≈ 整图 1280px 后目标尺寸），切片的优势被单次高分辨率追平。切片在图像远超可训练分辨率时仍有独立价值（DOTA）。",
+      "controlling_variables": ["baseline resolution", "trainable resolution", "compute budget", "image size vs trainable resolution"],
+      "discriminating_test": "同 detector、同训练预算，{单次 1280, 单次 2048, 1280+切片+box fusion, 2048+SAHI/SCAHI}，按目标尺寸分桶报告 AP 与延迟。"
+    },
+    {
+      "id": "C02",
+      "title": "动态 query 的收益来源：query 选择模块 vs 预算分配",
+      "topic": "dynamic query / tiny object detection",
+      "severity": "A",
+      "conflict_statement": "DQ-DETR、DG-DETR 将收益归因于（density-guided）动态 query 选择与计数；BUTR 在受控消融中显示动态 query 主要起『预算分配』作用，固定 query 数下不同选择方式总 AP 相同。",
+      "sides": [
+        {
+          "label": "选择/计数机制是来源",
+          "code": "R24",
+          "item_id": 38,
+          "paper": "DQ-DETR: DETR with Dynamic Query for Tiny Object Detection",
+          "authors": "Y.-X. Huang 等",
+          "year": 2024,
+          "link": "https://arxiv.org/abs/2404.03507",
+          "evidence": [
+            "AI-TOD-v2 30.2 AP（比 DINO-DETR* 25.9 高 +4.3；APvt 15.3 / APt 30.5 / APs 36.5 / APm 44.6）",
+            "消融（CC/DQS/FE）：25.9 → 28.1 / 29.1 → 30.2"
+          ]
+        },
+        {
+          "label": "选择/计数机制是来源",
+          "code": "R52",
+          "item_id": 66,
+          "paper": "DG-DETR: Density-guided dynamic query detection transformer for efficient tiny object detection",
+          "authors": "S. Wang & W. Yang",
+          "year": 2026,
+          "link": "https://doi.org/10.1016/j.imavis.2026.106190",
+          "evidence": [
+            "VisDrone 29.5 AP、AI-TOD 28.2 AP、UAVDT 19.2 AP",
+            "摘要：'validating the effectiveness of density-guided query allocation'"
+          ]
+        },
+        {
+          "label": "选择/计数机制是来源",
+          "code": "N46",
+          "item_id": 272,
+          "paper": "CrowdQuery: Density-Guided Query Module for Enhanced 2D and 3D Detection in Crowded Scenes",
+          "authors": "Marius Dähling 等",
+          "year": 2025,
+          "link": "https://arxiv.org/abs/2509.08738",
+          "evidence": ["density-guided query 模块（2D/3D），面向拥挤场景"]
+        },
+        {
+          "label": "机制主要是预算分配",
+          "code": "R53",
+          "item_id": 67,
+          "paper": "Dynamic Query as Budgeting for Tiny Object Detection",
+          "authors": "Y. Zhang 等",
+          "year": 2026,
+          "link": "https://arxiv.org/abs/2610.33430",
+          "evidence": [
+            "原句：'show that dynamic query primarily acts as budgeting—allocating decoder query capacity according to object density—rather than intricate query selection.'",
+            "原句：'when the query count is held fixed, replacing confidence-ranked Top-K with spatially distinct query selection yields the same overall AP on both AI-TOD-v2 and VisDrone (App. A)'",
+            "Dome-DETR PAQI 消融：完整 35.1/29.3；去 Mask 35.1(±0.0)/29.3；去 NMS 35.1/29.3；去 Split 32.8(−2.3)/29.2(−0.1)",
+            "固定 Top-K：AI-TOD-v2 K=300/600/900 = 34.6/35.0/35.1；VisDrone K=300/400/600 = 29.1/29.3/29.4",
+            "作者注：PAQI 相对固定预算的优势集中在少见的稠密长尾、被总体 AP 稀释",
+            "BUTR-L 35.7 AP @47.8 FPS（AI-TOD-v2）、29.8 AP @42.1 FPS（VisDrone），800×800，T4"
+          ]
+        }
+      ],
+      "assessment": "受控消融层面 A 级；但不得直接拿 DQ-DETR 30.2 与 BUTR 35.7 对比绝对数值（backbone、训练设置不同）。冲突的只是机制归因：『预算多少』与『选哪些』被混在一起报告。",
+      "controlling_variables": ["query count held fixed vs dynamic", "selection method (confidence Top-K vs DDQ-style spatially distinct)", "backbone/training budget"],
+      "discriminating_test": "{固定 K∈{300,600}} × {confidence Top-K, DDQ-style 空间选择} 与 {density budget K(x)+Top-K(x)} 的 2×2 对照；报告整体 AP、APvt/APt、稠密/稀疏子集 AP、FPS、平均 query 数。"
+    },
+    {
+      "id": "C03",
+      "title": "解码器是否需要多尺度特征",
+      "topic": "multi-scale decoder features",
+      "severity": "B",
+      "conflict_statement": "Mask DINO 称解码器用更多 feature scale 持续提升性能（+4.7 box AP）；ReDHF 称 DETR 类丢弃最高分辨率特征应被复活（tiny 数据集 +1.4~+1.6）；Plain DETR 称单尺度 P3 可匹配甚至超过多尺度解码器。",
+      "sides": [
+        {
+          "label": "多尺度特征持续有益",
+          "code": "N74",
+          "item_id": 328,
+          "paper": "Mask DINO: Towards A Unified Transformer-based Framework for Object Detection and Segmentation",
+          "authors": "Feng Li 等",
+          "year": 2023,
+          "link": "https://arxiv.org/abs/2206.02777",
+          "evidence": [
+            "Table 10（COCO 50 epoch，box/mask AP）：single scale(1/8) 45.8/45.1；3 scales 50.5/45.8；4 scales 50.5/46.0",
+            "原句：'using more feature scales in the decoder consistently improves the performance'"
+          ]
+        },
+        {
+          "label": "高分辨率特征应复活",
+          "code": "N16",
+          "item_id": 212,
+          "paper": "Reviving the Discarded High-Resolution Feature for Transformer-Based Tiny Object Detection",
+          "authors": "Zehao Wang 等",
+          "year": 2026,
+          "link": "https://arxiv.org/abs/2611.07994",
+          "evidence": [
+            "摘要：'DETR-like detectors often discard [the highest-resolution feature] due to its large computational cost, while directly reintroducing this feature also brings dense background noise.'",
+            "最佳 ReDHF 相对基线：+1.4 AP（AI-TOD-v2）、+1.6 AP（VisDrone）、+1.5 AP（SODA-D），tiny/small 增益最明显"
+          ]
+        },
+        {
+          "label": "单尺度解码器可匹配多尺度",
+          "code": "N67",
+          "item_id": 314,
+          "paper": "DETR Does Not Need Multi-Scale or Locality Design",
+          "authors": "Lin 等",
+          "year": 2023,
+          "link": "https://openaccess.thecvf.com/content/ICCV2023/papers/Lin_DETR_Does_Not_Need_Multi-Scale_or_Locality_Design_ICCV_2023_paper.pdf",
+          "evidence": [
+            "Table 5（COCO，Swin）：多尺度 (C3,C4,C5)→(P3,P4,P5) 无 MIM 49.6 / 有 MIM 51.1；单尺度 P3 无 MIM 49.7 / 有 MIM 50.9；P4 有 MIM 51.0；P5 无 MIM 47.0 / 有 MIM 50.3",
+            "原句：'Multi-scale feature maps for the decoder can be removed. ... using high-resolution feature maps can match or even surpass the performance of using multi-scale feature maps.'",
+            "BoxRPB 相对 37.2 AP 的 plain DETR baseline +8.9 mAP；MIM pretraining 'proves crucial for remedying dependencies on the multi-scale feature maps'；Swin-L+O365 63.9 mAP"
+          ]
+        }
+      ],
+      "assessment": "B。差异由 backbone 是否层次化、解码器算子（全局注意力+BoxRPB+MIM vs deformable attention）、目标尺寸分布（COCO vs AI-TOD/VisDrone）共同决定；三篇没有在同一 backbone、同一算子、同一数据集上对照。",
+      "controlling_variables": ["hierarchical backbone (Swin) vs ResNet", "decoder operator (global attention + BoxRPB/MIM vs deformable attention)", "dataset target-size distribution (COCO vs tiny)"],
+      "discriminating_test": "同一 backbone 上三臂：单尺度 P3、单尺度 P5、多尺度 P3–P5；跨 COCO 与 AI-TOD-v2；分别开关 MIM 预训练与 BoxRPB/deformable 算子。"
+    },
+    {
+      "id": "C04",
+      "title": "小目标瓶颈：加 P2 高分辨率头 vs 细粒度类别混淆（TT100K）",
+      "topic": "small object detection / P2 head / fine-grained classification",
+      "severity": "B",
+      "conflict_statement": "主流小目标文献认为高分辨率特征图/更大输入是最有效手段；R37 在同一 YOLO26n 上加 P2 头使 45 类 mAP@0.5 从 73.1 降到 72.7，称瓶颈是 fine-grained inter-class confusion 而非 feature resolution。",
+      "sides": [
+        {
+          "label": "高分辨率特征/头是有效手段",
+          "code": "R31",
+          "item_id": 45,
+          "paper": "QueryDet: Cascaded Sparse Query for Accelerating High-Resolution Small Object Detection",
+          "authors": "C. Yang 等",
+          "year": 2022,
+          "link": "https://arxiv.org/abs/2103.09136",
+          "evidence": [
+            "原句：'The most common and effective way to promote small object detection is to use high-resolution images or feature maps.'"
+          ]
+        },
+        {
+          "label": "高分辨率特征/头是有效手段",
+          "code": "N16",
+          "item_id": 212,
+          "paper": "Reviving the Discarded High-Resolution Feature for Transformer-Based Tiny Object Detection",
+          "authors": "Zehao Wang 等",
+          "year": 2026,
+          "link": "https://arxiv.org/abs/2611.07994",
+          "evidence": ["+1.4/+1.6/+1.5 AP on AI-TOD-v2/VisDrone/SODA-D"]
+        },
+        {
+          "label": "瓶颈是类别粒度",
+          "code": "R37",
+          "item_id": 51,
+          "paper": "A Coarse-to-Fine Cascade for Fine-Grained Small-Object Traffic Sign Detection: Revisiting the Category-Granularity Bottleneck",
+          "authors": "J. Liu 等",
+          "year": 2026,
+          "link": "https://www.mdpi.com/1424-8220/26/22/7097",
+          "evidence": [
+            "原句：'... rather than feature resolution: on an identical YOLO26n, adding a P2 head to detect all 45 classes slightly lowers the mean average precision at an IoU threshold of 0.5 (mAP@0.5) from 73.1% to 72.7%, whereas merging the 45 classes into three semantic coarse categories ... raises it to 89.7%.'",
+            "Table 2（3 seeds）：45 fine No P2 73.15±0.60 / 54.30±0.52；45 fine Yes P2 72.73±0.99 / 55.04±0.46；3 coarse No P2 88.72±0.26 / 62.35±0.21；3 coarse Yes P2 89.66±0.08 / 63.90±0.16（前为 mAP@0.5，后为 mAP@0.5:0.95）",
+            "级联：45 类 89.5% mAP@0.5、68.5% mAP@0.5:0.95，比 YOLO26n 直接基线高 16.4 点，4.11M 参数、3.77 GFLOPs"
+          ]
+        }
+      ],
+      "assessment": "B。P2 对 mAP@0.5:0.95 是正增益（54.30→55.04）、只对 mAP@0.5 是负增益：高分辨率头改善定位而不解决类别混淆。数据集类别粒度与混淆程度是隐藏变量。",
+      "controlling_variables": ["dataset category granularity", "metric threshold (mAP@0.5 vs mAP@0.5:0.95)", "localization vs classification bottleneck"],
+      "discriminating_test": "在相同 detector 上做 {P2 on/off} × {细类 vs 粗类} 的 2×2，同时报 mAP@0.5 与 mAP@0.5:0.95。"
+    },
+    {
+      "id": "C05",
+      "title": "解码器自注意力（SA）的作用：必不可少 vs 可消融",
+      "topic": "decoder self-attention ablation",
+      "severity": "B",
+      "conflict_statement": "DS-Det 报告 DINO 去掉 SA 掉 4.9 AP（AR 仅掉 0.6），认为 SA 显著减少误检；Knife 按比例消融 MHSA 投影权重，发现对回归影响极小、甚至高比例时分类略升；Dual-R-DETR 发现对称 SA 制造同目标 query 竞争。",
+      "sides": [
+        {
+          "label": "SA 必不可少",
+          "code": "N35",
+          "item_id": 250,
+          "paper": "DS-Det: Single-Query Paradigm and Attention Disentangled Learning for Flexible Object Detection",
+          "authors": "Guiping Cao",
+          "year": 2025,
+          "link": "https://arxiv.org/abs/2507.19807",
+          "evidence": [
+            "原句：'Removing SA causes a 4.9% AP drop, but only a 0.6% average recall (AR) decrease. It suggests that SA significantly reduces false positives.'",
+            "Table 2（DINO R50 12ep）：SA ✓ 49.0 / AR 72.7；SA ✗ 44.1（-4.9）/ 72.1（-0.6）；Binary 46.8 vs Binary-NMS 47.5，增益与 NMS 相当"
+          ]
+        },
+        {
+          "label": "SA 可大幅消融",
+          "code": "N51",
+          "item_id": 282,
+          "paper": "Detection Transformers Under the Knife: A Neuroscience-Inspired Approach to Ablations",
+          "authors": "Nils Hütten 等",
+          "year": 2025,
+          "link": "https://arxiv.org/abs/2507.21723",
+          "evidence": [
+            "原句：'ablating the decoder MHSA had minimal impact on regression and even slightly improved classification at higher ablation levels'",
+            "DINO QE 稀疏度 58% vs DETR/DDETR ≈4%；完全消融 static content queries +0.03 mgIoU / +1.15 F1（未掉点）"
+          ]
+        },
+        {
+          "label": "SA 有竞争代价",
+          "code": "N02",
+          "item_id": 184,
+          "paper": "Dual-R-DETR: Resolving Query Competition with Pairwise Routing in Transformer Decoders",
+          "authors": "Ye Zhang 等",
+          "year": 2026,
+          "link": "https://arxiv.org/abs/2512.13876",
+          "evidence": [
+            "Deformable-DETR++ R50 baseline 46.8 mAP；suppressor 47.8（+1.0）；delegator 47.2（+0.4）；两者 48.1（+1.3）"
+          ]
+        }
+      ],
+      "assessment": "B。消融粒度不同（权重按比例置零 vs 整模块移除）、模型/训练不同；SA 同时承担去重（DS-Det）与制造同目标竞争（Dual-R-DETR）两种作用。",
+      "controlling_variables": ["ablation granularity (partial weight vs full module)", "model family (DINO vs Deformable-DETR++)", "training schedule"],
+      "discriminating_test": "同模型下比较 {全 SA, SA 权重按比例置零, 无 SA} 并配合 NMS 开关与 query 数扫描。"
+    },
+    {
+      "id": "C06",
+      "title": "编码器 token 稀疏化：几乎不掉点 vs 显著掉点",
+      "topic": "encoder token sparsification",
+      "severity": "B",
+      "conflict_statement": "Sparse DETR 称只更新 10% encoder token 仍优于 Deformable DETR；Focus-DETR 称同一稀疏化加到 learnable queries 模型上显著掉点（DINO 50.9→48.2）。",
+      "sides": [
+        {
+          "label": "稀疏化几乎不掉点",
+          "code": "R23",
+          "item_id": 37,
+          "paper": "Sparse DETR: Efficient End-to-End Object Detection with Learnable Sparsity",
+          "authors": "Roh 等",
+          "year": 2022,
+          "link": "https://arxiv.org/abs/2111.14330",
+          "evidence": [
+            "原句：'the detection performance hardly deteriorates even if only a part of the encoder token is updated.'",
+            "原句：'Sparse DETR achieves better performance than Deformable DETR even with only 10% encoder tokens on the COCO dataset'；计算 -38%，FPS +42%"
+          ]
+        },
+        {
+          "label": "稀疏化对 learnable queries 掉点",
+          "code": "N65",
+          "item_id": 310,
+          "paper": "Less is More: Focus Attention for Efficient DETR",
+          "authors": "Dehua Zheng 等",
+          "year": 2023,
+          "link": "https://arxiv.org/abs/2307.12612",
+          "evidence": [
+            "原句：'sparse DETR will cause significant performance degradation when using learnable queries'",
+            "Table 3：DINO 50.9 → +Sparse DETR(α=0.3) 48.2（-2.7）；DN-Deformable-DETR 48.6 → 47.4（-1.2）；Deformable(learnable) 45.4 → 43.5（-1.9）",
+            "Table 1：DINO 279 GFLOPs → +Sparse 152 → +Focus-DETR 154；DINO 50.4（+Focus）"
+          ]
+        }
+      ],
+      "assessment": "B。变量是模型类型（one-stage Deformable-DETR vs learnable-query/强模型 DINO）与 token 选择模块与前景的相关性；Sparse DETR 结论不能外推到所有 DETR。",
+      "controlling_variables": ["learnable queries vs two-stage deformable queries", "model strength / training schedule", "token selector quality"],
+      "discriminating_test": "在同一 DETR 变体上做 {稀疏化 α=0.1/0.3/0.5} × {learnable vs two-stage}，报告 AP 与 token 选择相关性。"
+    },
+    {
+      "id": "C07",
+      "title": "DETR 慢收敛的主要原因：五种归因并立",
+      "topic": "slow convergence attribution",
+      "severity": "C",
+      "conflict_statement": "TSP 归因于交叉注意力；Conditional DETR 归因于内容嵌入质量；DAB-DETR 归因于各层复用可学习 query；DN-DETR 归因于二分匹配不稳定；Group/H/Co-DETR 归因于正样本过少；Efficient DETR 归因于对象容器随机初始化。",
+      "sides": [
+        {
+          "label": "交叉注意力",
+          "code": "N90",
+          "item_id": 360,
+          "paper": "Rethinking Transformer-based Set Prediction for Object Detection",
+          "authors": "Zhiqing Sun 等",
+          "year": 2020,
+          "link": "https://arxiv.org/abs/2011.10881",
+          "evidence": ["原句：'the cross-attention module ... is mainly responsible for the slow convergence'"]
+        },
+        {
+          "label": "内容嵌入质量",
+          "code": "S01",
+          "item_id": 362,
+          "paper": "Conditional DETR for Fast Training Convergence",
+          "authors": "Depu Meng 等",
+          "year": 2021,
+          "link": "https://arxiv.org/abs/2108.06152",
+          "evidence": ["原句：'cross-attention in DETR relies highly on the content embeddings ... increases the need for high-quality content embeddings and thus the training difficulty'", "论文报告收敛快 6.7×（R50/R101）/10×（DC5）"]
+        },
+        {
+          "label": "可学习 query 未逐层适配",
+          "code": "S02",
+          "item_id": 364,
+          "paper": "DAB-DETR: Dynamic Anchor Boxes are Better Queries for DETR",
+          "authors": "Shilong Liu 等",
+          "year": 2022,
+          "link": "https://arxiv.org/abs/2201.12329",
+          "evidence": ["图 1 原句：'DETR uses the learnable queries for all the layers without any adaptation, which accounts for its slow training convergence'"]
+        },
+        {
+          "label": "二分匹配不稳定",
+          "code": "S03",
+          "item_id": 366,
+          "paper": "DN-DETR: Accelerate DETR Training by Introducing Query DeNoising",
+          "authors": "Feng Li 等",
+          "year": 2022,
+          "link": "https://arxiv.org/abs/2203.01305",
+          "evidence": ["原句：'the slow convergence results from the instability of bipartite graph matching which causes inconsistent optimization goals in early training stages'"]
+        },
+        {
+          "label": "正样本稀疏（一对一监督）",
+          "code": "S05",
+          "item_id": 370,
+          "paper": "Group DETR: Fast DETR Training with Group-Wise One-to-Many Assignment",
+          "authors": "Qiang Chen 等",
+          "year": 2023,
+          "link": "https://arxiv.org/abs/2207.13085",
+          "evidence": ["一组多对一匹配增加正样本监督（同族：H-DETR S06 item 372, Co-DETR S07 item 374）"]
+        },
+        {
+          "label": "对象容器随机初始化",
+          "code": "S12",
+          "item_id": 384,
+          "paper": "Efficient DETR: Improving End-to-End Object Detector with Dense Prior",
+          "authors": "Zhuyu Yao 等",
+          "year": 2021,
+          "link": "https://arxiv.org/abs/2104.01318",
+          "evidence": ["原句：'the random initialization of object containers, which include object queries and reference points, is mainly responsible for the requirement of multiple iterations'"]
+        }
+      ],
+      "assessment": "C。各归因可在同一网络同时成立，每篇的『mainly responsible』只在自家消融里成立；库内没有同设置互证。引用时只能写『一种归因』。",
+      "controlling_variables": ["training schedule", "backbone", "decoder depth", "matching strategy"],
+      "discriminating_test": "同 DETR 基线下同时开关 {条件空间 query, 去噪分支, 多对一辅助头, 容器初始化}，比较各臂达到 90% 目标 AP 所需 epoch。"
+    },
+    {
+      "id": "C08",
+      "title": "分辨率方向：降低有时更好 vs 提高更划算",
+      "topic": "adaptive resolution",
+      "severity": "B",
+      "conflict_statement": "DRNet、AdaScale、SNIP 报告更小或更低的分辨率/尺度有时更好；R35 报告同算力下更高分辨率（2048 单次）优于更大模型或更低分辨率+切片。",
+      "sides": [
+        {
+          "label": "更低分辨率有时更好",
+          "code": "R06",
+          "item_id": 21,
+          "paper": "Dynamic Resolution Network",
+          "authors": "M. Zhu 等",
+          "year": 2021,
+          "link": "https://arxiv.org/abs/2106.02898",
+          "evidence": ["原句：'the predictor learns the smallest resolution that can retain and even exceed the original recognition accuracy for each image'"]
+        },
+        {
+          "label": "更低分辨率有时更好",
+          "code": "R08",
+          "item_id": 23,
+          "paper": "AdaScale: Towards Real-time Video Object Detection Using Adaptive Scaling",
+          "authors": "Chin 等",
+          "year": 2019,
+          "link": "https://arxiv.org/abs/1902.02910",
+          "evidence": [
+            "原句：'re-scaling the image to a lower resolution will sometimes produce better accuracy'",
+            "ImageNet VID / mini YouTube-BoundingBoxes：+1.3 / +2.7 mAP，1.6× / 1.8× 加速"
+          ]
+        },
+        {
+          "label": "不变性需要多尺度训练",
+          "code": "R14",
+          "item_id": 29,
+          "paper": "An Analysis of Scale Invariance in Object Detection – SNIP",
+          "authors": "Singh & Davis",
+          "year": 2018,
+          "link": "https://openaccess.thecvf.com/content_cvpr_2018/CameraReady/0552.pdf",
+          "evidence": ["原句：'Contrary to the popular belief that deep neural networks can learn to cope with large variations in scale given enough training data, we show that SNIP offers significant improvements (3.5%)'"]
+        },
+        {
+          "label": "更高分辨率更划算",
+          "code": "R35",
+          "item_id": 49,
+          "paper": "When Does Sliced Inference Pay Off? Resolution, Tiling and Dense Fusion for Small Object Detection",
+          "authors": "Becker 等",
+          "year": 2026,
+          "link": "https://arxiv.org/abs/2611.12657",
+          "evidence": [
+            "YOLOv10s@2048（128 GFLOPs）胜 YOLOv10m@1280（136 GFLOPs）+1.7 AP(val) / +1.6 AP(test-dev)",
+            "YOLO26s@2048 胜 YOLO26m@1280 +1.0 / +0.6（126 vs 157 GFLOPs）"
+          ]
+        }
+      ],
+      "assessment": "B。任务（视频/通用 vs 航拍小目标）、目标视尺寸、训练分布不同；最优输入分辨率由这些变量决定，不是单调方向。",
+      "controlling_variables": ["object apparent size in pixels", "task/dataset", "training resolution distribution", "compute budget"],
+      "discriminating_test": "同一 detector 在固定算力下扫描输入分辨率 {640, 1280, 2048}（训练与推理匹配），按目标尺寸分桶报告 AP 与延迟。"
+    },
+    {
+      "id": "C09",
+      "title": "蒸馏：普适增益 vs 无效甚至掉点",
+      "topic": "knowledge distillation",
+      "severity": "B",
+      "conflict_statement": "KD-DETR 报告 +2.6~+5.2 AP 的普适增益；DETRDistill 称 consistently +2.0 mAP；D-FINE 报告 logit mimicking 52.6（基线 53.0）、feature imitation 52.9 掉点；RT-DETRv4 报告对齐 S3/S4/S5 与 hybrid 无增益、仅 F5 对齐 +0.5。",
+      "sides": [
+        {
+          "label": "蒸馏普适有效",
+          "code": "N63",
+          "item_id": 306,
+          "paper": "KD-DETR: Knowledge Distillation for Detection Transformer with Consistent Distillation Points Sampling",
+          "authors": "Yu Wang 等",
+          "year": 2024,
+          "link": "https://arxiv.org/abs/2211.08071",
+          "evidence": [
+            "DAB-DETR +5.2/+3.6（R18/R50）、Deformable DETR +3.6/+3.8、DINO +4.4/+2.6；超过 DETRDistill 1.7%",
+            "同一篇 Table 1：基线 36.2；inconsistent points 35.1（-1.1）；Similar Foreground 37.2；Similar General 37.4"
+          ]
+        },
+        {
+          "label": "蒸馏普适有效",
+          "code": "N79",
+          "item_id": 338,
+          "paper": "DETRDistill: A Universal Knowledge Distillation Framework for DETR-families",
+          "authors": "Jiahao Chang 等",
+          "year": 2023,
+          "link": "https://arxiv.org/abs/2211.10156",
+          "evidence": ["原句：'consistently improves various DETRs by more than 2.0 mAP, even surpassing their teacher models.'"]
+        },
+        {
+          "label": "传统蒸馏无效/掉点",
+          "code": "S09",
+          "item_id": 378,
+          "paper": "D-FINE: Redefine Regression Task in DETRs as Fine-grained Distribution Refinement",
+          "authors": "Yansong Peng 等",
+          "year": 2025,
+          "link": "https://arxiv.org/abs/2410.13842",
+          "evidence": [
+            "Table 5：baseline 53.0；Logit Mimicking 52.6；Feature Imitation 52.9；baseline+FDR 53.8；Localization Distill. 53.7；GO-LSD 54.5",
+            "原句：'traditional KD methods like Logit Mimicking and Feature Imitation have proven inefficient for detection tasks and can even cause performance drops'"
+          ]
+        },
+        {
+          "label": "对齐位置与损失决定成败",
+          "code": "N44",
+          "item_id": 268,
+          "paper": "RT-DETRv4: Painlessly Furthering Real-Time Object Detection with Vision Foundation Models",
+          "authors": "Zijun Liao 等",
+          "year": 2025,
+          "link": "https://arxiv.org/abs/2510.25257",
+          "evidence": [
+            "Table 3（DEIM-L baseline 53.8）：S3 53.7、S4 53.7、S5 53.8、S3+S4+S5 53.7、Hybrid 53.8、AIFI F5 54.3（+0.5）",
+            "Table 6（DEIM-M baseline 52.5）：MSE 52.7（+0.2）、Cosine Similarity 53.7（+1.2）"
+          ]
+        }
+      ],
+      "assessment": "B。两边的『蒸馏』指不同对象（跨容量 teacher-student + consistent distillation points vs 同规模/同头对齐/朴素 mimicking）；结果取决于损失（cosine vs MSE）、对齐位置（F5 only）与蒸馏点定义。",
+      "controlling_variables": ["teacher-student capacity gap", "distillation loss (MSE vs cosine)", "alignment position (F5 vs S3/S4/S5)", "logit vs feature"],
+      "discriminating_test": "同一 student 下 2×2：{logit vs feature} × {consistent points vs direct alignment}，并分别报 baseline 与各损失。"
+    },
+    {
+      "id": "C10",
+      "title": "预训练：不必要 vs 关键",
+      "topic": "pretraining",
+      "severity": "B/C",
+      "conflict_statement": "Le-DETR 称只用 IN-1K+COCO、节省约 80% 预训练图像即可达实时 SOTA，『昂贵预训练不必要』；Plain DETR/Group DETR v2/DEIMv2/RT-DETRv4 显示 MIM/O365/VFM 预训练是关键增益。",
+      "sides": [
+        {
+          "label": "预训练不必要",
+          "code": "N13",
+          "item_id": 206,
+          "paper": "Le-DETR: Revisiting Real-Time Detection Transformer with Efficient Encoder Design",
+          "authors": "Jiannan Huang 等",
+          "year": 2026,
+          "link": "https://arxiv.org/abs/2602.21010",
+          "evidence": [
+            "原句：'strong performance without the need for complex and computationally expensive pretraining'；'saving about 80% images in pre-training stage'",
+            "M/L/X 52.9/54.3/55.1 mAP（COCO Val2017）",
+            "原文内部小矛盾：摘要 4.45/5.01/6.68 ms vs 引言 4.73/5.01/6.68 ms（RTX4090）"
+          ]
+        },
+        {
+          "label": "MIM 预训练关键",
+          "code": "N67",
+          "item_id": 314,
+          "paper": "DETR Does Not Need Multi-Scale or Locality Design",
+          "authors": "Lin 等",
+          "year": 2023,
+          "link": "https://openaccess.thecvf.com/content/ICCV2023/papers/Lin_DETR_Does_Not_Need_Multi-Scale_or_Locality_Design_ICCV_2023_paper.pdf",
+          "evidence": [
+            "摘要：'masked image modeling (MIM)-based backbone pre-training ... proves crucial for remedying dependencies on the multi-scale feature maps'",
+            "Table 5c：单尺度 backbone C5→P4 无 MIM 48.0 → 有 MIM 50.9"
+          ]
+        },
+        {
+          "label": "大规模预训练关键",
+          "code": "N86",
+          "item_id": 352,
+          "paper": "Group DETR v2: Strong Object Detector with Encoder-Decoder Pretraining",
+          "authors": "Qiang Chen 等",
+          "year": 2022,
+          "link": "https://arxiv.org/abs/2211.03594",
+          "evidence": ["IN-1K + O365；ViT-Huge 64.5 mAP（COCO test-dev，带 TTA）"]
+        },
+        {
+          "label": "VFM/DINOv3 预训练关键",
+          "code": "N45",
+          "item_id": 270,
+          "paper": "Real-Time Object Detection Meets DINOv3",
+          "authors": "Shihua Huang 等",
+          "year": 2025,
+          "link": "https://arxiv.org/abs/2509.20787",
+          "evidence": ["大模型用 DINOv3-pretrained/distilled backbone；DEIMv2 的精度来源之一"]
+        }
+      ],
+      "assessment": "B/C。目标与预算不同：实时小模型在 IN-1K+COCO 内追平大预训练模型，而极限精度/无强先验 plain 架构/标签效率场景依赖 MIM/O365/VFM；『预训练』的含义也不同（监督 ImageNet vs MIM vs O365 vs VFM 蒸馏）。",
+      "controlling_variables": ["detector size/family", "budget (images, compute)", "pretraining type", "target (real-time vs max accuracy)"],
+      "discriminating_test": "同一实时 detector 上 {IN-1K 监督} vs {+MIM} vs {+O365 预训练} vs {VFM 蒸馏}，固定训练 epoch 与评测。"
+    },
+    {
+      "id": "C11",
+      "title": "半监督检测 SOTA 归属：Semi-DETR 原文 vs 第三方 k-shot 复现",
+      "topic": "semi-supervised object detection",
+      "severity": "B",
+      "conflict_statement": "Semi-DETR 原文称在 COCO/Pascal VOC SSOD 设置上以明显优势超过所有 SOTA；第三方 k-shot 协议复现显示 MixPL 在 1-shot/150-shot 上总体更好（1-shot COCO 8.80 vs 6.00；VOC 150-shot 63.10 vs 55.90），Semi-DETR 只在 COCO 150-shot 略微反超。",
+      "sides": [
+        {
+          "label": "Semi-DETR 全面 SOTA",
+          "code": "N73",
+          "item_id": 326,
+          "paper": "Semi-DETR: Semi-Supervised Object Detection with Detection Transformers",
+          "authors": "Jiacheng Zhang 等",
+          "year": 2023,
+          "link": "https://arxiv.org/abs/2307.08095",
+          "evidence": ["原句：'outperforms all state-of-the-art methods by clear margins under various SSOD settings on both MS COCO and Pascal VOC benchmark datasets'；未提及 MixPL"]
+        },
+        {
+          "label": "MixPL 总体更好",
+          "code": "N11",
+          "item_id": 202,
+          "paper": "Practical Insights into Semi-Supervised Object Detection Approaches",
+          "authors": "Chaoxin Wang 等",
+          "year": 2026,
+          "link": "https://arxiv.org/abs/2601.13380",
+          "evidence": [
+            "Table 5（k-shot per class）：COCO 1-shot MixPL 8.80 vs Semi-DETR 6.00；COCO 150-shot 41.60 vs 42.20；VOC 150-shot 63.10 vs 55.90；Beetle 150-shot 71.10 vs 65.10",
+            "结论大体为 MixPL 更好、Semi-DETR closely behind；Consistent-Teacher 精度较低但延迟约 9.8 ms vs 37.2/43 ms"
+          ]
+        }
+      ],
+      "assessment": "B。协议不同（标准 COCO 百分比标签划分 vs 每类 k-shot 平衡子集）、评价指标与是否公平调参不同；属第三方复现差异，非严格矛盾。",
+      "controlling_variables": ["label protocol (COCO fold vs k-shot balanced)", "whether MixPL was compared", "implementation/tuning"],
+      "discriminating_test": "同协议（k-shot 与 COCO fold 各一套）同 backbone 下对比 MixPL 与 Semi-DETR，报告 1/5/10/150-shot。"
+    },
+    {
+      "id": "C12",
+      "title": "置信度校准是否伤检测 mAP",
+      "topic": "confidence calibration",
+      "severity": "B",
+      "conflict_statement": "N23 报告校准指标提升 4.0–11.5 同时保持检测精度（温度缩放类单调映射不改 argmax）；R44 报告条件直方图分箱校准后 AP 从 40.1 掉到 35.7。",
+      "sides": [
+        {
+          "label": "校准可保检测精度",
+          "code": "N23",
+          "item_id": 226,
+          "paper": "Calibrating Probabilistic Object Detectors with Annotator Disagreement",
+          "authors": "Zhi Qin Tan 等",
+          "year": 2026,
+          "link": "https://arxiv.org/abs/2605.24722",
+          "evidence": ["原句：'achieves an improvement in the mean calibration metric by 4.0−11.5 ... while preserving detection accuracy'"]
+        },
+        {
+          "label": "校准可保检测精度",
+          "code": "S29",
+          "item_id": 418,
+          "paper": "On Calibration of Modern Neural Networks",
+          "authors": "Chuan Guo 等",
+          "year": 2017,
+          "link": "https://arxiv.org/abs/1706.04599",
+          "evidence": ["温度缩放为单调变换，不改 argmax → 分类精度保持"]
+        },
+        {
+          "label": "校准伤 mAP",
+          "code": "R44",
+          "item_id": 58,
+          "paper": "The Box Size Confidence Bias Harms Your Object Detector",
+          "authors": "Gilg 等",
+          "year": 2023,
+          "link": "https://openaccess.thecvf.com/content/WACV2023/papers/Gilg_The_Box_Size_Confidence_Bias_Harms_Your_Object_Detector_WACV_2023_paper.pdf",
+          "evidence": [
+            "Table 1（CenterNet Hourglass, COCO 60:40）：未校准 40.10 mAP / 58.82 mAP50；条件直方图分箱（7 bins）35.71（−4.39）/ 53.25（−5.57）",
+            "原句：'This result seems to contradict our initial reasoning and formal proof.'",
+            "Linear Interpolation 37.54（−2.56）；Added Bounds 37.79（−2.31）"
+          ]
+        }
+      ],
+      "assessment": "B。检测 AP 依赖置信度排序；带平坦区的直方图分箱打破细粒度排序导致掉 AP，而单调映射（温度缩放）保留 AP。与多尺度融合无直接关系，但对『先校准再算增益』的实验设计有警示。",
+      "controlling_variables": ["monotone vs non-monotone confidence mapping", "metric (calibration error vs AP ranking)", "binning flat regions / ties"],
+      "discriminating_test": "同一 detector 上比较 {无校准, 温度缩放, 等距直方图分箱, 保序分箱}，同时报 ECE 与 mAP/mAP50。"
+    }
+  ],
+  "excluded_pseudo_contradictions": [
+    {"pair": "DEIMv2 N45 vs D-FINE S09", "reason": "DEIMv2 仅在超轻模型 Pico/Femto/Atto 去掉 FGL/DDF，D-FINE 最小模型 10.2M（S）远大于 1.5M→0.49M；不是同规模对照。"},
+    {"pair": "Mask DINO N74 文内称 Mask2Former 多尺度对分割无用", "reason": "Mask2Former 不在本库，是二手引用，且与 Mask DINO Table 10 的实验对象不同（检测+分割 vs 分割、不同架构）。"},
+    {"pair": "RT-DETR R20 vs YOLOv10 S20 / LW-DETR N60 / YOLOv12 / Le-DETR", "reason": "实时排名差异来自年份、硬件、延迟测量与 NMS 设置不同，非同一实验。"},
+    {"pair": "CLoCKDistill N32 关于 encoder memory 的结论", "reason": "针对领域普遍认知，不是库内论文实验结论的反面。"},
+    {"pair": "Box Size Confidence Bias R44 的 'contradicts our initial reasoning'", "reason": "同文内部对初始推导的修正，不是跨论文矛盾。"},
+    {"pair": "Oriented Semi-DETR N25 对 Semi-DETR 的指正", "reason": "损失公式歧义纠错，不是实验结论相反。"}
+  ],
+  "experiments": [
+    {
+      "id": "E1",
+      "topic": "切片 vs 单次高分辨率",
+      "dataset": "VisDrone",
+      "design": "同 detector（如 YOLOv10s、YOLO26s），同训练预算：{单次 1280, 单次 2048, 1280+切片+box fusion, 2048+SAHI/SCAHI}",
+      "metrics": ["AP", "AP50", "AP_t/AP_s/AP_m", "latency", "GFLOPs"],
+      "criterion": "若单次 2048 ≥ 1280+切片 且差值 ≥ 1.0 AP 且延迟更低 → 该设置下切片收益可被分辨率替代；若 1280+切片 ≥ 单次 2048 + 1.0 AP → 切片有独立机制。"
+    },
+    {
+      "id": "E2",
+      "topic": "浅层特征/多尺度解码器 × 目标尺寸",
+      "dataset": "COCO 与 AI-TOD-v2/VisDrone",
+      "design": "同一 backbone 三臂 {单尺度 P3, 单尺度 P5, 多尺度 P3–P5}；开关 MIM 预训练与 BoxRPB/deformable 算子",
+      "metrics": ["AP", "AP_s/AP_m/AP_l", "mAP@0.5", "mAP@0.5:0.95"],
+      "criterion": "若 COCO 上单尺度 P3 与多尺度差距 ≤0.5 AP 而 AI-TOD-v2 上 ≥2 AP → 浅层/多尺度收益随目标尺寸增大成立；若两边均无差距 → 该 backbone 下浅层假设被否定。"
+    },
+    {
+      "id": "E3",
+      "topic": "动态 query：预算 vs 选择",
+      "dataset": "AI-TOD-v2 与 VisDrone",
+      "design": "{固定 K∈{300,600}} × {confidence Top-K, DDQ-style 空间选择}，加 {density budget K(x)+Top-K(x)}；同 backbone、同训练预算、统一 FPS 测法",
+      "metrics": ["AP", "AP_vt/AP_t", "dense/sparse 子集 AP", "FPS", "平均 query 数"],
+      "criterion": "若固定 K=600 与 dynamic budget 总 AP 差 ≤0.3 且稠密子集差 ≤1.0 → 预算解释成立、复杂选择模块无独立贡献；若固定 K 在稠密子集掉 ≥2 AP 且稀疏子集无法弥补 → 预算必要但不充分。"
+    },
+    {
+      "id": "E4",
+      "topic": "固定融合 vs 动态权重（对应 AGENTS.md 的多尺度融合假设）",
+      "dataset": "自定（按仓库实验计划）",
+      "design": "基线原版 detector；三臂 {固定融合, 共享标量权重, 输入条件动态权重}；等数据/等训练与调参预算，≥3 种子",
+      "metrics": ["mAP", "AP_s/AP_m/AP_l", "收敛速度", "显存", "延迟"],
+      "criterion": "事前声明：动态权重需在同预算下 ≥ 固定融合 +0.5 AP 且延迟增加 ≤10% 才算『优于』；允许两项假设都被否定。"
+    }
+  ]
+}
