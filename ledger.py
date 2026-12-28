@@ -229,6 +229,8 @@ def launch(args, lockfd):
         raise RuntimeError("commit code and plan first; recover incomplete runs before starting")
     if any(not (d / "end.json").is_file() for d in RUNS.glob("*/")):
         raise RuntimeError("unsealed run: inspect and recover first")
+    if args.sync:
+        verify()
     raw_plan = Path(args.plan).read_bytes()
     plan = json.loads(raw_plan)
     validate(plan)
@@ -240,12 +242,22 @@ def launch(args, lockfd):
     d = RUNS / rid
     started = {"id": rid, "schema": 1, "parent": args.parent, "started": utc().isoformat(),
                "argv": argv, "cwd": str(ROOT), "source_commit": git("rev-parse", "HEAD"),
-               "source_tree": git("rev-parse", "HEAD^{tree}"), "machine": machine()}
+               "source_tree": git("rev-parse", "HEAD^{tree}"), "machine": machine(),
+               "launch_env": {"DETR_RUN": str(d), "PYTHONUNBUFFERED": "1"},
+               "recorder_argv": sys.orig_argv}
     d.mkdir(parents=True)
     create(d / "plan.json", raw_plan)
     create(d / "start.json", encoded(started))
     commit(d, f"Register {rid} before execution")
     registration = git("rev-parse", "HEAD")
+    if args.sync:
+        # A failed upload must not leave a local registration looking like a launched job.
+        try:
+            push_current()
+        except (OSError, RuntimeError, subprocess.SubprocessError):
+            create(d / "recorder-error.txt", traceback.format_exc().encode())
+            finish(d, {"status": "registration_error", "returncode": None})
+            raise
     print(f"registered {rid}", file=sys.stderr, flush=True)
     meta = {"returncode": None, "status": "recorder_error"}
     (d / "outputs").mkdir()
@@ -273,6 +285,8 @@ def launch(args, lockfd):
         create(d / "recorder-error.txt", traceback.format_exc().encode())
         traceback.print_exc()
     finish(d, meta)
+    if args.sync:
+        sync()
     if meta["status"] == "completed":
         return 0
     code = meta["returncode"]
@@ -324,6 +338,11 @@ def verify_one(d):
 
 
 def verify(base=None):
+    # Also catch an entire removed folder even if its old manifest is no longer present.
+    history = git("log", "--no-renames", "--diff-filter=MDTR", "--format=%H", "-1",
+                  "--", "experiments/runs")
+    if history:
+        raise ValueError(f"non-append-only change at {history}")
     if base:
         delta = git("diff", "--no-renames", "--name-status", base, "HEAD", "--",
                     "experiments/runs").splitlines()
@@ -334,6 +353,26 @@ def verify(base=None):
         raise ValueError("uncommitted experiment records")
     for d in sorted(RUNS.glob("*")):
         verify_one(d)
+
+
+def push_current():
+    branch = git("symbolic-ref", "--short", "HEAD")
+    target = f"refs/heads/{branch}"
+    head = git("rev-parse", "HEAD")
+    if git("ls-files", "--", "experiments/runs/**/*.pth", "experiments/runs/**/*.pt",
+           "experiments/runs/**/*.npz", "experiments/runs/**/*.pkl"):
+        git("lfs", "push", "origin", branch)
+    git("push", "origin", f"HEAD:{target}")
+    if git("ls-remote", "--heads", "origin", target).split()[:1] != [head]:
+        raise RuntimeError("remote head not confirmed; retain the local worktree")
+    print("confirmed on origin", branch, head, file=sys.stderr)
+
+
+def sync():
+    if git("status", "--porcelain"):
+        raise RuntimeError("commit or isolate unrelated work before syncing")
+    verify()
+    push_current()
 
 
 def index(db):
@@ -382,6 +421,7 @@ def main():
     sub = cli.add_subparsers(dest="action", required=True)
     run = sub.add_parser("run")
     run.add_argument("--plan", required=True)
+    run.add_argument("--sync", action="store_true", help="push registration and final record to origin")
     run.add_argument("--parent")
     run.add_argument("argv", nargs=argparse.REMAINDER)
     note = sub.add_parser("note")
@@ -396,6 +436,7 @@ def main():
     query = sub.add_parser("query")
     query.add_argument("sql", nargs="?", default="SELECT id,kind,status,rc,outcome,question FROM runs ORDER BY started")
     sub.add_parser("index")
+    sub.add_parser("sync", help="check and push the current branch to origin, then confirm its SHA")
     args = cli.parse_args()
     if args.action in ("query", "index"):
         if args.action == "index":
@@ -421,6 +462,8 @@ def main():
         if args.action == "verify":
             verify(args.base)
             print("verified", len(list(RUNS.glob("*"))), "runs")
+        elif args.action == "sync":
+            sync()
         elif args.action == "recover":
             recover(existing(args.id), args.why)
         else:

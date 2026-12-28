@@ -111,6 +111,14 @@ def setup(args):
     add_detr_config(cfg)
     cfg.merge_from_file(args.config_file)
     cfg.merge_from_list(args.opts)
+    import os
+    from pathlib import Path
+    if not os.environ.get("DETR_RUN"):
+        raise RuntimeError("Run this worker with ledger.py run --plan PLAN -- python d2/train_net.py ...")
+    run = Path(os.environ["DETR_RUN"])
+    if not (run / "start.json").is_file() or (run / "end.json").exists():
+        raise RuntimeError("An active run is required")
+    cfg.OUTPUT_DIR = str(run / "outputs")
     cfg.freeze()
     default_setup(cfg, args)
     return cfg

@@ -50,24 +50,14 @@ class Trainer(object):
         detection.main(self.args)
 
     def checkpoint(self):
-        import os
-        import submitit
-        from pathlib import Path
-
-        self.args.dist_url = get_init_file().as_uri()
-        checkpoint_file = os.path.join(self.args.output_dir, "checkpoint.pth")
-        if os.path.exists(checkpoint_file):
-            self.args.resume = checkpoint_file
-        print("Requeuing ", self.args)
-        empty_trainer = type(self)(self.args)
-        return submitit.helpers.DelayedSubmission(empty_trainer)
+        # A retry must be a separate, linked attempt.
+        raise RuntimeError("Job interrupted. Start a new ledger run with --parent and --resume.")
 
     def _setup_gpu_args(self):
         import submitit
         from pathlib import Path
 
         job_env = submitit.JobEnvironment()
-        self.args.output_dir = Path(str(self.args.output_dir).replace("%j", str(job_env.job_id)))
         self.args.gpu = job_env.local_rank
         self.args.rank = job_env.global_rank
         self.args.world_size = job_env.num_tasks
@@ -76,10 +66,12 @@ class Trainer(object):
 
 def main():
     args = parse_args()
-    if args.job_dir == "":
-        args.job_dir = get_shared_folder() / "%j"
+    from experiment_log import active
+    run = active()
+    if args.job_dir is not None and args.job_dir != "" or args.output_dir:
+        raise ValueError("Job and training output directories are managed by the recorder")
+    args.job_dir = run / "outputs" / "submitit" / "%j"
 
-    # Note that the folder will depend on the job_id, to easily track experiments
     executor = submitit.AutoExecutor(folder=args.job_dir, slurm_max_num_timeout=30)
 
     # cluster setup is defined by environment variables
@@ -98,13 +90,19 @@ def main():
 
     executor.update_parameters(name="detr")
 
-    args.dist_url = get_init_file().as_uri()
-    args.output_dir = args.job_dir
+    args.dist_url = (run / "outputs" / "torch_dist_init").as_uri()
+    args.output_dir = ""
 
     trainer = Trainer(args)
     job = executor.submit(trainer)
 
     print("Submitted job_id:", job.job_id)
+    # Keep the recorder alive until every worker has returned.
+    try:
+        job.results()
+    except BaseException:
+        job.cancel()
+        raise
 
 
 if __name__ == "__main__":

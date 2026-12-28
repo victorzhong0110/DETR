@@ -36,6 +36,10 @@ def prepare(args):
     for path in (args.coco_path, args.coco_panoptic_path, args.resume, args.frozen_weights):
         if path and (path.startswith(("http:", "https:")) or Path(path).resolve() not in declared):
             raise ValueError(f"declare this local input in the plan: {path}")
+    if args.resume:
+        start = json.loads((d / "start.json").read_bytes())
+        if not start["parent"] and not plan.get("external_weights"):
+            raise ValueError("continuations require --parent; for external pretrained weights declare the source in the plan and set external_weights=true")
     if not subprocess.run(["git", "config", "--get", "filter.lfs.process"], stdout=subprocess.PIPE).stdout.strip():
         raise RuntimeError("Install Git LFS before training")
     subprocess.run(["git", "lfs", "version"], check=True)
