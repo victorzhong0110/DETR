@@ -22,5 +22,6 @@ ops=['flow','layer6','nms7','nms8','calraw','calmono','calglobal','calsize','gap
 for op in sys.argv[1:] or ops:
  key=next((k for k in cases if op.startswith(k)),'hide' if op.startswith(('random','small')) else 'geo')
  path=Path('experiments/plans')/('d256-'+op+'.json')
- if path.exists():continue
- subprocess.run(['python3','launch.py','d256-'+op,'replay'+op,list(outputs)[-1],*cases[key],*inputs],check=True,env=dict(os.environ,OPENBLAS_NUM_THREADS='1'))
+ if path.exists() and op!='nms7':continue
+ if op=='nms7' and Path('experiments/plans/d256-nms7retry.json').exists():continue
+ subprocess.run(['python3','launch.py','d256-'+op+('retry' if op=='nms7' else ''),'replay'+op,'20261228T194423Z-167ed3ed9b48' if op=='nms7' else list(outputs)[-1],*cases[key],*inputs],check=True,env=dict(os.environ,OPENBLAS_NUM_THREADS='1'))

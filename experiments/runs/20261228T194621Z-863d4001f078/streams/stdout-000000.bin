@@ -1,0 +1,26 @@
+loading annotations into memory...
+Done (t=0.32s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.02s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=1.19s).
+Accumulating evaluation results...
+DONE (t=0.37s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.462
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.656
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.476
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.240
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.520
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.658
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.378
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.570
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.602
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.306
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.666
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.833
+{'gt_count': 1861, 'hits': 1521, 'dup': 6134, 'ignored': 691, 'kept': 25600, 'near': 764, 'both': 569, 'hurt': 0, 'any0.3': 1730, 'same0.3': 1654, 'any0.5': 1588, 'same0.5': 1521, 'any0.75': 1155, 'same0.75': 1114, 'AP': 0.4615649485369597, 'AP50': 0.6556912462623796, 'AP75': 0.47583114955581246, 'APS': 0.2400560358842942, 'APM': 0.5203772811041711, 'APL': 0.6576647022804716, 'AR1': 0.3779509569561223, 'AR10': 0.569711028368234, 'AR100': 0.6015667075299024, 'ARS': 0.30649895866421795, 'ARM': 0.6659085353071422, 'ARL': 0.8334417008226532}

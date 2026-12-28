@@ -124,7 +124,7 @@ elif mode.startswith('replay'):
  def pairs(i,cl,y,order,t=.5,agn=False):
   good=(i>=t)&(True if agn else (cl[:,None]==y))
   a,b=lsa(-((101+i)*good)[order])
-  return {int(j):int(k) for j,k in zip(b,order[a]) if good[k,j]}
+  return {int(j):int(k) for j,k in zip(b,np.asarray(order)[a]) if good[k,j]}
  def diag(i,c,y,order):
   covered=set();dup=0;target=np.zeros(100);ignore=np.zeros(100,bool)
   for k in order:
