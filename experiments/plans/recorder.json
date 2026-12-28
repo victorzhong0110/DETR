@@ -1,0 +1,13 @@
+{
+  "kind": "engineering",
+  "question": "运行、报错与中断后，原始输出、退出状态和测试结果能否被追溯？",
+  "baseline": "原版 main.py 的按轮追加日志",
+  "change": "运行前登记、分流保存原始字节、按运行封存、从记录重建 SQLite",
+  "dataset": "隔离 Git 仓库与合成字节流，不使用真实检测数据",
+  "split": "无训练集和测试集，固定验收场景",
+  "seed": 42,
+  "metric": "原始字节一致性、退出码和封存验证，单元测试通过数",
+  "decision_rule": "任何一个断言失败都保留现场并修复后用新编号复测",
+  "stop_rule": "子进程自然结束、控制信号或记录器报错",
+  "inputs": {"tests": "tests/test_ledger.py"}
+}

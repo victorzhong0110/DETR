@@ -1,4 +1,10 @@
 # Copyright (c) Facebook, Inc. and its affiliates. All Rights Reserved
+import sys
+import experiment_log as record
+
+if __name__ == "__main__" and not any(x in sys.argv for x in ("--help", "-h")):
+    record.active()
+
 import argparse
 import datetime
 import json
@@ -103,7 +109,9 @@ def get_args_parser():
 
 
 def main(args):
+    record.prepare(args)
     utils.init_distributed_mode(args)
+    record.RANK = utils.get_rank()
     print("git:\n  {}\n".format(utils.get_sha()))
 
     if args.frozen_weights is not None:
@@ -114,6 +122,10 @@ def main(args):
 
     # fix the seed for reproducibility
     seed = args.seed + utils.get_rank()
+    record.emit("configuration", args=vars(args), effective_seed=seed,
+                torch_version=torch.__version__, cuda=torch.version.cuda,
+                cudnn=torch.backends.cudnn.version(), device=str(device),
+                device_name=torch.cuda.get_device_name(device) if device.type == "cuda" else str(device))
     torch.manual_seed(seed)
     np.random.seed(seed)
     random.seed(seed)
@@ -181,9 +193,14 @@ def main(args):
             lr_scheduler.load_state_dict(checkpoint['lr_scheduler'])
             args.start_epoch = checkpoint['epoch'] + 1
 
+    record.emit("ready", start_epoch=args.start_epoch, parameters=n_parameters,
+                train_samples=len(dataset_train), val_samples=len(dataset_val))
+    utils.save_on_master({"model": model_without_ddp.state_dict(), "args": args},
+                         output_dir / "initial.pth")
     if args.eval:
         test_stats, coco_evaluator = evaluate(model, criterion, postprocessors,
                                               data_loader_val, base_ds, device, args.output_dir)
+        record.emit("evaluation", stats=test_stats)
         if args.output_dir:
             utils.save_on_master(coco_evaluator.coco_eval["bbox"].eval, output_dir / "eval.pth")
         return
@@ -191,6 +208,8 @@ def main(args):
     print("Start training")
     start_time = time.time()
     for epoch in range(args.start_epoch, args.epochs):
+        record.EPOCH = epoch
+        record.emit("epoch_begin")
         if args.distributed:
             sampler_train.set_epoch(epoch)
         train_stats = train_one_epoch(
@@ -198,10 +217,8 @@ def main(args):
             args.clip_max_norm)
         lr_scheduler.step()
         if args.output_dir:
-            checkpoint_paths = [output_dir / 'checkpoint.pth']
-            # extra checkpoint before LR drop and every 100 epochs
-            if (epoch + 1) % args.lr_drop == 0 or (epoch + 1) % 100 == 0:
-                checkpoint_paths.append(output_dir / f'checkpoint{epoch:04}.pth')
+            # Keep each epoch instead of overwriting checkpoint.pth.
+            checkpoint_paths = [output_dir / f'checkpoint{epoch:04}.pth']
             for checkpoint_path in checkpoint_paths:
                 utils.save_on_master({
                     'model': model_without_ddp.state_dict(),
@@ -220,6 +237,7 @@ def main(args):
                      'epoch': epoch,
                      'n_parameters': n_parameters}
 
+        record.emit("epoch_end", stats=log_stats)
         if args.output_dir and utils.is_main_process():
             with (output_dir / "log.txt").open("a") as f:
                 f.write(json.dumps(log_stats) + "\n")
@@ -228,9 +246,7 @@ def main(args):
             if coco_evaluator is not None:
                 (output_dir / 'eval').mkdir(exist_ok=True)
                 if "bbox" in coco_evaluator.coco_eval:
-                    filenames = ['latest.pth']
-                    if epoch % 50 == 0:
-                        filenames.append(f'{epoch:03}.pth')
+                    filenames = [f'{epoch:03}.pth']
                     for name in filenames:
                         torch.save(coco_evaluator.coco_eval["bbox"].eval,
                                    output_dir / "eval" / name)
@@ -243,6 +259,4 @@ def main(args):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser('DETR training and evaluation script', parents=[get_args_parser()])
     args = parser.parse_args()
-    if args.output_dir:
-        Path(args.output_dir).mkdir(parents=True, exist_ok=True)
     main(args)

@@ -1,0 +1,5 @@
+# Preserve evidence byte-for-byte on all workstations.
+experiments/runs/** -text
+experiments/runs/**/outputs/**/*.pth filter=lfs diff=lfs merge=lfs -text
+experiments/runs/**/outputs/**/*.pt filter=lfs diff=lfs merge=lfs -text
+experiments/runs/**/outputs/**/*.npz filter=lfs diff=lfs merge=lfs -text
