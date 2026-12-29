@@ -1,0 +1,35 @@
+{
+  "kind": "research",
+  "protocol": "L12",
+  "question": "F39 F40 Q02 Q07 Q30 Q35 竞争解释的最低成本判别",
+  "baseline": "旧快照 ac2f2b8，按 sources 指定对照，同图或同状态配对，采用原事件原分母。",
+  "change": "同批比较目标、梯度裁剪前后、参数变化，核对前300按类和框的集合与类内顺序。",
+  "dataset": "COCO 2017 仓库已封存输出或原核表事件，仅开发性分析，禁用 V4000 调参",
+  "split": "RT 32步",
+  "seed": 42,
+  "metric": "同批比较目标、梯度裁剪前后、参数变化，核对前300按类和框的集合与类内顺序。",
+  "decision_rule": "加倍前确为两倍且裁剪后相对差小于0.001支持裁剪抵消。参数明显不同而类内无逆序支持排序限制。只看共同候选。",
+  "stop_rule": "一轮 CPU 重放，单进程，预算 120 s，最多 2000 次按图重抽（配额置换10000，标签1000）。输入不一致或复核失败则停止此项，另立子运行。事件率不足100例或20个事件图不判群体。禁止用相近代理替代原指标。",
+  "falsification": "相反方向削弱对应的强预测。共因、弱干预、阈值未过或缺数据均保留未决。详见 docs/DETR-competing-hypotheses.md。",
+  "parent": "20261229T031937Z-4a0a7eb12ac6",
+  "sources": {
+    "r139": "20261229T031937Z-4a0a7eb12ac6",
+    "r141": "20261229T031946Z-68ff19e9b3a3",
+    "r142": "20261229T031954Z-701c1fec8603",
+    "r143": "20261229T032002Z-6d9d85e215bf",
+    "r144": "20261229T032010Z-7176d59289cc",
+    "r145": "20261229T032017Z-f06677ec0306",
+    "r146": "20261229T032025Z-5de0fb1abbe3",
+    "r147": "20261229T032032Z-4695b0fe02bc"
+  },
+  "inputs": {
+    "r139": "experiments/runs/20261229T031937Z-4a0a7eb12ac6/outputs",
+    "r141": "experiments/runs/20261229T031946Z-68ff19e9b3a3/outputs",
+    "r142": "experiments/runs/20261229T031954Z-701c1fec8603/outputs",
+    "r143": "experiments/runs/20261229T032002Z-6d9d85e215bf/outputs",
+    "r144": "experiments/runs/20261229T032010Z-7176d59289cc/outputs",
+    "r145": "experiments/runs/20261229T032017Z-f06677ec0306/outputs",
+    "r146": "experiments/runs/20261229T032025Z-5de0fb1abbe3/outputs",
+    "r147": "experiments/runs/20261229T032032Z-4695b0fe02bc/outputs"
+  }
+}

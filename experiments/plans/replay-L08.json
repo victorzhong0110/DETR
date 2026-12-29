@@ -1,0 +1,35 @@
+{
+  "kind": "research",
+  "protocol": "L08",
+  "question": "F26–30 Q14 Q32 竞争解释的最低成本判别",
+  "baseline": "旧快照 ac2f2b8，按 sources 指定对照，同图或同状态配对，采用原事件原分母。",
+  "change": "同图同GT集合分解净零，单窗增减与截断重叠。分调用顺序复核逐图耗时比。",
+  "dataset": "COCO 2017 仓库已封存输出或原核表事件，仅开发性分析，禁用 V4000 调参",
+  "split": "D64 五个选窗结果",
+  "seed": 42,
+  "metric": "同图同GT集合分解净零，单窗增减与截断重叠。分调用顺序复核逐图耗时比。",
+  "decision_rule": "同数不同集合直接反驳无交换。截断富集只提示关联。两种顺序均更快削弱单纯顺序解释，缺分段计时不判算子。",
+  "stop_rule": "一轮 CPU 重放，单进程，预算 120 s，最多 2000 次按图重抽（配额置换10000，标签1000）。输入不一致或复核失败则停止此项，另立子运行。事件率不足100例或20个事件图不判群体。禁止用相近代理替代原指标。",
+  "falsification": "相反方向削弱对应的强预测。共因、弱干预、阈值未过或缺数据均保留未决。详见 docs/DETR-competing-hypotheses.md。",
+  "parent": "20261229T032803Z-39e6899e7d53",
+  "sources": {
+    "r155": "20261229T032803Z-39e6899e7d53",
+    "r129": "20261229T031541Z-b38961913806",
+    "r130": "20261229T031548Z-8f4bc52caa33",
+    "r131": "20261229T031555Z-ed6e305f1b9a",
+    "r132": "20261229T031602Z-ea37f48bdfcc",
+    "r133": "20261229T031609Z-57ff57d1a30c",
+    "r173": "20261229T052143Z-01fcf55ca908",
+    "r14": "20261228T194419Z-9d13bcd6c50f"
+  },
+  "inputs": {
+    "r155": "experiments/runs/20261229T032803Z-39e6899e7d53/outputs",
+    "r129": "experiments/runs/20261229T031541Z-b38961913806/outputs",
+    "r130": "experiments/runs/20261229T031548Z-8f4bc52caa33/outputs",
+    "r131": "experiments/runs/20261229T031555Z-ed6e305f1b9a/outputs",
+    "r132": "experiments/runs/20261229T031602Z-ea37f48bdfcc/outputs",
+    "r133": "experiments/runs/20261229T031609Z-57ff57d1a30c/outputs",
+    "r173": "experiments/runs/20261229T052143Z-01fcf55ca908/outputs",
+    "r14": "experiments/runs/20261228T194419Z-9d13bcd6c50f/outputs"
+  }
+}
