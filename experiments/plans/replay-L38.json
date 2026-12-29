@@ -1,0 +1,26 @@
+{
+  "kind": "research",
+  "protocol": "L38",
+  "question": "F35 事后拆分 L37 发现的八个逆序对",
+  "baseline": "旧快照 ac2f2b8，按 sources 指定对照，同图或同状态配对，采用原事件原分母。",
+  "change": "两个端点的共同槽按同类跨候选穷举，记录发生严格逆序的双方、所属图、分数及同类真值最大IoU。",
+  "dataset": "COCO 2017 仓库已封存输出或原核表事件，仅开发性分析，禁用 V4000 调参",
+  "split": "T128→P128 冻结800",
+  "seed": 42,
+  "metric": "逆序对中至少一端能与同类非拥挤标注达到0.50的对数。",
+  "decision_rule": "若两端均不能命中任一普通真值且类别次序相邻区未跨有效项，则换序未动TP次序。不能引申到其他检查点。",
+  "stop_rule": "一轮 CPU 重放，单进程，预算 120 s，最多 2000 次按图重抽（配额置换10000，标签1000）。输入不一致或复核失败则停止此项，另立子运行。事件率不足100例或20个事件图不判群体。禁止用相近代理替代原指标。",
+  "falsification": "相反方向削弱对应的强预测。共因、弱干预、阈值未过或缺数据均保留未决。详见 docs/DETR-competing-hypotheses.md。",
+  "parent": "20261229T161656Z-9d3c9522b3f8",
+  "sources": {
+    "r48": "20261228T201819Z-c535523b0ec1",
+    "ignore": "20261229T161449Z-b0f6a3d01cb3",
+    "background": "20261229T161454Z-1be136624bc9"
+  },
+  "inputs": {
+    "r48": "experiments/runs/20261228T201819Z-c535523b0ec1/outputs",
+    "ignore": "experiments/runs/20261229T161449Z-b0f6a3d01cb3/outputs",
+    "background": "experiments/runs/20261229T161454Z-1be136624bc9/outputs"
+  },
+  "extension": "仅复核已结束的两臂，不再更新参数。对背景负监督不作普遍等效判断。"
+}
