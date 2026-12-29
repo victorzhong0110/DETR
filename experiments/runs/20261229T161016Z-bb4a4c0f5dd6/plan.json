@@ -1,0 +1,29 @@
+{
+  "kind": "research",
+  "protocol": "L24",
+  "question": "F37 竞争解释的最低成本判别",
+  "baseline": "旧快照 ac2f2b8，按 sources 指定对照，同图或同状态配对，采用原事件原分母。",
+  "change": "用归档隐藏特征和已保存更新后分类头复算每个训练步对八块探针的损失，先复核对角误差。",
+  "dataset": "COCO 2017 仓库已封存输出或原核表事件，仅开发性分析，禁用 V4000 调参",
+  "split": "固定8个已存单步头 × P128八块",
+  "seed": 42,
+  "metric": "用归档隐藏特征和已保存更新后分类头复算每个训练步对八块探针的损失，先复核对角误差。",
+  "decision_rule": "误差超过1e-4停止。看五个有效批次在其余七块上的差值。跨块同向仅属方向线索，不将块视作独立训练。",
+  "stop_rule": "一轮 CPU 重放，单进程，预算 120 s，最多 2000 次按图重抽（配额置换10000，标签1000）。输入不一致或复核失败则停止此项，另立子运行。事件率不足100例或20个事件图不判群体。禁止用相近代理替代原指标。",
+  "falsification": "相反方向削弱对应的强预测。共因、弱干预、阈值未过或缺数据均保留未决。详见 docs/DETR-competing-hypotheses.md。",
+  "parent": "20261228T201819Z-c535523b0ec1",
+  "sources": {
+    "r48": "20261228T201819Z-c535523b0ec1",
+    "r68": "20261228T204411Z-ce94cd15215d",
+    "r79": "20261228T205126Z-c00fdf74cd62",
+    "r80": "20261228T205133Z-be63bf8718cf",
+    "r81": "20261228T205139Z-3e80311c3475"
+  },
+  "inputs": {
+    "r48": "experiments/runs/20261228T201819Z-c535523b0ec1/outputs",
+    "r68": "experiments/runs/20261228T204411Z-ce94cd15215d/outputs",
+    "r79": "experiments/runs/20261228T205126Z-c00fdf74cd62/outputs",
+    "r80": "experiments/runs/20261228T205133Z-be63bf8718cf/outputs",
+    "r81": "experiments/runs/20261228T205139Z-3e80311c3475/outputs"
+  }
+}

@@ -1,0 +1,1 @@
+{"zero": {"same": 45, "saturated": 42, "someNewInAnyWindow": 1}, "cut": {"otherKept": 200, "cutKept": 121, "otherLost": 6}, "densityOnly_rotateOnly_sameWindow_all4Delta": [18, 8, 14, 46], "timing": {"full": [36, 0.894911160805746, 0.8055555555555556], "crop": [28, 0.9712909006888528, 0.6428571428571429]}}

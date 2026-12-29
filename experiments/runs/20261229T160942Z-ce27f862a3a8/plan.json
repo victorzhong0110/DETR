@@ -1,0 +1,33 @@
+{
+  "kind": "research",
+  "protocol": "L09",
+  "question": "F31 F32 Q11 竞争解释的最低成本判别",
+  "baseline": "旧快照 ac2f2b8，按 sources 指定对照，同图或同状态配对，采用原事件原分母。",
+  "change": "按步比较零增益后门控、增益、共享头梯度，单列空间项。与C5及固定支路比较预测变化。",
+  "dataset": "COCO 2017 仓库已封存输出或原核表事件，仅开发性分析，禁用 V4000 调参",
+  "split": "P128 融合",
+  "seed": 42,
+  "metric": "按步比较零增益后门控、增益、共享头梯度，单列空间项。与C5及固定支路比较预测变化。",
+  "decision_rule": "第一步门控梯度为零、随后长期弱提示优化耦合。若持续为零查断路。没有改起点与输入不归因空间价值。",
+  "stop_rule": "一轮 CPU 重放，单进程，预算 120 s，最多 2000 次按图重抽（配额置换10000，标签1000）。输入不一致或复核失败则停止此项，另立子运行。事件率不足100例或20个事件图不判群体。禁止用相近代理替代原指标。",
+  "falsification": "相反方向削弱对应的强预测。共因、弱干预、阈值未过或缺数据均保留未决。详见 docs/DETR-competing-hypotheses.md。",
+  "parent": "20261229T031458Z-01e593c48d54",
+  "sources": {
+    "r128": "20261229T031458Z-01e593c48d54",
+    "r102": "20261229T031145Z-96396d8e24f4",
+    "r121": "20261229T031321Z-d985b3e80103",
+    "r137": "20261229T031816Z-ddec9164ded9",
+    "r148": "20261229T032403Z-91b96c1d7c27",
+    "r166": "20261229T051827Z-1887c23ac216",
+    "r96": "20261229T031101Z-727fb51e6ac1"
+  },
+  "inputs": {
+    "r128": "experiments/runs/20261229T031458Z-01e593c48d54/outputs",
+    "r102": "experiments/runs/20261229T031145Z-96396d8e24f4/outputs",
+    "r121": "experiments/runs/20261229T031321Z-d985b3e80103/outputs",
+    "r137": "experiments/runs/20261229T031816Z-ddec9164ded9/outputs",
+    "r148": "experiments/runs/20261229T032403Z-91b96c1d7c27/outputs",
+    "r166": "experiments/runs/20261229T051827Z-1887c23ac216/outputs",
+    "r96": "experiments/runs/20261229T031101Z-727fb51e6ac1/outputs"
+  }
+}

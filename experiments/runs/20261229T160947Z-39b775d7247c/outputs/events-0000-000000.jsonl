@@ -1,0 +1,63 @@
+{"at": "2026-12-29T16:09:48.940024+00:00", "phase": "begin", "rank": 0, "epoch": null, "protocol": "L11", "sources": {"r79": "20261228T205126Z-c00fdf74cd62", "r80": "20261228T205133Z-be63bf8718cf", "r81": "20261228T205139Z-3e80311c3475", "r161": "20261229T051703Z-da3d63a8ab31", "r120": "20261229T031318Z-2fb44ce7f559", "r123": "20261229T031329Z-8053eb39fa4d", "r117": "20261229T031306Z-88f28e216ae9"}}
+{"at": "2026-12-29T16:09:48.943634+00:00", "phase": "swap", "rank": 0, "epoch": null, "step": 0, "change": 0.0, "active": false}
+{"at": "2026-12-29T16:09:48.946946+00:00", "phase": "swap", "rank": 0, "epoch": null, "step": 1, "change": -6.592273712158203e-05, "active": true}
+{"at": "2026-12-29T16:09:48.947124+00:00", "phase": "swap", "rank": 0, "epoch": null, "step": 2, "change": 1.1920928955078125e-07, "active": true}
+{"at": "2026-12-29T16:09:48.947226+00:00", "phase": "swap", "rank": 0, "epoch": null, "step": 3, "change": -1.7881393432617188e-07, "active": true}
+{"at": "2026-12-29T16:09:48.947311+00:00", "phase": "swap", "rank": 0, "epoch": null, "step": 4, "change": 2.8312206268310547e-06, "active": true}
+{"at": "2026-12-29T16:09:48.947394+00:00", "phase": "swap", "rank": 0, "epoch": null, "step": 5, "change": 0.0, "active": false}
+{"at": "2026-12-29T16:09:48.947474+00:00", "phase": "swap", "rank": 0, "epoch": null, "step": 6, "change": 0.0, "active": false}
+{"at": "2026-12-29T16:09:48.947550+00:00", "phase": "swap", "rank": 0, "epoch": null, "step": 7, "change": -1.913309097290039e-05, "active": true}
+{"at": "2026-12-29T16:09:48.948329+00:00", "phase": "threshold", "rank": 0, "epoch": null, "value": 0.0003876686096191406, "counts": [19, 1, 12, 0]}
+{"at": "2026-12-29T16:09:48.948694+00:00", "phase": "threshold", "rank": 0, "epoch": null, "value": 0.0008158683776855469, "counts": [19, 1, 11, 1]}
+{"at": "2026-12-29T16:09:48.948883+00:00", "phase": "threshold", "rank": 0, "epoch": null, "value": 0.0018423795700073242, "counts": [19, 1, 10, 2]}
+{"at": "2026-12-29T16:09:48.949044+00:00", "phase": "threshold", "rank": 0, "epoch": null, "value": 0.004272103309631348, "counts": [19, 2, 9, 2]}
+{"at": "2026-12-29T16:09:48.949206+00:00", "phase": "threshold", "rank": 0, "epoch": null, "value": 0.005402803421020508, "counts": [19, 3, 8, 2]}
+{"at": "2026-12-29T16:09:48.949358+00:00", "phase": "threshold", "rank": 0, "epoch": null, "value": 0.005946099758148193, "counts": [19, 3, 7, 3]}
+{"at": "2026-12-29T16:09:48.950777+00:00", "phase": "threshold", "rank": 0, "epoch": null, "value": 0.006509065628051758, "counts": [19, 4, 6, 3]}
+{"at": "2026-12-29T16:09:48.950970+00:00", "phase": "threshold", "rank": 0, "epoch": null, "value": 0.007165074348449707, "counts": [19, 4, 5, 4]}
+{"at": "2026-12-29T16:09:48.951130+00:00", "phase": "threshold", "rank": 0, "epoch": null, "value": 0.007498800754547119, "counts": [19, 4, 4, 5]}
+{"at": "2026-12-29T16:09:48.951280+00:00", "phase": "threshold", "rank": 0, "epoch": null, "value": 0.008440494537353516, "counts": [19, 5, 4, 4]}
+{"at": "2026-12-29T16:09:48.951428+00:00", "phase": "threshold", "rank": 0, "epoch": null, "value": 0.008645594120025635, "counts": [19, 5, 3, 5]}
+{"at": "2026-12-29T16:09:48.951578+00:00", "phase": "threshold", "rank": 0, "epoch": null, "value": 0.01294642686843872, "counts": [19, 6, 2, 5]}
+{"at": "2026-12-29T16:09:48.951753+00:00", "phase": "threshold", "rank": 0, "epoch": null, "value": 0.018124520778656006, "counts": [19, 6, 1, 6]}
+{"at": "2026-12-29T16:09:48.951906+00:00", "phase": "threshold", "rank": 0, "epoch": null, "value": 0.020405471324920654, "counts": [19, 7, 1, 5]}
+{"at": "2026-12-29T16:09:48.952055+00:00", "phase": "threshold", "rank": 0, "epoch": null, "value": 0.021362602710723877, "counts": [19, 7, 1, 5]}
+{"at": "2026-12-29T16:09:48.952203+00:00", "phase": "threshold", "rank": 0, "epoch": null, "value": 0.06295883655548096, "counts": [19, 8, 1, 4]}
+{"at": "2026-12-29T16:09:48.952353+00:00", "phase": "threshold", "rank": 0, "epoch": null, "value": 0.07576251029968262, "counts": [19, 9, 1, 3]}
+{"at": "2026-12-29T16:09:48.952550+00:00", "phase": "threshold", "rank": 0, "epoch": null, "value": 0.07581084966659546, "counts": [19, 10, 1, 2]}
+{"at": "2026-12-29T16:09:48.954020+00:00", "phase": "threshold", "rank": 0, "epoch": null, "value": 0.11191689968109131, "counts": [19, 11, 0, 2]}
+{"at": "2026-12-29T16:09:48.954249+00:00", "phase": "threshold", "rank": 0, "epoch": null, "value": 0.1285167932510376, "counts": [19, 12, 0, 1]}
+{"at": "2026-12-29T16:09:48.954413+00:00", "phase": "threshold", "rank": 0, "epoch": null, "value": 0.22827565670013428, "counts": [19, 13, 0, 0]}
+{"at": "2026-12-29T16:09:48.959976+00:00", "phase": "available", "rank": 0, "epoch": null, "step": 0, "gap": 0}
+{"at": "2026-12-29T16:09:48.960133+00:00", "phase": "available", "rank": 0, "epoch": null, "step": 1, "gap": 0}
+{"at": "2026-12-29T16:09:48.960219+00:00", "phase": "available", "rank": 0, "epoch": null, "step": 2, "gap": 0}
+{"at": "2026-12-29T16:09:48.960298+00:00", "phase": "available", "rank": 0, "epoch": null, "step": 3, "gap": 0}
+{"at": "2026-12-29T16:09:48.960374+00:00", "phase": "available", "rank": 0, "epoch": null, "step": 4, "gap": 1}
+{"at": "2026-12-29T16:09:48.962393+00:00", "phase": "available", "rank": 0, "epoch": null, "step": 5, "gap": 1}
+{"at": "2026-12-29T16:09:48.962541+00:00", "phase": "available", "rank": 0, "epoch": null, "step": 6, "gap": 1}
+{"at": "2026-12-29T16:09:48.962624+00:00", "phase": "available", "rank": 0, "epoch": null, "step": 7, "gap": 1}
+{"at": "2026-12-29T16:09:48.962752+00:00", "phase": "available", "rank": 0, "epoch": null, "step": 8, "gap": 1}
+{"at": "2026-12-29T16:09:48.962836+00:00", "phase": "available", "rank": 0, "epoch": null, "step": 9, "gap": 1}
+{"at": "2026-12-29T16:09:48.962909+00:00", "phase": "available", "rank": 0, "epoch": null, "step": 10, "gap": 0}
+{"at": "2026-12-29T16:09:48.962981+00:00", "phase": "available", "rank": 0, "epoch": null, "step": 11, "gap": 0}
+{"at": "2026-12-29T16:09:48.963049+00:00", "phase": "available", "rank": 0, "epoch": null, "step": 12, "gap": 0}
+{"at": "2026-12-29T16:09:48.963119+00:00", "phase": "available", "rank": 0, "epoch": null, "step": 13, "gap": 0}
+{"at": "2026-12-29T16:09:48.963188+00:00", "phase": "available", "rank": 0, "epoch": null, "step": 14, "gap": 0}
+{"at": "2026-12-29T16:09:48.963263+00:00", "phase": "available", "rank": 0, "epoch": null, "step": 15, "gap": 1}
+{"at": "2026-12-29T16:09:48.963340+00:00", "phase": "available", "rank": 0, "epoch": null, "step": 16, "gap": 1}
+{"at": "2026-12-29T16:09:48.963409+00:00", "phase": "available", "rank": 0, "epoch": null, "step": 17, "gap": 0}
+{"at": "2026-12-29T16:09:48.963478+00:00", "phase": "available", "rank": 0, "epoch": null, "step": 18, "gap": 0}
+{"at": "2026-12-29T16:09:48.963561+00:00", "phase": "available", "rank": 0, "epoch": null, "step": 19, "gap": 0}
+{"at": "2026-12-29T16:09:48.963632+00:00", "phase": "available", "rank": 0, "epoch": null, "step": 20, "gap": 0}
+{"at": "2026-12-29T16:09:48.963727+00:00", "phase": "available", "rank": 0, "epoch": null, "step": 21, "gap": 0}
+{"at": "2026-12-29T16:09:48.963801+00:00", "phase": "available", "rank": 0, "epoch": null, "step": 22, "gap": 0}
+{"at": "2026-12-29T16:09:48.963871+00:00", "phase": "available", "rank": 0, "epoch": null, "step": 23, "gap": 0}
+{"at": "2026-12-29T16:09:48.963939+00:00", "phase": "available", "rank": 0, "epoch": null, "step": 24, "gap": 0}
+{"at": "2026-12-29T16:09:48.964009+00:00", "phase": "available", "rank": 0, "epoch": null, "step": 25, "gap": 0}
+{"at": "2026-12-29T16:09:48.964080+00:00", "phase": "available", "rank": 0, "epoch": null, "step": 26, "gap": 0}
+{"at": "2026-12-29T16:09:48.964168+00:00", "phase": "available", "rank": 0, "epoch": null, "step": 27, "gap": 0}
+{"at": "2026-12-29T16:09:48.964241+00:00", "phase": "available", "rank": 0, "epoch": null, "step": 28, "gap": 1}
+{"at": "2026-12-29T16:09:48.964310+00:00", "phase": "available", "rank": 0, "epoch": null, "step": 29, "gap": 1}
+{"at": "2026-12-29T16:09:48.964379+00:00", "phase": "available", "rank": 0, "epoch": null, "step": 30, "gap": 1}
+{"at": "2026-12-29T16:09:48.964485+00:00", "phase": "available", "rank": 0, "epoch": null, "step": 31, "gap": 1}
+{"at": "2026-12-29T16:09:48.967171+00:00", "phase": "done", "rank": 0, "epoch": null, "protocol": "L11"}
