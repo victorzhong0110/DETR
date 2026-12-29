@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/8302f0b94c89/DETR/resolve_scale_retry.py", line 21, in <module>
+    if __name__=='__main__':run(M12)
+                            ^^^^^^^^
+  File "/workspace/scratch/8302f0b94c89/DETR/resolution_core.py", line 150, in run
+    result=native(fn())
+                  ^^^^
+  File "/workspace/scratch/8302f0b94c89/DETR/resolve_scale_retry.py", line 12, in M12
+    adj=[ious(z[s,2:4],a[j]).diagonal()[keep] for a in [grow,shrink]]
+         ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/8302f0b94c89/DETR/resolution_core.py", line 49, in ious
+    inter=(np.minimum(u[...,2:],y[...,2:])-np.maximum(u[...,:2],y[...,:2])).clip(min=0).prod(-1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: operands could not be broadcast together with shapes (19,1,0) (19,2) 

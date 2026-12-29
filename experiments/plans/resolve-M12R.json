@@ -1,0 +1,35 @@
+{
+  "kind": "research",
+  "protocol": "M12R",
+  "question": "F08A F08B 未决预测的追加判别",
+  "hypotheses": "F08A F08B",
+  "baseline": "56ef8ca 既有分组与归档对照。固定同一图、输出或状态，单独检验指定差异。",
+  "change": "锁定原匹配、排除边界，复原1.05与0.95比例，跟踪IoU与十档通过变化。",
+  "dataset": "COCO 2017 归档预测与标注。只用开发数据，不使用 V4000。",
+  "split": "D256 按原 GT 顺序，六层冻结输出。缺 crowd，不报告标准AP。",
+  "seed": 42,
+  "metric": "锁定原匹配、排除边界，复原1.05与0.95比例，跟踪IoU与十档通过变化。",
+  "decision_rule": "预测面积偏大过半、增减IoU差按图重抽两个区间均高于零才支持偏大。未达线不归因AP。",
+  "stop_rule": "单线程 CPU，每个协议最多 180 秒。原件、对齐或基线校验失败立即停止并保留，不填补。稀少事件（分母不足100或事件图不足20）只报告局部读数。探索性，不作总体显著性结论。",
+  "falsification": "反向结果削弱该预测。代理不能直接裁决原协议，强度不足或跨零保留未决。",
+  "parent": "20261229T233025Z-e4eae834f528",
+  "sources": {
+    "r234": "20261229T232835Z-19c96a3878cf",
+    "r4": "20261228T193550Z-e19f136dcbcf",
+    "r9": "20261228T193721Z-5d73740b9e10",
+    "r10": "20261228T193744Z-57cdbf28ebe3",
+    "r11": "20261228T194007Z-f4f8a64bcb89",
+    "r12": "20261228T194208Z-88fe558f5db5",
+    "r14": "20261228T194419Z-9d13bcd6c50f"
+  },
+  "inputs": {
+    "r234": "experiments/runs/20261229T232835Z-19c96a3878cf/outputs",
+    "r4": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs",
+    "r9": "experiments/runs/20261228T193721Z-5d73740b9e10/outputs",
+    "r10": "experiments/runs/20261228T193744Z-57cdbf28ebe3/outputs",
+    "r11": "experiments/runs/20261228T194007Z-f4f8a64bcb89/outputs",
+    "r12": "experiments/runs/20261228T194208Z-88fe558f5db5/outputs",
+    "r14": "experiments/runs/20261228T194419Z-9d13bcd6c50f/outputs"
+  },
+  "retry": "计算框面积时将左上角切片从2:改为2:4，保留其余操作与判据。"
+}
