@@ -1,0 +1,19 @@
+{
+  "kind": "research",
+  "question": "S-H1 是否主要影响小目标？",
+  "baseline": "localRef",
+  "change": "smallGradient",
+  "metric": "Small flips, rejects, gradient norms on images containing small GT",
+  "decision_rule": "Describe same-state -p comparison only; gradient before batch normalization cannot isolate global update",
+  "stop_rule": "128 training images, archived per-image gradients Stop on missing inputs or nonfinite values.",
+  "dataset": "COCO 2017 bbox",
+  "split": "T128",
+  "seed": 42,
+  "inputs": {
+    "localRef": "experiments/runs/20261229T051710Z-b76181e3d13e/outputs",
+    "logCost": "experiments/runs/20261229T051719Z-aa831442457b/outputs",
+    "batchReg": "experiments/runs/20261229T051727Z-4ccff79e71ab/outputs",
+    "reject30": "experiments/runs/20261229T051738Z-59934005d6cb/outputs"
+  },
+  "parameters": {}
+}
