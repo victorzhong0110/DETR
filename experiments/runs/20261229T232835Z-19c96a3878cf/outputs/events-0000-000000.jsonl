@@ -1,0 +1,515 @@
+{"at": "2026-12-29T23:28:37.129211+00:00", "phase": "start_test", "rank": 0, "epoch": null, "protocol": "M09", "seed": 42, "sources": {"r14": "20261228T194419Z-9d13bcd6c50f", "r4": "20261228T193550Z-e19f136dcbcf", "r9": "20261228T193721Z-5d73740b9e10", "r10": "20261228T193744Z-57cdbf28ebe3", "r11": "20261228T194007Z-f4f8a64bcb89", "r12": "20261228T194208Z-88fe558f5db5", "r32": "20261228T194607Z-c8c7565bf025", "r33": "20261228T194612Z-0ba7cbb9e1e0", "r34": "20261228T194616Z-f2f6c5c463f8", "r35": "20261228T194621Z-863d4001f078", "r36": "20261228T194625Z-3e4431e6cbee"}}
+{"at": "2026-12-29T23:28:37.249434+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 0, "image": 404678, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.338107+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 0, "checks": 36, "differences": 0}
+{"at": "2026-12-29T23:28:37.338319+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 1, "image": 31735, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.340980+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 1, "checks": 72, "differences": 0}
+{"at": "2026-12-29T23:28:37.341141+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 2, "image": 545958, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.343921+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 2, "checks": 108, "differences": 0}
+{"at": "2026-12-29T23:28:37.344100+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 3, "image": 572408, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.346528+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 3, "checks": 144, "differences": 0}
+{"at": "2026-12-29T23:28:37.346747+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 4, "image": 30504, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.348867+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 4, "checks": 180, "differences": 0}
+{"at": "2026-12-29T23:28:37.349014+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 5, "image": 471789, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.352156+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 5, "checks": 216, "differences": 0}
+{"at": "2026-12-29T23:28:37.352386+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 6, "image": 532071, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.354859+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 6, "checks": 252, "differences": 0}
+{"at": "2026-12-29T23:28:37.355239+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 7, "image": 474881, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.357156+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 7, "checks": 288, "differences": 0}
+{"at": "2026-12-29T23:28:37.357299+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 8, "image": 469652, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.359210+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 8, "checks": 324, "differences": 0}
+{"at": "2026-12-29T23:28:37.359410+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 9, "image": 293858, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.362626+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 9, "checks": 360, "differences": 0}
+{"at": "2026-12-29T23:28:37.362982+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 10, "image": 332351, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.367831+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 10, "checks": 396, "differences": 0}
+{"at": "2026-12-29T23:28:37.368636+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 11, "image": 427034, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.371059+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 11, "checks": 432, "differences": 0}
+{"at": "2026-12-29T23:28:37.371485+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 12, "image": 570756, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.375398+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 12, "checks": 468, "differences": 0}
+{"at": "2026-12-29T23:28:37.375948+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 13, "image": 370208, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.378475+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 13, "checks": 504, "differences": 0}
+{"at": "2026-12-29T23:28:37.378647+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 14, "image": 279278, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.382503+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 14, "checks": 540, "differences": 0}
+{"at": "2026-12-29T23:28:37.382756+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 15, "image": 555050, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.388285+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 15, "checks": 576, "differences": 0}
+{"at": "2026-12-29T23:28:37.388502+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 16, "image": 507893, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.392217+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 16, "checks": 612, "differences": 0}
+{"at": "2026-12-29T23:28:37.392418+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 17, "image": 299887, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.395052+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 17, "checks": 648, "differences": 0}
+{"at": "2026-12-29T23:28:37.395509+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 18, "image": 58384, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.399356+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 18, "checks": 684, "differences": 0}
+{"at": "2026-12-29T23:28:37.399528+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 19, "image": 418961, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.404144+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 19, "checks": 720, "differences": 0}
+{"at": "2026-12-29T23:28:37.404337+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 20, "image": 264968, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.408030+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 20, "checks": 756, "differences": 0}
+{"at": "2026-12-29T23:28:37.408475+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 21, "image": 258883, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.410874+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 21, "checks": 792, "differences": 0}
+{"at": "2026-12-29T23:28:37.411059+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 22, "image": 579307, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.415169+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 22, "checks": 828, "differences": 0}
+{"at": "2026-12-29T23:28:37.415359+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 23, "image": 242678, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.420390+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 23, "checks": 864, "differences": 0}
+{"at": "2026-12-29T23:28:37.420599+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 24, "image": 324818, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.424861+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 24, "checks": 900, "differences": 0}
+{"at": "2026-12-29T23:28:37.425053+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 25, "image": 14380, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.427880+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 25, "checks": 936, "differences": 0}
+{"at": "2026-12-29T23:28:37.428210+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 26, "image": 18770, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.433174+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 26, "checks": 972, "differences": 0}
+{"at": "2026-12-29T23:28:37.433382+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 27, "image": 134722, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.435995+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 27, "checks": 1008, "differences": 0}
+{"at": "2026-12-29T23:28:37.436252+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 28, "image": 468577, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.438245+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 28, "checks": 1044, "differences": 0}
+{"at": "2026-12-29T23:28:37.438558+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 29, "image": 512929, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.445003+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 29, "checks": 1080, "differences": 0}
+{"at": "2026-12-29T23:28:37.445200+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 30, "image": 414261, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.447187+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 30, "checks": 1116, "differences": 0}
+{"at": "2026-12-29T23:28:37.447352+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 31, "image": 400082, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.449789+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 31, "checks": 1152, "differences": 0}
+{"at": "2026-12-29T23:28:37.450023+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 32, "image": 535858, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.451984+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 32, "checks": 1188, "differences": 0}
+{"at": "2026-12-29T23:28:37.452134+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 33, "image": 127660, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.454005+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 33, "checks": 1224, "differences": 0}
+{"at": "2026-12-29T23:28:37.454147+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 34, "image": 122672, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.456796+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 34, "checks": 1260, "differences": 0}
+{"at": "2026-12-29T23:28:37.456981+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 35, "image": 50380, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.460235+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 35, "checks": 1296, "differences": 0}
+{"at": "2026-12-29T23:28:37.461311+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 36, "image": 65485, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.463409+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 36, "checks": 1332, "differences": 0}
+{"at": "2026-12-29T23:28:37.463572+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 37, "image": 554595, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.465902+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 37, "checks": 1368, "differences": 0}
+{"at": "2026-12-29T23:28:37.466148+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 38, "image": 17379, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.468762+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 38, "checks": 1404, "differences": 0}
+{"at": "2026-12-29T23:28:37.468929+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 39, "image": 255965, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.470910+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 39, "checks": 1440, "differences": 0}
+{"at": "2026-12-29T23:28:37.471060+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 40, "image": 500464, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.475588+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 40, "checks": 1476, "differences": 0}
+{"at": "2026-12-29T23:28:37.477473+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 41, "image": 137294, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.484997+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 41, "checks": 1512, "differences": 0}
+{"at": "2026-12-29T23:28:37.486776+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 42, "image": 409475, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.491425+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 42, "checks": 1548, "differences": 0}
+{"at": "2026-12-29T23:28:37.492008+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 43, "image": 376264, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.494481+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 43, "checks": 1584, "differences": 0}
+{"at": "2026-12-29T23:28:37.494689+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 44, "image": 55022, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.497861+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 44, "checks": 1620, "differences": 0}
+{"at": "2026-12-29T23:28:37.498035+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 45, "image": 571008, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.500166+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 45, "checks": 1656, "differences": 0}
+{"at": "2026-12-29T23:28:37.500337+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 46, "image": 425390, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.504633+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 46, "checks": 1692, "differences": 0}
+{"at": "2026-12-29T23:28:37.505345+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 47, "image": 197796, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.508071+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 47, "checks": 1728, "differences": 0}
+{"at": "2026-12-29T23:28:37.508250+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 48, "image": 560266, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.510122+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 48, "checks": 1764, "differences": 0}
+{"at": "2026-12-29T23:28:37.510270+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 49, "image": 375015, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.512031+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 49, "checks": 1800, "differences": 0}
+{"at": "2026-12-29T23:28:37.512178+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 50, "image": 357567, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.513971+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 50, "checks": 1836, "differences": 0}
+{"at": "2026-12-29T23:28:37.514315+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 51, "image": 359855, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.517364+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 51, "checks": 1872, "differences": 0}
+{"at": "2026-12-29T23:28:37.517532+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 52, "image": 200421, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.522082+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 52, "checks": 1908, "differences": 0}
+{"at": "2026-12-29T23:28:37.522298+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 53, "image": 82812, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.526317+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 53, "checks": 1944, "differences": 0}
+{"at": "2026-12-29T23:28:37.526497+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 54, "image": 424349, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.529133+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 54, "checks": 1980, "differences": 0}
+{"at": "2026-12-29T23:28:37.529302+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 55, "image": 421060, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.533208+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 55, "checks": 2016, "differences": 0}
+{"at": "2026-12-29T23:28:37.533388+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 56, "image": 61108, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.537883+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 56, "checks": 2052, "differences": 0}
+{"at": "2026-12-29T23:28:37.538086+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 57, "image": 201934, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.540635+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 57, "checks": 2088, "differences": 0}
+{"at": "2026-12-29T23:28:37.540864+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 58, "image": 181666, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.543923+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 58, "checks": 2124, "differences": 0}
+{"at": "2026-12-29T23:28:37.544104+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 59, "image": 497599, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.546823+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 59, "checks": 2160, "differences": 0}
+{"at": "2026-12-29T23:28:37.547000+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 60, "image": 463802, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.550279+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 60, "checks": 2196, "differences": 0}
+{"at": "2026-12-29T23:28:37.550474+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 61, "image": 450399, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.554286+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 61, "checks": 2232, "differences": 0}
+{"at": "2026-12-29T23:28:37.554457+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 62, "image": 120584, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.556451+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 62, "checks": 2268, "differences": 0}
+{"at": "2026-12-29T23:28:37.556605+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 63, "image": 552775, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.559433+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 63, "checks": 2304, "differences": 0}
+{"at": "2026-12-29T23:28:37.560323+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 64, "image": 239857, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.566844+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 64, "checks": 2340, "differences": 0}
+{"at": "2026-12-29T23:28:37.567036+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 65, "image": 1353, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.569555+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 65, "checks": 2376, "differences": 0}
+{"at": "2026-12-29T23:28:37.569752+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 66, "image": 172648, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.572421+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 66, "checks": 2412, "differences": 0}
+{"at": "2026-12-29T23:28:37.572574+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 67, "image": 560011, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.574799+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 67, "checks": 2448, "differences": 0}
+{"at": "2026-12-29T23:28:37.574980+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 68, "image": 42628, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.577440+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 68, "checks": 2484, "differences": 0}
+{"at": "2026-12-29T23:28:37.577596+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 69, "image": 376112, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.581296+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 69, "checks": 2520, "differences": 0}
+{"at": "2026-12-29T23:28:37.581473+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 70, "image": 307145, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.586006+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 70, "checks": 2556, "differences": 0}
+{"at": "2026-12-29T23:28:37.586225+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 71, "image": 303713, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.591799+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 71, "checks": 2592, "differences": 0}
+{"at": "2026-12-29T23:28:37.592118+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 72, "image": 66706, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.596453+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 72, "checks": 2628, "differences": 0}
+{"at": "2026-12-29T23:28:37.597073+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 73, "image": 79034, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.600934+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 73, "checks": 2664, "differences": 0}
+{"at": "2026-12-29T23:28:37.601126+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 74, "image": 118209, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.604140+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 74, "checks": 2700, "differences": 0}
+{"at": "2026-12-29T23:28:37.604314+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 75, "image": 237071, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.608611+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 75, "checks": 2736, "differences": 0}
+{"at": "2026-12-29T23:28:37.608977+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 76, "image": 522393, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.611053+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 76, "checks": 2772, "differences": 0}
+{"at": "2026-12-29T23:28:37.611216+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 77, "image": 344268, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.625928+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 77, "checks": 2808, "differences": 0}
+{"at": "2026-12-29T23:28:37.626122+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 78, "image": 53994, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.630791+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 78, "checks": 2844, "differences": 0}
+{"at": "2026-12-29T23:28:37.631494+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 79, "image": 194875, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.636504+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 79, "checks": 2880, "differences": 0}
+{"at": "2026-12-29T23:28:37.636727+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 80, "image": 434479, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.640078+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 80, "checks": 2916, "differences": 0}
+{"at": "2026-12-29T23:28:37.640273+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 81, "image": 12639, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.644437+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 81, "checks": 2952, "differences": 0}
+{"at": "2026-12-29T23:28:37.644619+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 82, "image": 138819, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.647296+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 82, "checks": 2988, "differences": 0}
+{"at": "2026-12-29T23:28:37.647510+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 83, "image": 247838, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.650423+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 83, "checks": 3024, "differences": 0}
+{"at": "2026-12-29T23:28:37.650594+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 84, "image": 308391, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.652114+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 84, "checks": 3060, "differences": 0}
+{"at": "2026-12-29T23:28:37.652318+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 85, "image": 543043, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.654221+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 85, "checks": 3096, "differences": 0}
+{"at": "2026-12-29T23:28:37.654406+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 86, "image": 256916, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.656537+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 86, "checks": 3132, "differences": 0}
+{"at": "2026-12-29T23:28:37.656952+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 87, "image": 459467, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.658887+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 87, "checks": 3168, "differences": 0}
+{"at": "2026-12-29T23:28:37.659275+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 88, "image": 223090, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.662516+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 88, "checks": 3204, "differences": 0}
+{"at": "2026-12-29T23:28:37.662735+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 89, "image": 412894, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.668209+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 89, "checks": 3240, "differences": 0}
+{"at": "2026-12-29T23:28:37.668391+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 90, "image": 548339, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.671112+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 90, "checks": 3276, "differences": 0}
+{"at": "2026-12-29T23:28:37.671539+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 91, "image": 326082, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.675110+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 91, "checks": 3312, "differences": 0}
+{"at": "2026-12-29T23:28:37.675289+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 92, "image": 503855, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.678850+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 92, "checks": 3348, "differences": 0}
+{"at": "2026-12-29T23:28:37.679237+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 93, "image": 102707, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.681337+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 93, "checks": 3384, "differences": 0}
+{"at": "2026-12-29T23:28:37.681489+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 94, "image": 5503, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.684182+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 94, "checks": 3420, "differences": 0}
+{"at": "2026-12-29T23:28:37.684360+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 95, "image": 283268, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.686630+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 95, "checks": 3456, "differences": 0}
+{"at": "2026-12-29T23:28:37.686886+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 96, "image": 511321, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.688846+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 96, "checks": 3492, "differences": 0}
+{"at": "2026-12-29T23:28:37.688986+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 97, "image": 442661, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.691255+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 97, "checks": 3528, "differences": 0}
+{"at": "2026-12-29T23:28:37.691747+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 98, "image": 148739, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.694094+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 98, "checks": 3564, "differences": 0}
+{"at": "2026-12-29T23:28:37.694256+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 99, "image": 294855, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.696328+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 99, "checks": 3600, "differences": 0}
+{"at": "2026-12-29T23:28:37.696486+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 100, "image": 224675, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.698713+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 100, "checks": 3636, "differences": 0}
+{"at": "2026-12-29T23:28:37.698869+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 101, "image": 450439, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.700700+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 101, "checks": 3672, "differences": 0}
+{"at": "2026-12-29T23:28:37.700922+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 102, "image": 499266, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.704381+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 102, "checks": 3708, "differences": 0}
+{"at": "2026-12-29T23:28:37.704592+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 103, "image": 518326, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.706583+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 103, "checks": 3744, "differences": 0}
+{"at": "2026-12-29T23:28:37.706795+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 104, "image": 411530, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.709728+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 104, "checks": 3780, "differences": 0}
+{"at": "2026-12-29T23:28:37.709900+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 105, "image": 124636, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.712104+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 105, "checks": 3816, "differences": 0}
+{"at": "2026-12-29T23:28:37.712392+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 106, "image": 82696, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.715052+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 106, "checks": 3852, "differences": 0}
+{"at": "2026-12-29T23:28:37.715228+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 107, "image": 253742, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.719697+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 107, "checks": 3888, "differences": 0}
+{"at": "2026-12-29T23:28:37.719994+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 108, "image": 272148, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.724474+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 108, "checks": 3924, "differences": 0}
+{"at": "2026-12-29T23:28:37.724691+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 109, "image": 200152, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.726091+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 109, "checks": 3960, "differences": 0}
+{"at": "2026-12-29T23:28:37.726225+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 110, "image": 221213, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.728789+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 110, "checks": 3996, "differences": 0}
+{"at": "2026-12-29T23:28:37.728955+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 111, "image": 6894, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.730634+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 111, "checks": 4032, "differences": 0}
+{"at": "2026-12-29T23:28:37.731324+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 112, "image": 482275, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.742832+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 112, "checks": 4068, "differences": 0}
+{"at": "2026-12-29T23:28:37.743728+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 113, "image": 189436, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.748612+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 113, "checks": 4104, "differences": 0}
+{"at": "2026-12-29T23:28:37.749024+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 114, "image": 14888, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.750629+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 114, "checks": 4140, "differences": 0}
+{"at": "2026-12-29T23:28:37.750788+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 115, "image": 319696, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.752529+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 115, "checks": 4176, "differences": 0}
+{"at": "2026-12-29T23:28:37.753063+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 116, "image": 61171, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.756784+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 116, "checks": 4212, "differences": 0}
+{"at": "2026-12-29T23:28:37.756970+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 117, "image": 547886, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.759524+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 117, "checks": 4248, "differences": 0}
+{"at": "2026-12-29T23:28:37.760107+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 118, "image": 334555, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.763590+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 118, "checks": 4284, "differences": 0}
+{"at": "2026-12-29T23:28:37.764173+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 119, "image": 467315, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.767087+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 119, "checks": 4320, "differences": 0}
+{"at": "2026-12-29T23:28:37.767282+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 120, "image": 411953, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.769545+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 120, "checks": 4356, "differences": 0}
+{"at": "2026-12-29T23:28:37.769736+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 121, "image": 35279, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.773586+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 121, "checks": 4392, "differences": 0}
+{"at": "2026-12-29T23:28:37.773799+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 122, "image": 32811, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.775360+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 122, "checks": 4428, "differences": 0}
+{"at": "2026-12-29T23:28:37.775504+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 123, "image": 167353, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.778065+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 123, "checks": 4464, "differences": 0}
+{"at": "2026-12-29T23:28:37.778218+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 124, "image": 475150, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.782205+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 124, "checks": 4500, "differences": 0}
+{"at": "2026-12-29T23:28:37.782396+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 125, "image": 426166, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.784901+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 125, "checks": 4536, "differences": 0}
+{"at": "2026-12-29T23:28:37.785084+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 126, "image": 484893, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.788126+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 126, "checks": 4572, "differences": 0}
+{"at": "2026-12-29T23:28:37.788311+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 127, "image": 570688, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.793572+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 127, "checks": 4608, "differences": 0}
+{"at": "2026-12-29T23:28:37.793812+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 128, "image": 415727, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.797287+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 128, "checks": 4644, "differences": 0}
+{"at": "2026-12-29T23:28:37.797490+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 129, "image": 8021, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.801704+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 129, "checks": 4680, "differences": 0}
+{"at": "2026-12-29T23:28:37.802086+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 130, "image": 157928, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.805211+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 130, "checks": 4716, "differences": 0}
+{"at": "2026-12-29T23:28:37.805389+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 131, "image": 128372, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.808484+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 131, "checks": 4752, "differences": 0}
+{"at": "2026-12-29T23:28:37.809200+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 132, "image": 445834, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.811324+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 132, "checks": 4788, "differences": 0}
+{"at": "2026-12-29T23:28:37.812459+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 133, "image": 507223, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.815765+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 133, "checks": 4824, "differences": 0}
+{"at": "2026-12-29T23:28:37.815954+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 134, "image": 338191, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.820609+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 134, "checks": 4860, "differences": 0}
+{"at": "2026-12-29T23:28:37.821361+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 135, "image": 115870, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.825292+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 135, "checks": 4896, "differences": 0}
+{"at": "2026-12-29T23:28:37.825507+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 136, "image": 205333, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.827807+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 136, "checks": 4932, "differences": 0}
+{"at": "2026-12-29T23:28:37.827985+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 137, "image": 323709, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.831522+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 137, "checks": 4968, "differences": 0}
+{"at": "2026-12-29T23:28:37.831833+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 138, "image": 176847, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.833993+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 138, "checks": 5004, "differences": 0}
+{"at": "2026-12-29T23:28:37.834151+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 139, "image": 498807, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.836172+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 139, "checks": 5040, "differences": 0}
+{"at": "2026-12-29T23:28:37.836497+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 140, "image": 460927, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.838322+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 140, "checks": 5076, "differences": 0}
+{"at": "2026-12-29T23:28:37.838467+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 141, "image": 226592, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.840135+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 141, "checks": 5112, "differences": 0}
+{"at": "2026-12-29T23:28:37.840282+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 142, "image": 457078, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.843122+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 142, "checks": 5148, "differences": 0}
+{"at": "2026-12-29T23:28:37.843525+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 143, "image": 565045, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.846777+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 143, "checks": 5184, "differences": 0}
+{"at": "2026-12-29T23:28:37.847307+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 144, "image": 255664, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.849907+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 144, "checks": 5220, "differences": 0}
+{"at": "2026-12-29T23:28:37.851804+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 145, "image": 559160, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.854548+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 145, "checks": 5256, "differences": 0}
+{"at": "2026-12-29T23:28:37.854823+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 146, "image": 45550, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.857447+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 146, "checks": 5292, "differences": 0}
+{"at": "2026-12-29T23:28:37.857628+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 147, "image": 323799, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.860532+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 147, "checks": 5328, "differences": 0}
+{"at": "2026-12-29T23:28:37.860876+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 148, "image": 361147, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.864078+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 148, "checks": 5364, "differences": 0}
+{"at": "2026-12-29T23:28:37.864267+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 149, "image": 459634, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.866770+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 149, "checks": 5400, "differences": 0}
+{"at": "2026-12-29T23:28:37.866959+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 150, "image": 554735, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.869062+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 150, "checks": 5436, "differences": 0}
+{"at": "2026-12-29T23:28:37.869235+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 151, "image": 321214, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.871186+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 151, "checks": 5472, "differences": 0}
+{"at": "2026-12-29T23:28:37.871357+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 152, "image": 425906, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.874322+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 152, "checks": 5508, "differences": 0}
+{"at": "2026-12-29T23:28:37.874505+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 153, "image": 290592, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.877329+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 153, "checks": 5544, "differences": 0}
+{"at": "2026-12-29T23:28:37.877529+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 154, "image": 463542, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.881980+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 154, "checks": 5580, "differences": 0}
+{"at": "2026-12-29T23:28:37.882178+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 155, "image": 15746, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.884153+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 155, "checks": 5616, "differences": 0}
+{"at": "2026-12-29T23:28:37.884329+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 156, "image": 366225, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.886784+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 156, "checks": 5652, "differences": 0}
+{"at": "2026-12-29T23:28:37.887036+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 157, "image": 354307, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.888839+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 157, "checks": 5688, "differences": 0}
+{"at": "2026-12-29T23:28:37.889002+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 158, "image": 512194, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.890603+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 158, "checks": 5724, "differences": 0}
+{"at": "2026-12-29T23:28:37.890784+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 159, "image": 173008, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.894761+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 159, "checks": 5760, "differences": 0}
+{"at": "2026-12-29T23:28:37.894968+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 160, "image": 92177, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.897188+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 160, "checks": 5796, "differences": 0}
+{"at": "2026-12-29T23:28:37.897380+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 161, "image": 379800, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.899518+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 161, "checks": 5832, "differences": 0}
+{"at": "2026-12-29T23:28:37.899756+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 162, "image": 52565, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.901231+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 162, "checks": 5868, "differences": 0}
+{"at": "2026-12-29T23:28:37.901375+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 163, "image": 322844, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.903368+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 163, "checks": 5904, "differences": 0}
+{"at": "2026-12-29T23:28:37.903530+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 164, "image": 175535, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.906452+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 164, "checks": 5940, "differences": 0}
+{"at": "2026-12-29T23:28:37.906628+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 165, "image": 239773, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.908820+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 165, "checks": 5976, "differences": 0}
+{"at": "2026-12-29T23:28:37.908989+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 166, "image": 330554, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.912233+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 166, "checks": 6012, "differences": 0}
+{"at": "2026-12-29T23:28:37.912431+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 167, "image": 70229, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.915392+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 167, "checks": 6048, "differences": 0}
+{"at": "2026-12-29T23:28:37.915578+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 168, "image": 452793, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.918702+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 168, "checks": 6084, "differences": 0}
+{"at": "2026-12-29T23:28:37.918883+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 169, "image": 213422, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.920948+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 169, "checks": 6120, "differences": 0}
+{"at": "2026-12-29T23:28:37.921112+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 170, "image": 74860, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.924331+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 170, "checks": 6156, "differences": 0}
+{"at": "2026-12-29T23:28:37.924513+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 171, "image": 68387, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.928785+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 171, "checks": 6192, "differences": 0}
+{"at": "2026-12-29T23:28:37.929001+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 172, "image": 549136, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.930823+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 172, "checks": 6228, "differences": 0}
+{"at": "2026-12-29T23:28:37.930977+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 173, "image": 481159, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.932840+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 173, "checks": 6264, "differences": 0}
+{"at": "2026-12-29T23:28:37.932999+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 174, "image": 46252, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.935001+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 174, "checks": 6300, "differences": 0}
+{"at": "2026-12-29T23:28:37.935162+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 175, "image": 311002, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.940807+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 175, "checks": 6336, "differences": 0}
+{"at": "2026-12-29T23:28:37.941049+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 176, "image": 211069, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.943281+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 176, "checks": 6372, "differences": 0}
+{"at": "2026-12-29T23:28:37.943902+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 177, "image": 535608, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.947536+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 177, "checks": 6408, "differences": 0}
+{"at": "2026-12-29T23:28:37.947932+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 178, "image": 328030, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.950452+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 178, "checks": 6444, "differences": 0}
+{"at": "2026-12-29T23:28:37.950630+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 179, "image": 128148, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.953818+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 179, "checks": 6480, "differences": 0}
+{"at": "2026-12-29T23:28:37.954029+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 180, "image": 571943, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.955549+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 180, "checks": 6516, "differences": 0}
+{"at": "2026-12-29T23:28:37.955898+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 181, "image": 575243, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.958376+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 181, "checks": 6552, "differences": 0}
+{"at": "2026-12-29T23:28:37.958620+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 182, "image": 15956, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.961061+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 182, "checks": 6588, "differences": 0}
+{"at": "2026-12-29T23:28:37.961220+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 183, "image": 330369, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.962989+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 183, "checks": 6624, "differences": 0}
+{"at": "2026-12-29T23:28:37.963148+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 184, "image": 489842, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.966035+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 184, "checks": 6660, "differences": 0}
+{"at": "2026-12-29T23:28:37.966211+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 185, "image": 147740, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.968717+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 185, "checks": 6696, "differences": 0}
+{"at": "2026-12-29T23:28:37.968913+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 186, "image": 516677, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.972247+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 186, "checks": 6732, "differences": 0}
+{"at": "2026-12-29T23:28:37.972426+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 187, "image": 374551, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.974217+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 187, "checks": 6768, "differences": 0}
+{"at": "2026-12-29T23:28:37.974375+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 188, "image": 433243, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.976184+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 188, "checks": 6804, "differences": 0}
+{"at": "2026-12-29T23:28:37.976346+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 189, "image": 78959, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.979960+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 189, "checks": 6840, "differences": 0}
+{"at": "2026-12-29T23:28:37.980358+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 190, "image": 266400, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.983470+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 190, "checks": 6876, "differences": 0}
+{"at": "2026-12-29T23:28:37.983745+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 191, "image": 214703, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.985693+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 191, "checks": 6912, "differences": 0}
+{"at": "2026-12-29T23:28:37.985861+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 192, "image": 163611, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.987818+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 192, "checks": 6948, "differences": 0}
+{"at": "2026-12-29T23:28:37.988382+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 193, "image": 229358, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.991095+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 193, "checks": 6984, "differences": 0}
+{"at": "2026-12-29T23:28:37.991257+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 194, "image": 567825, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.993225+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 194, "checks": 7020, "differences": 0}
+{"at": "2026-12-29T23:28:37.993626+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 195, "image": 457848, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.996352+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 195, "checks": 7056, "differences": 0}
+{"at": "2026-12-29T23:28:37.996514+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 196, "image": 525083, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:37.998968+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 196, "checks": 7092, "differences": 0}
+{"at": "2026-12-29T23:28:37.999232+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 197, "image": 356169, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.001837+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 197, "checks": 7128, "differences": 0}
+{"at": "2026-12-29T23:28:38.002008+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 198, "image": 203629, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.005596+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 198, "checks": 7164, "differences": 0}
+{"at": "2026-12-29T23:28:38.005834+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 199, "image": 109313, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.008747+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 199, "checks": 7200, "differences": 0}
+{"at": "2026-12-29T23:28:38.008924+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 200, "image": 84270, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.013265+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 200, "checks": 7236, "differences": 0}
+{"at": "2026-12-29T23:28:38.013463+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 201, "image": 155571, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.015472+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 201, "checks": 7272, "differences": 0}
+{"at": "2026-12-29T23:28:38.015722+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 202, "image": 245311, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.018487+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 202, "checks": 7308, "differences": 0}
+{"at": "2026-12-29T23:28:38.018706+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 203, "image": 357737, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.022360+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 203, "checks": 7344, "differences": 0}
+{"at": "2026-12-29T23:28:38.022547+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 204, "image": 190140, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.024541+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 204, "checks": 7380, "differences": 0}
+{"at": "2026-12-29T23:28:38.024731+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 205, "image": 15440, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.026411+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 205, "checks": 7416, "differences": 0}
+{"at": "2026-12-29T23:28:38.026554+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 206, "image": 161925, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.028342+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 206, "checks": 7452, "differences": 0}
+{"at": "2026-12-29T23:28:38.028492+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 207, "image": 1761, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.030502+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 207, "checks": 7488, "differences": 0}
+{"at": "2026-12-29T23:28:38.030685+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 208, "image": 453841, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.033396+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 208, "checks": 7524, "differences": 0}
+{"at": "2026-12-29T23:28:38.033575+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 209, "image": 492284, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.039913+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 209, "checks": 7560, "differences": 0}
+{"at": "2026-12-29T23:28:38.040117+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 210, "image": 528399, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.044435+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 210, "checks": 7596, "differences": 0}
+{"at": "2026-12-29T23:28:38.044645+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 211, "image": 440171, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.047501+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 211, "checks": 7632, "differences": 0}
+{"at": "2026-12-29T23:28:38.047752+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 212, "image": 287959, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.053583+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 212, "checks": 7668, "differences": 0}
+{"at": "2026-12-29T23:28:38.053879+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 213, "image": 530975, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.057214+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 213, "checks": 7704, "differences": 0}
+{"at": "2026-12-29T23:28:38.057383+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 214, "image": 303893, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.060081+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 214, "checks": 7740, "differences": 0}
+{"at": "2026-12-29T23:28:38.060751+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 215, "image": 548524, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.064819+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 215, "checks": 7776, "differences": 0}
+{"at": "2026-12-29T23:28:38.065013+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 216, "image": 276921, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.066964+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 216, "checks": 7812, "differences": 0}
+{"at": "2026-12-29T23:28:38.067105+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 217, "image": 129135, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.069818+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 217, "checks": 7848, "differences": 0}
+{"at": "2026-12-29T23:28:38.069996+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 218, "image": 183965, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.076019+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 218, "checks": 7884, "differences": 0}
+{"at": "2026-12-29T23:28:38.076486+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 219, "image": 155154, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.078490+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 219, "checks": 7920, "differences": 0}
+{"at": "2026-12-29T23:28:38.078784+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 220, "image": 460147, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.084010+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 220, "checks": 7956, "differences": 0}
+{"at": "2026-12-29T23:28:38.084288+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 221, "image": 401244, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.087042+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 221, "checks": 7992, "differences": 0}
+{"at": "2026-12-29T23:28:38.087228+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 222, "image": 363188, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.091238+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 222, "checks": 8028, "differences": 0}
+{"at": "2026-12-29T23:28:38.091438+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 223, "image": 407002, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.093804+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 223, "checks": 8064, "differences": 0}
+{"at": "2026-12-29T23:28:38.093979+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 224, "image": 47585, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.097252+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 224, "checks": 8100, "differences": 0}
+{"at": "2026-12-29T23:28:38.097424+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 225, "image": 252776, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.103443+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 225, "checks": 8136, "differences": 0}
+{"at": "2026-12-29T23:28:38.103754+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 226, "image": 12576, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.109720+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 226, "checks": 8172, "differences": 0}
+{"at": "2026-12-29T23:28:38.109937+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 227, "image": 323355, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.112435+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 227, "checks": 8208, "differences": 0}
+{"at": "2026-12-29T23:28:38.112646+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 228, "image": 565853, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.114978+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 228, "checks": 8244, "differences": 0}
+{"at": "2026-12-29T23:28:38.115120+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 229, "image": 176901, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.117078+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 229, "checks": 8280, "differences": 0}
+{"at": "2026-12-29T23:28:38.117213+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 230, "image": 414340, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.118603+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 230, "checks": 8316, "differences": 0}
+{"at": "2026-12-29T23:28:38.119872+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 231, "image": 335800, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.121448+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 231, "checks": 8352, "differences": 0}
+{"at": "2026-12-29T23:28:38.121578+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 232, "image": 581781, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.126084+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 232, "checks": 8388, "differences": 0}
+{"at": "2026-12-29T23:28:38.126279+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 233, "image": 156278, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.130678+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 233, "checks": 8424, "differences": 0}
+{"at": "2026-12-29T23:28:38.130926+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 234, "image": 197870, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.136189+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 234, "checks": 8460, "differences": 0}
+{"at": "2026-12-29T23:28:38.136388+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 235, "image": 37751, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.138963+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 235, "checks": 8496, "differences": 0}
+{"at": "2026-12-29T23:28:38.139122+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 236, "image": 133567, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.142048+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 236, "checks": 8532, "differences": 0}
+{"at": "2026-12-29T23:28:38.142630+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 237, "image": 479596, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.149051+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 237, "checks": 8568, "differences": 0}
+{"at": "2026-12-29T23:28:38.149245+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 238, "image": 176232, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.154310+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 238, "checks": 8604, "differences": 0}
+{"at": "2026-12-29T23:28:38.154535+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 239, "image": 334006, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.156418+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 239, "checks": 8640, "differences": 0}
+{"at": "2026-12-29T23:28:38.156555+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 240, "image": 537827, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.161494+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 240, "checks": 8676, "differences": 0}
+{"at": "2026-12-29T23:28:38.161719+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 241, "image": 565012, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.163929+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 241, "checks": 8712, "differences": 0}
+{"at": "2026-12-29T23:28:38.164074+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 242, "image": 550471, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.167477+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 242, "checks": 8748, "differences": 0}
+{"at": "2026-12-29T23:28:38.168005+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 243, "image": 419601, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.171820+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 243, "checks": 8784, "differences": 0}
+{"at": "2026-12-29T23:28:38.172005+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 244, "image": 490171, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.176240+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 244, "checks": 8820, "differences": 0}
+{"at": "2026-12-29T23:28:38.176608+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 245, "image": 166563, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.178730+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 245, "checks": 8856, "differences": 0}
+{"at": "2026-12-29T23:28:38.178913+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 246, "image": 447200, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.180739+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 246, "checks": 8892, "differences": 0}
+{"at": "2026-12-29T23:28:38.180888+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 247, "image": 119995, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.183925+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 247, "checks": 8928, "differences": 0}
+{"at": "2026-12-29T23:28:38.184118+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 248, "image": 460683, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.188580+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 248, "checks": 8964, "differences": 0}
+{"at": "2026-12-29T23:28:38.188867+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 249, "image": 575815, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.190814+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 249, "checks": 9000, "differences": 0}
+{"at": "2026-12-29T23:28:38.190964+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 250, "image": 33368, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.192967+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 250, "checks": 9036, "differences": 0}
+{"at": "2026-12-29T23:28:38.193110+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 251, "image": 537991, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.196147+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 251, "checks": 9072, "differences": 0}
+{"at": "2026-12-29T23:28:38.196799+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 252, "image": 453001, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.201082+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 252, "checks": 9108, "differences": 0}
+{"at": "2026-12-29T23:28:38.201271+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 253, "image": 474854, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.203477+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 253, "checks": 9144, "differences": 0}
+{"at": "2026-12-29T23:28:38.203701+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 254, "image": 447314, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.206991+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 254, "checks": 9180, "differences": 0}
+{"at": "2026-12-29T23:28:38.207168+00:00", "phase": "join", "rank": 0, "epoch": null, "step": 255, "image": 523782, "missing": [], "extra": []}
+{"at": "2026-12-29T23:28:38.209179+00:00", "phase": "verify", "rank": 0, "epoch": null, "step": 255, "checks": 9216, "differences": 0}
+{"at": "2026-12-29T23:28:38.209320+00:00", "phase": "anomaly", "rank": 0, "epoch": null, "rows": []}
+{"at": "2026-12-29T23:28:38.233709+00:00", "phase": "finish_test", "rank": 0, "epoch": null, "protocol": "M09"}
