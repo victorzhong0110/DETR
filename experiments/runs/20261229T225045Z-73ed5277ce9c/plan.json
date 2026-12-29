@@ -1,0 +1,30 @@
+{
+  "kind": "research",
+  "protocol": "L42",
+  "question": "F23、F24，随机损伤的重叠是否偏在低分",
+  "baseline": "旧快照 ac2f2b8，按 sources 指定对照，同图或同状态配对，采用原事件原分母。",
+  "change": "同类重叠定义同 L41，固定原输出、单掩码、置零与同槽，按原图分层同时测未截断重叠量。",
+  "dataset": "COCO 2017 仓库已封存输出或原核表事件，仅开发性分析，禁用 V4000 调参",
+  "split": "D32",
+  "seed": 42,
+  "metric": "同类重叠定义同 L41，固定原输出、单掩码、置零与同槽，按原图分层同时测未截断重叠量。",
+  "decision_rule": "若单掩码附加重叠主要发生在低于0.5的槽，支持低分机制的代理预测。单掩码不外推到其他头。",
+  "stop_rule": "一轮 CPU 重放，单进程，预算 120 s，最多 2000 次按图重抽（配额置换10000，标签1000）。输入不一致或复核失败则停止此项，另立子运行。事件率不足100例或20个事件图不判群体。禁止用相近代理替代原指标。",
+  "falsification": "相反方向削弱对应的强预测。共因、弱干预、阈值未过或缺数据均保留未决。详见 docs/DETR-competing-hypotheses.md。",
+  "parent": "20261228T202850Z-b937ce0a7a06",
+  "sources": {
+    "r64": "20261228T202850Z-b937ce0a7a06",
+    "r54": "20261228T202156Z-ee754473ebe6",
+    "r62": "20261228T202744Z-054c42ab6dab",
+    "r9": "20261228T193721Z-5d73740b9e10",
+    "r10": "20261228T193744Z-57cdbf28ebe3"
+  },
+  "inputs": {
+    "r64": "experiments/runs/20261228T202850Z-b937ce0a7a06/outputs",
+    "r54": "experiments/runs/20261228T202156Z-ee754473ebe6/outputs",
+    "r62": "experiments/runs/20261228T202744Z-054c42ab6dab/outputs",
+    "r9": "experiments/runs/20261228T193721Z-5d73740b9e10/outputs",
+    "r10": "experiments/runs/20261228T193744Z-57cdbf28ebe3/outputs"
+  },
+  "extension": "补充性探索，种子42，不作确认性推断。"
+}

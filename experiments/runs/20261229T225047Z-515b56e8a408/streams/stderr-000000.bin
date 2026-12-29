@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/8302f0b94c89/DETR/followup_probes.py", line 144, in <module>
+    result=globals()[mode]()
+           ^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/8302f0b94c89/DETR/followup_probes.py", line 134, in L43
+    a=neg[512+ids].ravel()
+          ~~~^~~~
+OverflowError: Python integer 512 out of bounds for uint8

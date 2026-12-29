@@ -1,0 +1,46 @@
+{"at": "2026-12-29T22:50:42.984256+00:00", "phase": "begin", "rank": 0, "epoch": null, "protocol": "L40", "sources": {"r13": "20261228T194417Z-802e864d276b", "r34": "20261228T194616Z-f2f6c5c463f8", "r14": "20261228T194419Z-9d13bcd6c50f", "r32": "20261228T194607Z-c8c7565bf025", "r33": "20261228T194612Z-0ba7cbb9e1e0", "r35": "20261228T194621Z-863d4001f078", "r36": "20261228T194625Z-3e4431e6cbee"}}
+{"at": "2026-12-29T22:50:43.084288+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 0, "image": 404678, "originalRanks": {"0": 57}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.084518+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 5, "image": 471789, "originalRanks": {"11": null}, "otherGT": {"8": {"slot": 96, "neighbors": [{"same0.5": [], "any0.5": []}, {"same0.5": [], "any0.5": []}, {"same0.5": [], "any0.5": []}]}}}
+{"at": "2026-12-29T22:50:43.084649+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 10, "image": 332351, "originalRanks": {"19": null}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.084804+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 12, "image": 570756, "originalRanks": {"18": null, "11": null, "15": null}, "otherGT": {"13": {"slot": 2, "neighbors": [{"same0.5": [], "any0.5": []}, {"same0.5": [], "any0.5": []}, {"same0.5": [], "any0.5": []}]}}}
+{"at": "2026-12-29T22:50:43.084908+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 14, "image": 279278, "originalRanks": {"20": null}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.085026+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 22, "image": 579307, "originalRanks": {"3": 54}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.085145+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 33, "image": 127660, "originalRanks": {"0": 51}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.085337+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 35, "image": 50380, "originalRanks": {"1": 57}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.085457+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 44, "image": 55022, "originalRanks": {"7": null}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.085568+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 53, "image": 82812, "originalRanks": {"5": 58}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.085709+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 55, "image": 421060, "originalRanks": {"1": 53}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.085797+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 56, "image": 61108, "originalRanks": {"8": null}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.085882+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 58, "image": 181666, "originalRanks": {"11": null, "13": null}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.085970+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 61, "image": 450399, "originalRanks": {"6": null}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.086073+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 64, "image": 239857, "originalRanks": {}, "otherGT": {"9": {"slot": 38, "neighbors": [{"same0.5": [], "any0.5": []}, {"same0.5": [], "any0.5": []}, {"same0.5": [], "any0.5": []}]}}}
+{"at": "2026-12-29T22:50:43.086193+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 69, "image": 376112, "originalRanks": {"8": 51}, "otherGT": {"7": {"slot": 18, "neighbors": [{"same0.5": [], "any0.5": []}, {"same0.5": [], "any0.5": []}, {"same0.5": [], "any0.5": []}]}}}
+{"at": "2026-12-29T22:50:43.086286+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 71, "image": 303713, "originalRanks": {"3": 70}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.086408+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 79, "image": 194875, "originalRanks": {"12": null}, "otherGT": {"31": {"slot": 58, "neighbors": [{"same0.5": [], "any0.5": []}, {"same0.5": [], "any0.5": []}, {"same0.5": [], "any0.5": []}]}}}
+{"at": "2026-12-29T22:50:43.086542+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 91, "image": 326082, "originalRanks": {"8": 61}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.087646+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 100, "image": 224675, "originalRanks": {"4": null}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.087928+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 107, "image": 253742, "originalRanks": {"19": 85}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.088069+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 112, "image": 482275, "originalRanks": {}, "otherGT": {"8": {"slot": 85, "neighbors": [{"same0.5": [], "any0.5": []}, {"same0.5": [], "any0.5": []}, {"same0.5": [], "any0.5": []}]}}}
+{"at": "2026-12-29T22:50:43.088244+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 131, "image": 128372, "originalRanks": {"11": 51}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.088350+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 135, "image": 115870, "originalRanks": {"9": null}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.088482+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 148, "image": 361147, "originalRanks": {"10": null}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.092140+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 149, "image": 459634, "originalRanks": {"0": 95}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.092469+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 154, "image": 463542, "originalRanks": {"0": 95}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.092602+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 159, "image": 173008, "originalRanks": {"4": 97}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.093742+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 175, "image": 311002, "originalRanks": {}, "otherGT": {"6": {"slot": 73, "neighbors": [{"same0.5": [], "any0.5": []}, {"same0.5": [], "any0.5": []}, {"same0.5": [], "any0.5": []}]}}}
+{"at": "2026-12-29T22:50:43.093917+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 179, "image": 128148, "originalRanks": {"15": null, "21": 65}, "otherGT": {"20": {"slot": 81, "neighbors": [{"same0.5": [], "any0.5": []}, {"same0.5": [], "any0.5": []}, {"same0.5": [], "any0.5": []}]}}}
+{"at": "2026-12-29T22:50:43.094023+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 181, "image": 575243, "originalRanks": {"6": null}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.094154+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 191, "image": 214703, "originalRanks": {"3": 62}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.094263+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 198, "image": 203629, "originalRanks": {"13": null, "1": null}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.094396+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 208, "image": 453841, "originalRanks": {"14": null}, "otherGT": {"7": {"slot": 17, "neighbors": [{"same0.5": [], "any0.5": []}, {"same0.5": [], "any0.5": []}, {"same0.5": [], "any0.5": []}]}}}
+{"at": "2026-12-29T22:50:43.094483+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 209, "image": 492284, "originalRanks": {"0": 59}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.094580+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 213, "image": 530975, "originalRanks": {"12": 51}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.094708+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 215, "image": 548524, "originalRanks": {"1": 60}, "otherGT": {"2": {"slot": 16, "neighbors": [{"same0.5": [], "any0.5": []}, {"same0.5": [], "any0.5": []}, {"same0.5": [], "any0.5": []}]}}}
+{"at": "2026-12-29T22:50:43.094816+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 218, "image": 183965, "originalRanks": {"3": 75, "1": null}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.094912+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 222, "image": 363188, "originalRanks": {"1": null}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.095030+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 232, "image": 581781, "originalRanks": {"9": 61}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.095162+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 233, "image": 156278, "originalRanks": {"14": 74}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.095282+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 237, "image": 479596, "originalRanks": {"12": 53}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.095376+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 241, "image": 565012, "originalRanks": {"3": 53}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.095458+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 243, "image": 419601, "originalRanks": {"2": null}, "otherGT": {}}
+{"at": "2026-12-29T22:50:43.095637+00:00", "phase": "slots", "rank": 0, "epoch": null, "step": 254, "image": 447314, "originalRanks": {}, "otherGT": {"8": {"slot": 97, "neighbors": [{"same0.5": [], "any0.5": []}, {"same0.5": [], "any0.5": []}, {"same0.5": [], "any0.5": []}]}, "7": {"slot": 70, "neighbors": [{"same0.5": [], "any0.5": []}, {"same0.5": [], "any0.5": []}, {"same0.5": [], "any0.5": []}]}}}

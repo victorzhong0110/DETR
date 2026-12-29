@@ -1,0 +1,36 @@
+{
+  "kind": "research",
+  "protocol": "L41",
+  "question": "F20、F21，高分同类重叠能否解释 AP 方向",
+  "baseline": "旧快照 ac2f2b8，按 sources 指定对照，同图或同状态配对，采用原事件原分母。",
+  "change": "按原配额重放 4 格末层输出，统计存在更高分同类、相互 IoU>0.7 的候选，按分数0.3/0.5/0.7及每图前10分开。",
+  "dataset": "COCO 2017 仓库已封存输出或原核表事件，仅开发性分析，禁用 V4000 调参",
+  "split": "D64",
+  "seed": 42,
+  "metric": "按原配额重放 4 格末层输出，统计存在更高分同类、相互 IoU>0.7 的候选，按分数0.3/0.5/0.7及每图前10分开。",
+  "decision_rule": "若排名臂高分重叠没有增加，削弱高分重复数量主导。重叠不等于真值重复或错类，不能替代 AP 交互区间。",
+  "stop_rule": "一轮 CPU 重放，单进程，预算 120 s，最多 2000 次按图重抽（配额置换10000，标签1000）。输入不一致或复核失败则停止此项，另立子运行。事件率不足100例或20个事件图不判群体。禁止用相近代理替代原指标。",
+  "falsification": "相反方向削弱对应的强预测。共因、弱干预、阈值未过或缺数据均保留未决。详见 docs/DETR-competing-hypotheses.md。",
+  "parent": "20261228T201806Z-93b9474fb853",
+  "sources": {
+    "r47": "20261228T201806Z-93b9474fb853",
+    "r53": "20261228T201954Z-fe45fc6fe10c",
+    "r115": "20261229T031258Z-b649a58d35d4",
+    "r118": "20261229T031313Z-646da9ec321f",
+    "r122": "20261229T031329Z-2908b45cb8e3",
+    "r124": "20261229T031339Z-581f885e6a8a",
+    "r126": "20261229T031408Z-cf7b1e8d5d33",
+    "r175": "20261229T052440Z-a3e87bfe3871"
+  },
+  "inputs": {
+    "r47": "experiments/runs/20261228T201806Z-93b9474fb853/outputs",
+    "r53": "experiments/runs/20261228T201954Z-fe45fc6fe10c/outputs",
+    "r115": "experiments/runs/20261229T031258Z-b649a58d35d4/outputs",
+    "r118": "experiments/runs/20261229T031313Z-646da9ec321f/outputs",
+    "r122": "experiments/runs/20261229T031329Z-2908b45cb8e3/outputs",
+    "r124": "experiments/runs/20261229T031339Z-581f885e6a8a/outputs",
+    "r126": "experiments/runs/20261229T031408Z-cf7b1e8d5d33/outputs",
+    "r175": "experiments/runs/20261229T052440Z-a3e87bfe3871/outputs"
+  },
+  "extension": "补充性探索，种子42，不作确认性推断。"
+}
