@@ -1,0 +1,30 @@
+{
+  "kind": "research",
+  "protocol": "M15",
+  "question": "F18A F18B Q15B 未决预测的追加判别",
+  "hypotheses": "F18A F18B Q15B",
+  "baseline": "56ef8ca 既有分组与归档对照。固定同一图、输出或状态，单独检验指定差异。",
+  "change": "固定各自50槽名单，重配第三层同类及无类覆盖。末层共同槽独立重配。",
+  "dataset": "COCO 2017 归档预测与标注。只用开发数据，不使用 V4000。",
+  "split": "D64 原图。普通目标，APnc仅作无crowd敏感性分析。",
+  "seed": 42,
+  "metric": "固定各自50槽名单，重配第三层同类及无类覆盖。末层共同槽独立重配。",
+  "decision_rule": "第三层两种覆盖都未净增支持补入不足。第三层净增且共同槽损失才支持后续抵消。",
+  "stop_rule": "单线程 CPU，每个协议最多 180 秒。原件、对齐或基线校验失败立即停止并保留，不填补。稀少事件（分母不足100或事件图不足20）只报告局部读数。探索性，不作总体显著性结论。",
+  "falsification": "反向结果削弱该预测。代理不能直接裁决原协议，强度不足或跨零保留未决。",
+  "parent": "20261229T232835Z-19c96a3878cf",
+  "sources": {
+    "r234": "20261229T232835Z-19c96a3878cf",
+    "r4": "20261228T193550Z-e19f136dcbcf",
+    "r47": "20261228T201806Z-93b9474fb853",
+    "r53": "20261228T201954Z-fe45fc6fe10c",
+    "r92": "20261229T030711Z-5e1760fcaa7a"
+  },
+  "inputs": {
+    "r234": "experiments/runs/20261229T232835Z-19c96a3878cf/outputs",
+    "r4": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs",
+    "r47": "experiments/runs/20261228T201806Z-93b9474fb853/outputs",
+    "r53": "experiments/runs/20261228T201954Z-fe45fc6fe10c/outputs",
+    "r92": "experiments/runs/20261229T030711Z-5e1760fcaa7a/outputs"
+  }
+}

@@ -1,0 +1,322 @@
+{"at": "2026-12-29T23:32:20.240116+00:00", "phase": "start_test", "rank": 0, "epoch": null, "protocol": "M17", "seed": 42, "sources": {"r234": "20261229T232835Z-19c96a3878cf", "r4": "20261228T193550Z-e19f136dcbcf", "r126": "20261229T031408Z-cf7b1e8d5d33", "r47": "20261228T201806Z-93b9474fb853", "r53": "20261228T201954Z-fe45fc6fe10c", "r115": "20261229T031258Z-b649a58d35d4", "r118": "20261229T031313Z-646da9ec321f", "r122": "20261229T031329Z-2908b45cb8e3", "r124": "20261229T031339Z-581f885e6a8a"}}
+{"at": "2026-12-29T23:32:20.862593+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 0, "arm": "top50", "hits": {"9": 0, "8": 1, "12": 2, "17": 3, "6": 4, "11": 5, "10": 6, "16": 7, "1": 8, "14": 9, "4": 10, "2": 12, "3": 14, "5": 17, "15": 27, "19": 35}, "counts": [16, 12, 21, 2, 14]}
+{"at": "2026-12-29T23:32:20.863371+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 1, "arm": "top50", "hits": {"2": 0, "0": 1, "1": 3, "3": 7, "4": 40}, "counts": [5, 3, 11, 0, 5]}
+{"at": "2026-12-29T23:32:20.864319+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 2, "arm": "top50", "hits": {"0": 0}, "counts": [1, 1, 0, 0, 1]}
+{"at": "2026-12-29T23:32:20.864863+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 3, "arm": "top50", "hits": {"0": 0, "1": 1, "2": 2, "3": 4, "4": 46}, "counts": [5, 5, 0, 0, 4]}
+{"at": "2026-12-29T23:32:20.865400+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 4, "arm": "top50", "hits": {"0": 0, "1": 1, "2": 7}, "counts": [3, 3, 0, 0, 3]}
+{"at": "2026-12-29T23:32:20.868390+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 5, "arm": "top50", "hits": {"13": 1, "9": 2, "12": 3, "2": 4, "1": 5, "5": 7, "14": 20, "7": 26, "6": 28, "3": 45}, "counts": [10, 7, 11, 1, 8]}
+{"at": "2026-12-29T23:32:20.870353+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 6, "arm": "top50", "hits": {"0": 0}, "counts": [1, 1, 0, 0, 1]}
+{"at": "2026-12-29T23:32:20.871738+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 7, "arm": "top50", "hits": {"2": 0, "1": 1, "3": 2, "0": 6}, "counts": [4, 4, 1, 0, 4]}
+{"at": "2026-12-29T23:32:20.872207+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 8, "arm": "top50", "hits": {"0": 0}, "counts": [1, 1, 0, 0, 1]}
+{"at": "2026-12-29T23:32:20.872759+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 9, "arm": "top50", "hits": {"5": 1, "0": 2, "8": 3, "1": 4, "2": 5, "4": 7, "6": 8, "3": 19}, "counts": [8, 6, 14, 1, 8]}
+{"at": "2026-12-29T23:32:20.873383+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 10, "arm": "top50", "hits": {"0": 0, "14": 1, "15": 2, "20": 3, "8": 4, "18": 5, "6": 6, "1": 7, "17": 9, "2": 10, "3": 11, "4": 12, "10": 13, "5": 14, "13": 16, "9": 17, "16": 26, "7": 36, "12": 41}, "counts": [19, 9, 12, 1, 17]}
+{"at": "2026-12-29T23:32:20.874366+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 11, "arm": "top50", "hits": {"2": 0, "0": 2, "1": 4, "4": 26}, "counts": [4, 3, 0, 0, 3]}
+{"at": "2026-12-29T23:32:20.875065+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 12, "arm": "top50", "hits": {"9": 0, "12": 1, "21": 2, "23": 4, "10": 5, "5": 6, "1": 7, "2": 8, "3": 9, "24": 11, "25": 12, "4": 13, "18": 17, "11": 18, "15": 44}, "counts": [15, 8, 34, 0, 15]}
+{"at": "2026-12-29T23:32:20.875513+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 13, "arm": "top50", "hits": {"0": 0, "3": 1, "1": 2, "2": 21}, "counts": [4, 2, 1, 0, 3]}
+{"at": "2026-12-29T23:32:20.877503+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 14, "arm": "top50", "hits": {"2": 0, "1": 1, "0": 2, "16": 3, "14": 4, "4": 5, "11": 8, "18": 9, "8": 12, "5": 13, "3": 15, "10": 17, "6": 18, "13": 20, "15": 22, "17": 27, "7": 30, "12": 32, "21": 42}, "counts": [19, 9, 25, 5, 17]}
+{"at": "2026-12-29T23:32:20.878356+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 15, "arm": "top50", "hits": {"9": 0, "14": 1, "15": 3, "12": 4, "4": 5, "10": 6, "0": 7, "3": 12, "17": 14, "11": 24, "6": 33, "2": 49}, "counts": [12, 8, 15, 1, 12]}
+{"at": "2026-12-29T23:32:20.878856+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 16, "arm": "top50", "hits": {"1": 0, "0": 1}, "counts": [2, 2, 0, 0, 2]}
+{"at": "2026-12-29T23:32:20.879289+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 17, "arm": "top50", "hits": {"2": 0, "1": 1, "3": 4, "0": 39}, "counts": [4, 3, 1, 0, 4]}
+{"at": "2026-12-29T23:32:20.879943+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 18, "arm": "top50", "hits": {"1": 0, "3": 1, "2": 2}, "counts": [3, 2, 1, 0, 3]}
+{"at": "2026-12-29T23:32:20.882222+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 19, "arm": "top50", "hits": {"0": 0}, "counts": [1, 1, 0, 0, 1]}
+{"at": "2026-12-29T23:32:20.882837+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 20, "arm": "top50", "hits": {"0": 0, "3": 1, "5": 2, "1": 3, "2": 4, "4": 5, "7": 6, "6": 40}, "counts": [8, 6, 3, 1, 7]}
+{"at": "2026-12-29T23:32:20.883308+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 21, "arm": "top50", "hits": {"0": 0, "2": 1, "5": 2, "4": 4, "3": 25}, "counts": [5, 3, 2, 0, 5]}
+{"at": "2026-12-29T23:32:20.884349+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 22, "arm": "top50", "hits": {"1": 0, "2": 1, "0": 2, "4": 5}, "counts": [4, 4, 1, 1, 3]}
+{"at": "2026-12-29T23:32:20.885851+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 23, "arm": "top50", "hits": {"1": 0, "0": 10}, "counts": [2, 2, 0, 0, 2]}
+{"at": "2026-12-29T23:32:20.890402+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 24, "arm": "top50", "hits": {"1": 0, "0": 1}, "counts": [2, 2, 0, 0, 2]}
+{"at": "2026-12-29T23:32:20.891249+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 25, "arm": "top50", "hits": {"1": 0, "0": 7}, "counts": [2, 1, 2, 0, 1]}
+{"at": "2026-12-29T23:32:20.893060+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 26, "arm": "top50", "hits": {"1": 0, "0": 3}, "counts": [2, 2, 1, 1, 2]}
+{"at": "2026-12-29T23:32:20.893556+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 27, "arm": "top50", "hits": {"0": 0, "1": 44}, "counts": [2, 2, 0, 0, 2]}
+{"at": "2026-12-29T23:32:20.894044+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 28, "arm": "top50", "hits": {"1": 0, "0": 2}, "counts": [2, 2, 1, 0, 2]}
+{"at": "2026-12-29T23:32:20.894522+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 29, "arm": "top50", "hits": {"0": 0, "5": 1, "6": 2, "1": 4, "2": 6, "3": 21, "4": 32}, "counts": [7, 4, 5, 0, 6]}
+{"at": "2026-12-29T23:32:20.894989+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 30, "arm": "top50", "hits": {"1": 0, "0": 40}, "counts": [2, 2, 1, 0, 1]}
+{"at": "2026-12-29T23:32:20.896221+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 31, "arm": "top50", "hits": {"1": 0, "0": 1, "3": 12, "2": 19}, "counts": [4, 4, 1, 0, 3]}
+{"at": "2026-12-29T23:32:20.896747+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 32, "arm": "top50", "hits": {"1": 0}, "counts": [1, 1, 1, 0, 1]}
+{"at": "2026-12-29T23:32:20.897715+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 33, "arm": "top50", "hits": {"1": 6, "0": 35}, "counts": [2, 2, 2, 0, 1]}
+{"at": "2026-12-29T23:32:20.900136+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 34, "arm": "top50", "hits": {"0": 0, "1": 7}, "counts": [2, 2, 0, 0, 2]}
+{"at": "2026-12-29T23:32:20.900709+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 35, "arm": "top50", "hits": {"3": 0, "0": 1, "2": 2, "4": 22}, "counts": [4, 4, 2, 0, 4]}
+{"at": "2026-12-29T23:32:20.901179+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 36, "arm": "top50", "hits": {"1": 3, "0": 26}, "counts": [2, 1, 2, 0, 0]}
+{"at": "2026-12-29T23:32:20.901722+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 37, "arm": "top50", "hits": {"0": 0, "1": 1}, "counts": [2, 2, 0, 0, 2]}
+{"at": "2026-12-29T23:32:20.902347+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 38, "arm": "top50", "hits": {"0": 0, "4": 1, "1": 2, "2": 3, "3": 4}, "counts": [5, 5, 0, 0, 5]}
+{"at": "2026-12-29T23:32:20.902796+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 39, "arm": "top50", "hits": {"0": 0}, "counts": [1, 1, 1, 0, 1]}
+{"at": "2026-12-29T23:32:20.903241+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 40, "arm": "top50", "hits": {"1": 1, "2": 11, "0": 22, "3": 40}, "counts": [4, 2, 3, 0, 3]}
+{"at": "2026-12-29T23:32:20.903714+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 41, "arm": "top50", "hits": {"0": 0}, "counts": [1, 1, 3, 0, 1]}
+{"at": "2026-12-29T23:32:20.904130+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 42, "arm": "top50", "hits": {"1": 0, "0": 1}, "counts": [2, 2, 4, 0, 2]}
+{"at": "2026-12-29T23:32:20.904613+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 43, "arm": "top50", "hits": {"3": 0, "1": 1, "0": 3, "4": 4, "5": 5, "7": 9, "2": 14, "6": 16, "8": 37}, "counts": [9, 8, 5, 0, 8]}
+{"at": "2026-12-29T23:32:20.905810+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 44, "arm": "top50", "hits": {"8": 0, "6": 1, "5": 2, "1": 3, "2": 5, "3": 11, "7": 33, "0": 49}, "counts": [8, 4, 9, 5, 7]}
+{"at": "2026-12-29T23:32:20.906278+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 45, "arm": "top50", "hits": {"0": 0}, "counts": [1, 1, 0, 0, 1]}
+{"at": "2026-12-29T23:32:20.906731+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 46, "arm": "top50", "hits": {"0": 0, "1": 1}, "counts": [2, 2, 0, 0, 2]}
+{"at": "2026-12-29T23:32:20.907222+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 47, "arm": "top50", "hits": {"1": 1, "5": 2, "2": 3, "0": 4, "4": 5, "3": 35, "6": 37}, "counts": [7, 5, 4, 0, 7]}
+{"at": "2026-12-29T23:32:20.907701+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 48, "arm": "top50", "hits": {"1": 0, "0": 41}, "counts": [2, 2, 0, 0, 2]}
+{"at": "2026-12-29T23:32:20.908250+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 49, "arm": "top50", "hits": {"0": 0}, "counts": [1, 1, 1, 0, 1]}
+{"at": "2026-12-29T23:32:20.908899+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 50, "arm": "top50", "hits": {"0": 12, "1": 23}, "counts": [2, 1, 2, 0, 1]}
+{"at": "2026-12-29T23:32:20.909316+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 51, "arm": "top50", "hits": {"0": 0}, "counts": [1, 1, 0, 0, 1]}
+{"at": "2026-12-29T23:32:20.910069+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 52, "arm": "top50", "hits": {"0": 0, "2": 29}, "counts": [2, 2, 6, 0, 1]}
+{"at": "2026-12-29T23:32:20.910773+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 53, "arm": "top50", "hits": {"1": 0, "14": 1, "3": 2, "2": 3, "6": 4, "8": 5, "0": 6, "11": 7, "12": 8, "4": 9, "20": 10, "9": 11, "7": 12, "15": 13, "23": 14, "19": 15, "18": 16, "16": 17, "22": 19, "13": 22, "21": 24}, "counts": [21, 15, 20, 3, 21]}
+{"at": "2026-12-29T23:32:20.911255+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 54, "arm": "top50", "hits": {"4": 0, "0": 1, "1": 2, "5": 3, "2": 6, "3": 19}, "counts": [6, 5, 9, 1, 6]}
+{"at": "2026-12-29T23:32:20.911872+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 55, "arm": "top50", "hits": {"0": 0, "13": 1, "9": 4, "5": 21}, "counts": [4, 2, 9, 0, 3]}
+{"at": "2026-12-29T23:32:20.912529+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 56, "arm": "top50", "hits": {"0": 0, "1": 1, "2": 2, "8": 10, "6": 16, "4": 29}, "counts": [6, 2, 3, 0, 5]}
+{"at": "2026-12-29T23:32:20.913061+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 57, "arm": "top50", "hits": {"5": 0, "4": 4, "2": 5, "1": 6, "3": 7, "0": 44}, "counts": [6, 3, 7, 5, 6]}
+{"at": "2026-12-29T23:32:20.913618+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 58, "arm": "top50", "hits": {"4": 0, "5": 1, "6": 2, "12": 3, "3": 4, "2": 5, "14": 6, "10": 10, "13": 14, "0": 15, "15": 17, "7": 18, "11": 21, "8": 23, "1": 27}, "counts": [15, 13, 10, 1, 11]}
+{"at": "2026-12-29T23:32:20.914203+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 59, "arm": "top50", "hits": {"1": 0, "2": 1, "3": 2, "4": 3, "0": 7, "6": 13, "7": 15, "5": 43}, "counts": [8, 5, 6, 3, 6]}
+{"at": "2026-12-29T23:32:20.914633+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 60, "arm": "top50", "hits": {"2": 1, "0": 4, "1": 43}, "counts": [3, 3, 3, 1, 2]}
+{"at": "2026-12-29T23:32:20.915376+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 61, "arm": "top50", "hits": {"4": 0, "25": 1, "2": 2, "3": 3, "11": 4, "20": 5, "19": 6, "0": 7, "9": 8, "1": 9, "16": 10, "22": 11, "24": 12, "21": 13, "29": 16, "28": 19, "15": 21, "6": 22, "12": 24, "5": 25, "26": 32, "10": 33, "18": 42, "23": 46, "14": 47}, "counts": [25, 12, 16, 2, 23]}
+{"at": "2026-12-29T23:32:20.915898+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 62, "arm": "top50", "hits": {"0": 0}, "counts": [1, 1, 1, 0, 1]}
+{"at": "2026-12-29T23:32:20.916595+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 63, "arm": "top50", "hits": {"7": 5, "5": 8, "8": 13, "3": 15, "6": 22, "1": 30, "4": 37}, "counts": [7, 6, 17, 0, 7]}
+{"at": "2026-12-29T23:32:21.937629+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 0, "arm": "topD", "hits": {"9": 0, "8": 1, "12": 2, "17": 3, "6": 4, "11": 5, "10": 6, "16": 7, "1": 8, "14": 9, "4": 10, "2": 12, "3": 14, "5": 17, "15": 27, "19": 35, "0": 56}, "counts": [17, 13, 25, 2, 16]}
+{"at": "2026-12-29T23:32:21.939162+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 1, "arm": "topD", "hits": {"2": 0, "0": 1, "1": 3, "3": 7, "4": 40}, "counts": [5, 3, 11, 0, 5]}
+{"at": "2026-12-29T23:32:21.939536+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 2, "arm": "topD", "hits": {"0": 0}, "counts": [1, 1, 0, 0, 1]}
+{"at": "2026-12-29T23:32:21.940004+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 3, "arm": "topD", "hits": {"0": 0, "1": 1, "2": 2, "3": 4}, "counts": [4, 4, 0, 0, 4]}
+{"at": "2026-12-29T23:32:21.940357+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 4, "arm": "topD", "hits": {"0": 0, "1": 1, "2": 7}, "counts": [3, 3, 0, 0, 3]}
+{"at": "2026-12-29T23:32:21.941156+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 5, "arm": "topD", "hits": {"13": 1, "9": 2, "12": 3, "2": 4, "1": 5, "5": 7, "14": 20, "7": 26, "6": 28, "3": 68, "4": 71}, "counts": [11, 7, 12, 2, 8]}
+{"at": "2026-12-29T23:32:21.941645+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 6, "arm": "topD", "hits": {"0": 0}, "counts": [1, 1, 0, 0, 1]}
+{"at": "2026-12-29T23:32:21.942084+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 7, "arm": "topD", "hits": {"2": 0, "1": 1, "3": 2, "0": 6}, "counts": [4, 4, 1, 0, 4]}
+{"at": "2026-12-29T23:32:21.942736+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 8, "arm": "topD", "hits": {"0": 0}, "counts": [1, 1, 0, 0, 1]}
+{"at": "2026-12-29T23:32:21.943454+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 9, "arm": "topD", "hits": {"5": 1, "0": 2, "8": 3, "1": 4, "2": 5, "4": 7, "3": 19, "6": 73}, "counts": [8, 6, 19, 1, 8]}
+{"at": "2026-12-29T23:32:21.944299+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 10, "arm": "topD", "hits": {"0": 0, "14": 1, "15": 2, "20": 3, "8": 4, "18": 5, "6": 6, "1": 7, "17": 9, "2": 10, "3": 11, "4": 12, "10": 13, "5": 14, "13": 16, "9": 17, "16": 26, "12": 41, "19": 51}, "counts": [19, 9, 14, 1, 17]}
+{"at": "2026-12-29T23:32:21.945407+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 11, "arm": "topD", "hits": {"2": 0, "0": 2, "4": 26, "1": 59}, "counts": [4, 3, 0, 0, 3]}
+{"at": "2026-12-29T23:32:21.946319+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 12, "arm": "topD", "hits": {"9": 0, "12": 1, "21": 2, "23": 4, "10": 5, "5": 6, "1": 7, "2": 8, "3": 9, "24": 11, "25": 12, "4": 13, "18": 17, "11": 18, "15": 44, "22": 60}, "counts": [16, 8, 43, 0, 15]}
+{"at": "2026-12-29T23:32:21.946979+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 13, "arm": "topD", "hits": {"0": 0, "3": 1, "1": 2, "2": 21}, "counts": [4, 2, 1, 0, 3]}
+{"at": "2026-12-29T23:32:21.949578+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 14, "arm": "topD", "hits": {"2": 0, "1": 1, "0": 2, "16": 3, "14": 4, "4": 5, "11": 8, "15": 9, "8": 12, "3": 15, "10": 17, "6": 18, "13": 20, "17": 27, "7": 30, "5": 41, "21": 42, "20": 50, "18": 53, "12": 74}, "counts": [20, 11, 26, 5, 17]}
+{"at": "2026-12-29T23:32:21.951826+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 15, "arm": "topD", "hits": {"9": 0, "14": 1, "15": 3, "12": 4, "10": 6, "0": 7, "3": 12, "17": 14, "11": 24, "6": 33, "2": 49, "4": 65}, "counts": [12, 8, 18, 1, 12]}
+{"at": "2026-12-29T23:32:21.952512+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 16, "arm": "topD", "hits": {"1": 0, "0": 1}, "counts": [2, 2, 0, 0, 2]}
+{"at": "2026-12-29T23:32:21.953538+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 17, "arm": "topD", "hits": {"2": 0, "1": 1, "3": 4, "0": 39}, "counts": [4, 3, 1, 0, 4]}
+{"at": "2026-12-29T23:32:21.954167+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 18, "arm": "topD", "hits": {"1": 0, "3": 1, "2": 2}, "counts": [3, 3, 1, 0, 3]}
+{"at": "2026-12-29T23:32:21.954619+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 19, "arm": "topD", "hits": {"0": 0}, "counts": [1, 1, 0, 0, 1]}
+{"at": "2026-12-29T23:32:21.955283+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 20, "arm": "topD", "hits": {"0": 0, "3": 1, "5": 2, "1": 3, "2": 4, "4": 5, "7": 6, "6": 40}, "counts": [8, 6, 3, 1, 7]}
+{"at": "2026-12-29T23:32:21.955961+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 21, "arm": "topD", "hits": {"0": 0, "2": 1, "5": 2, "4": 4, "3": 25}, "counts": [5, 3, 2, 0, 5]}
+{"at": "2026-12-29T23:32:21.960463+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 22, "arm": "topD", "hits": {"1": 0, "2": 1, "0": 2, "4": 5}, "counts": [4, 4, 1, 1, 3]}
+{"at": "2026-12-29T23:32:21.961187+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 23, "arm": "topD", "hits": {"1": 0, "0": 10}, "counts": [2, 2, 0, 0, 2]}
+{"at": "2026-12-29T23:32:21.961559+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 24, "arm": "topD", "hits": {"1": 0, "0": 1}, "counts": [2, 2, 0, 0, 2]}
+{"at": "2026-12-29T23:32:21.962160+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 25, "arm": "topD", "hits": {"1": 0, "0": 7}, "counts": [2, 1, 2, 0, 1]}
+{"at": "2026-12-29T23:32:21.964692+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 26, "arm": "topD", "hits": {"1": 0, "0": 3}, "counts": [2, 2, 1, 1, 2]}
+{"at": "2026-12-29T23:32:21.965707+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 27, "arm": "topD", "hits": {"0": 0, "1": 1}, "counts": [2, 1, 0, 0, 2]}
+{"at": "2026-12-29T23:32:21.966097+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 28, "arm": "topD", "hits": {"1": 0, "0": 2}, "counts": [2, 2, 1, 0, 2]}
+{"at": "2026-12-29T23:32:21.968784+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 29, "arm": "topD", "hits": {"0": 0, "5": 1, "6": 2, "1": 4, "2": 6, "3": 21, "4": 31}, "counts": [7, 4, 5, 0, 6]}
+{"at": "2026-12-29T23:32:21.969543+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 30, "arm": "topD", "hits": {"1": 0, "0": 23}, "counts": [2, 2, 1, 0, 1]}
+{"at": "2026-12-29T23:32:21.970555+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 31, "arm": "topD", "hits": {"1": 0, "0": 1, "3": 12, "2": 19}, "counts": [4, 4, 1, 0, 3]}
+{"at": "2026-12-29T23:32:21.971225+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 32, "arm": "topD", "hits": {"1": 0}, "counts": [1, 1, 1, 0, 1]}
+{"at": "2026-12-29T23:32:21.971641+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 33, "arm": "topD", "hits": {"1": 6}, "counts": [1, 1, 2, 0, 1]}
+{"at": "2026-12-29T23:32:21.972064+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 34, "arm": "topD", "hits": {"0": 0, "1": 7}, "counts": [2, 2, 0, 0, 2]}
+{"at": "2026-12-29T23:32:21.974316+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 35, "arm": "topD", "hits": {"3": 0, "0": 1, "4": 22, "1": 56, "2": 67}, "counts": [5, 4, 2, 0, 4]}
+{"at": "2026-12-29T23:32:21.974865+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 36, "arm": "topD", "hits": {"1": 3}, "counts": [1, 1, 2, 0, 0]}
+{"at": "2026-12-29T23:32:21.977934+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 37, "arm": "topD", "hits": {"0": 0, "1": 1}, "counts": [2, 2, 0, 0, 2]}
+{"at": "2026-12-29T23:32:21.979065+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 38, "arm": "topD", "hits": {"0": 0, "4": 1, "1": 2, "2": 3, "3": 4}, "counts": [5, 5, 0, 0, 5]}
+{"at": "2026-12-29T23:32:21.980031+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 39, "arm": "topD", "hits": {"0": 0}, "counts": [1, 1, 1, 0, 1]}
+{"at": "2026-12-29T23:32:21.981173+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 40, "arm": "topD", "hits": {"1": 1, "2": 11, "0": 22, "3": 40}, "counts": [4, 2, 3, 0, 3]}
+{"at": "2026-12-29T23:32:21.981861+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 41, "arm": "topD", "hits": {"0": 0, "1": 60}, "counts": [2, 2, 3, 0, 1]}
+{"at": "2026-12-29T23:32:21.982393+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 42, "arm": "topD", "hits": {"1": 0, "0": 1}, "counts": [2, 2, 4, 0, 2]}
+{"at": "2026-12-29T23:32:21.987020+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 43, "arm": "topD", "hits": {"3": 0, "1": 1, "0": 3, "4": 4, "5": 5, "7": 9, "2": 14, "6": 16, "8": 37}, "counts": [9, 8, 6, 0, 8]}
+{"at": "2026-12-29T23:32:21.987906+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 44, "arm": "topD", "hits": {"8": 0, "6": 1, "5": 2, "1": 3, "2": 5, "3": 11, "7": 33, "0": 49}, "counts": [8, 4, 10, 5, 7]}
+{"at": "2026-12-29T23:32:21.988285+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 45, "arm": "topD", "hits": {"0": 0}, "counts": [1, 1, 0, 0, 1]}
+{"at": "2026-12-29T23:32:21.988648+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 46, "arm": "topD", "hits": {"0": 0, "1": 1}, "counts": [2, 2, 0, 0, 2]}
+{"at": "2026-12-29T23:32:21.991737+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 47, "arm": "topD", "hits": {"1": 1, "5": 2, "2": 3, "4": 5, "0": 44, "6": 50, "3": 54}, "counts": [7, 5, 4, 0, 7]}
+{"at": "2026-12-29T23:32:21.993679+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 48, "arm": "topD", "hits": {"1": 8, "0": 12}, "counts": [2, 2, 0, 0, 2]}
+{"at": "2026-12-29T23:32:21.994116+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 49, "arm": "topD", "hits": {"0": 0}, "counts": [1, 1, 1, 0, 1]}
+{"at": "2026-12-29T23:32:21.994461+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 50, "arm": "topD", "hits": {"0": 3, "1": 23}, "counts": [2, 1, 2, 0, 0]}
+{"at": "2026-12-29T23:32:21.995993+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 51, "arm": "topD", "hits": {"0": 0}, "counts": [1, 1, 0, 0, 1]}
+{"at": "2026-12-29T23:32:21.996598+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 52, "arm": "topD", "hits": {"0": 0, "2": 29}, "counts": [2, 2, 6, 0, 1]}
+{"at": "2026-12-29T23:32:21.998342+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 53, "arm": "topD", "hits": {"1": 0, "14": 1, "3": 2, "2": 3, "6": 4, "8": 5, "0": 6, "11": 7, "12": 8, "4": 9, "20": 10, "9": 11, "7": 12, "15": 13, "23": 14, "19": 15, "18": 16, "16": 17, "22": 19, "13": 22, "21": 24, "17": 29, "5": 57}, "counts": [23, 16, 23, 3, 22]}
+{"at": "2026-12-29T23:32:22.001317+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 54, "arm": "topD", "hits": {"4": 0, "0": 1, "1": 2, "5": 3, "2": 6, "3": 19}, "counts": [6, 5, 9, 1, 6]}
+{"at": "2026-12-29T23:32:22.002894+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 55, "arm": "topD", "hits": {"0": 0, "13": 1, "9": 4, "1": 52, "5": 54}, "counts": [5, 2, 15, 0, 3]}
+{"at": "2026-12-29T23:32:22.005092+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 56, "arm": "topD", "hits": {"1": 1, "2": 2, "8": 10, "6": 16, "4": 29, "0": 51}, "counts": [6, 2, 3, 0, 5]}
+{"at": "2026-12-29T23:32:22.008830+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 57, "arm": "topD", "hits": {"5": 0, "4": 4, "2": 5, "1": 6, "3": 7, "0": 44}, "counts": [6, 3, 7, 5, 6]}
+{"at": "2026-12-29T23:32:22.009873+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 58, "arm": "topD", "hits": {"4": 0, "5": 1, "6": 2, "12": 3, "3": 4, "2": 5, "14": 6, "10": 10, "13": 14, "0": 15, "15": 17, "7": 18, "11": 21, "8": 23, "1": 27, "9": 70}, "counts": [16, 13, 15, 1, 12]}
+{"at": "2026-12-29T23:32:22.010558+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 59, "arm": "topD", "hits": {"1": 0, "2": 1, "3": 2, "4": 3, "0": 7, "6": 13, "7": 15, "5": 43}, "counts": [8, 5, 7, 3, 7]}
+{"at": "2026-12-29T23:32:22.010968+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 60, "arm": "topD", "hits": {"2": 1, "0": 4, "1": 23}, "counts": [3, 3, 2, 1, 2]}
+{"at": "2026-12-29T23:32:22.013561+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 61, "arm": "topD", "hits": {"4": 0, "25": 1, "2": 2, "3": 3, "11": 4, "20": 5, "19": 6, "0": 7, "9": 8, "1": 9, "16": 10, "22": 11, "24": 12, "21": 13, "29": 16, "28": 19, "15": 21, "6": 22, "12": 24, "26": 32, "10": 33, "18": 42, "23": 46, "14": 47, "5": 59}, "counts": [25, 11, 22, 3, 24]}
+{"at": "2026-12-29T23:32:22.014052+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 62, "arm": "topD", "hits": {"0": 0}, "counts": [1, 1, 1, 0, 1]}
+{"at": "2026-12-29T23:32:22.015885+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 63, "arm": "topD", "hits": {"7": 5, "5": 8, "8": 13, "3": 15, "6": 22, "1": 30, "4": 37, "0": 69}, "counts": [8, 7, 21, 1, 7]}
+{"at": "2026-12-29T23:32:22.699574+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 0, "arm": "distinct50", "hits": {"9": 0, "8": 1, "12": 2, "17": 3, "6": 4, "11": 5, "10": 6, "16": 7, "1": 8, "14": 9, "4": 10, "2": 12, "5": 13, "3": 14, "15": 25, "19": 31, "0": 48}, "counts": [17, 13, 18, 0, 15]}
+{"at": "2026-12-29T23:32:22.700840+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 1, "arm": "distinct50", "hits": {"2": 0, "0": 1, "1": 3, "3": 7, "4": 34}, "counts": [5, 3, 10, 0, 5]}
+{"at": "2026-12-29T23:32:22.701266+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 2, "arm": "distinct50", "hits": {"0": 0}, "counts": [1, 1, 0, 0, 1]}
+{"at": "2026-12-29T23:32:22.701768+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 3, "arm": "distinct50", "hits": {"0": 0, "1": 1, "2": 2, "4": 14, "3": 40}, "counts": [5, 5, 0, 0, 4]}
+{"at": "2026-12-29T23:32:22.702379+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 4, "arm": "distinct50", "hits": {"0": 0, "1": 1, "2": 5}, "counts": [3, 3, 0, 0, 3]}
+{"at": "2026-12-29T23:32:22.703014+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 5, "arm": "distinct50", "hits": {"13": 1, "9": 2, "12": 3, "2": 4, "1": 5, "5": 7, "14": 18, "7": 20, "3": 36}, "counts": [9, 7, 10, 1, 7]}
+{"at": "2026-12-29T23:32:22.704323+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 6, "arm": "distinct50", "hits": {"0": 0}, "counts": [1, 1, 0, 0, 1]}
+{"at": "2026-12-29T23:32:22.704942+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 7, "arm": "distinct50", "hits": {"2": 0, "1": 1, "3": 2, "0": 38}, "counts": [4, 4, 1, 0, 4]}
+{"at": "2026-12-29T23:32:22.705608+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 8, "arm": "distinct50", "hits": {"0": 0}, "counts": [1, 1, 0, 0, 1]}
+{"at": "2026-12-29T23:32:22.706179+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 9, "arm": "distinct50", "hits": {"5": 1, "0": 2, "8": 3, "1": 4, "2": 5, "4": 7, "6": 8, "3": 17}, "counts": [8, 6, 14, 0, 8]}
+{"at": "2026-12-29T23:32:22.707272+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 10, "arm": "distinct50", "hits": {"0": 0, "14": 1, "15": 2, "20": 3, "8": 4, "18": 5, "6": 6, "1": 7, "17": 9, "2": 10, "3": 11, "4": 12, "10": 13, "5": 14, "13": 16, "9": 17, "16": 23, "7": 30, "12": 35, "19": 44}, "counts": [20, 9, 11, 1, 17]}
+{"at": "2026-12-29T23:32:22.707877+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 11, "arm": "distinct50", "hits": {"2": 0, "1": 1, "0": 2, "4": 15}, "counts": [4, 3, 0, 0, 3]}
+{"at": "2026-12-29T23:32:22.709173+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 12, "arm": "distinct50", "hits": {"9": 0, "12": 1, "21": 2, "23": 4, "10": 5, "5": 6, "1": 7, "2": 8, "3": 9, "24": 11, "25": 12, "4": 13, "18": 17, "11": 18, "15": 43}, "counts": [15, 8, 33, 0, 15]}
+{"at": "2026-12-29T23:32:22.709781+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 13, "arm": "distinct50", "hits": {"0": 0, "1": 2, "2": 10, "3": 25}, "counts": [4, 2, 1, 0, 3]}
+{"at": "2026-12-29T23:32:22.710444+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 14, "arm": "distinct50", "hits": {"2": 0, "1": 1, "0": 2, "16": 3, "14": 4, "4": 5, "3": 7, "11": 8, "15": 9, "8": 12, "5": 13, "10": 16, "6": 17, "13": 19, "17": 26, "7": 29, "12": 31, "21": 39, "20": 44, "18": 46}, "counts": [20, 10, 22, 3, 17]}
+{"at": "2026-12-29T23:32:22.711051+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 15, "arm": "distinct50", "hits": {"9": 0, "14": 1, "15": 3, "12": 4, "4": 5, "10": 6, "0": 7, "3": 12, "17": 14, "11": 20, "6": 30, "2": 38}, "counts": [12, 8, 14, 1, 12]}
+{"at": "2026-12-29T23:32:22.712153+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 16, "arm": "distinct50", "hits": {"1": 0, "0": 1}, "counts": [2, 2, 0, 0, 2]}
+{"at": "2026-12-29T23:32:22.713123+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 17, "arm": "distinct50", "hits": {"2": 0, "1": 1, "0": 2, "3": 49}, "counts": [4, 3, 1, 0, 4]}
+{"at": "2026-12-29T23:32:22.713565+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 18, "arm": "distinct50", "hits": {"1": 0, "3": 1, "2": 2}, "counts": [3, 2, 1, 0, 3]}
+{"at": "2026-12-29T23:32:22.714016+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 19, "arm": "distinct50", "hits": {"0": 0}, "counts": [1, 1, 0, 0, 1]}
+{"at": "2026-12-29T23:32:22.714560+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 20, "arm": "distinct50", "hits": {"0": 0, "3": 1, "5": 2, "1": 3, "2": 4, "4": 5, "7": 6, "6": 28}, "counts": [8, 6, 2, 1, 7]}
+{"at": "2026-12-29T23:32:22.716818+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 21, "arm": "distinct50", "hits": {"0": 0, "2": 1, "5": 2, "4": 4, "3": 48}, "counts": [5, 3, 2, 0, 5]}
+{"at": "2026-12-29T23:32:22.717335+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 22, "arm": "distinct50", "hits": {"1": 0, "2": 1, "0": 2, "4": 5, "3": 24}, "counts": [5, 5, 1, 1, 3]}
+{"at": "2026-12-29T23:32:22.718548+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 23, "arm": "distinct50", "hits": {"1": 0, "0": 1}, "counts": [2, 2, 0, 0, 2]}
+{"at": "2026-12-29T23:32:22.719403+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 24, "arm": "distinct50", "hits": {"1": 0, "0": 1}, "counts": [2, 2, 0, 0, 2]}
+{"at": "2026-12-29T23:32:22.721029+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 25, "arm": "distinct50", "hits": {"1": 0, "0": 43}, "counts": [2, 2, 2, 0, 1]}
+{"at": "2026-12-29T23:32:22.721582+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 26, "arm": "distinct50", "hits": {"1": 0, "0": 6}, "counts": [2, 2, 1, 1, 2]}
+{"at": "2026-12-29T23:32:22.722318+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 27, "arm": "distinct50", "hits": {"0": 0, "1": 1}, "counts": [2, 1, 0, 0, 2]}
+{"at": "2026-12-29T23:32:22.723113+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 28, "arm": "distinct50", "hits": {"1": 0, "0": 30}, "counts": [2, 2, 1, 0, 2]}
+{"at": "2026-12-29T23:32:22.723790+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 29, "arm": "distinct50", "hits": {"0": 0, "5": 1, "6": 2, "1": 4, "2": 6, "4": 10, "3": 18}, "counts": [7, 4, 4, 0, 6]}
+{"at": "2026-12-29T23:32:22.724371+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 30, "arm": "distinct50", "hits": {"1": 0, "0": 39}, "counts": [2, 2, 1, 0, 1]}
+{"at": "2026-12-29T23:32:22.725997+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 31, "arm": "distinct50", "hits": {"1": 0, "0": 1, "2": 12, "3": 44}, "counts": [4, 4, 1, 0, 3]}
+{"at": "2026-12-29T23:32:22.727485+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 32, "arm": "distinct50", "hits": {"1": 0}, "counts": [1, 1, 1, 0, 1]}
+{"at": "2026-12-29T23:32:22.728000+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 33, "arm": "distinct50", "hits": {"0": 13, "1": 36}, "counts": [2, 2, 2, 0, 1]}
+{"at": "2026-12-29T23:32:22.728498+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 34, "arm": "distinct50", "hits": {"0": 0, "1": 23}, "counts": [2, 2, 0, 0, 2]}
+{"at": "2026-12-29T23:32:22.729372+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 35, "arm": "distinct50", "hits": {"3": 0, "0": 1, "2": 2, "4": 6, "1": 34}, "counts": [5, 3, 2, 0, 4]}
+{"at": "2026-12-29T23:32:22.729969+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 36, "arm": "distinct50", "hits": {"1": 2, "0": 18}, "counts": [2, 2, 2, 0, 0]}
+{"at": "2026-12-29T23:32:22.732405+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 37, "arm": "distinct50", "hits": {"0": 0, "1": 1}, "counts": [2, 2, 0, 0, 2]}
+{"at": "2026-12-29T23:32:22.732947+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 38, "arm": "distinct50", "hits": {"0": 0, "4": 1, "1": 2, "2": 3, "3": 4}, "counts": [5, 5, 0, 0, 5]}
+{"at": "2026-12-29T23:32:22.733809+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 39, "arm": "distinct50", "hits": {"0": 0}, "counts": [1, 1, 1, 0, 1]}
+{"at": "2026-12-29T23:32:22.735052+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 40, "arm": "distinct50", "hits": {"1": 1, "2": 5, "0": 20, "3": 33}, "counts": [4, 2, 2, 0, 2]}
+{"at": "2026-12-29T23:32:22.735481+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 41, "arm": "distinct50", "hits": {"0": 0}, "counts": [1, 1, 2, 0, 1]}
+{"at": "2026-12-29T23:32:22.735993+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 42, "arm": "distinct50", "hits": {"1": 0, "0": 1}, "counts": [2, 2, 4, 0, 2]}
+{"at": "2026-12-29T23:32:22.736549+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 43, "arm": "distinct50", "hits": {"3": 0, "1": 1, "0": 3, "4": 4, "5": 5, "7": 9, "8": 10, "2": 14, "6": 16}, "counts": [9, 8, 5, 0, 8]}
+{"at": "2026-12-29T23:32:22.737075+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 44, "arm": "distinct50", "hits": {"8": 0, "6": 1, "5": 2, "1": 3, "2": 5, "3": 10, "0": 11, "7": 21}, "counts": [8, 4, 5, 1, 7]}
+{"at": "2026-12-29T23:32:22.737462+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 45, "arm": "distinct50", "hits": {"0": 0}, "counts": [1, 1, 0, 0, 1]}
+{"at": "2026-12-29T23:32:22.738028+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 46, "arm": "distinct50", "hits": {"0": 0, "1": 1}, "counts": [2, 2, 0, 0, 2]}
+{"at": "2026-12-29T23:32:22.738527+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 47, "arm": "distinct50", "hits": {"1": 1, "5": 2, "2": 3, "4": 5, "3": 9, "6": 27, "0": 34}, "counts": [7, 5, 2, 0, 6]}
+{"at": "2026-12-29T23:32:22.738998+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 48, "arm": "distinct50", "hits": {"1": 0, "0": 1}, "counts": [2, 2, 0, 0, 2]}
+{"at": "2026-12-29T23:32:22.739379+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 49, "arm": "distinct50", "hits": {"0": 0}, "counts": [1, 1, 1, 0, 1]}
+{"at": "2026-12-29T23:32:22.740762+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 50, "arm": "distinct50", "hits": {"0": 46}, "counts": [1, 1, 2, 0, 0]}
+{"at": "2026-12-29T23:32:22.741199+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 51, "arm": "distinct50", "hits": {"0": 0}, "counts": [1, 1, 0, 0, 1]}
+{"at": "2026-12-29T23:32:22.741714+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 52, "arm": "distinct50", "hits": {"0": 0, "2": 20}, "counts": [2, 2, 5, 0, 1]}
+{"at": "2026-12-29T23:32:22.742708+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 53, "arm": "distinct50", "hits": {"1": 0, "14": 1, "3": 2, "2": 3, "6": 4, "8": 5, "0": 6, "11": 7, "12": 8, "4": 9, "20": 10, "9": 11, "7": 12, "15": 13, "23": 14, "19": 15, "18": 16, "16": 17, "22": 19, "13": 22, "21": 23}, "counts": [21, 15, 17, 2, 21]}
+{"at": "2026-12-29T23:32:22.743452+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 54, "arm": "distinct50", "hits": {"4": 0, "0": 1, "1": 2, "5": 3, "2": 6, "3": 15}, "counts": [6, 5, 7, 1, 6]}
+{"at": "2026-12-29T23:32:22.744063+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 55, "arm": "distinct50", "hits": {"0": 0, "13": 1, "9": 4, "5": 21}, "counts": [4, 2, 9, 0, 3]}
+{"at": "2026-12-29T23:32:22.744541+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 56, "arm": "distinct50", "hits": {"0": 0, "1": 1, "2": 2, "8": 10, "6": 15, "4": 21}, "counts": [6, 2, 3, 0, 5]}
+{"at": "2026-12-29T23:32:22.745886+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 57, "arm": "distinct50", "hits": {"5": 0, "0": 1, "2": 3, "4": 4, "1": 5, "3": 6}, "counts": [6, 2, 3, 1, 6]}
+{"at": "2026-12-29T23:32:22.746498+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 58, "arm": "distinct50", "hits": {"4": 0, "5": 1, "6": 2, "12": 3, "3": 4, "2": 5, "14": 6, "10": 10, "15": 17, "7": 18, "8": 22, "1": 24}, "counts": [12, 11, 9, 1, 10]}
+{"at": "2026-12-29T23:32:22.747182+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 59, "arm": "distinct50", "hits": {"1": 0, "2": 1, "3": 2, "4": 3, "7": 5, "0": 7, "6": 10, "5": 28}, "counts": [8, 4, 3, 1, 7]}
+{"at": "2026-12-29T23:32:22.747681+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 60, "arm": "distinct50", "hits": {"0": 0, "2": 1, "1": 23}, "counts": [3, 3, 1, 0, 2]}
+{"at": "2026-12-29T23:32:22.748373+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 61, "arm": "distinct50", "hits": {"4": 0, "25": 1, "2": 2, "3": 3, "11": 4, "20": 5, "19": 6, "0": 7, "9": 8, "1": 9, "16": 10, "22": 11, "24": 12, "21": 13, "29": 16, "28": 19, "15": 21, "12": 24, "5": 25, "26": 30, "10": 31, "18": 39, "23": 42, "14": 43}, "counts": [24, 12, 15, 1, 22]}
+{"at": "2026-12-29T23:32:22.748999+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 62, "arm": "distinct50", "hits": {"0": 0}, "counts": [1, 1, 1, 0, 1]}
+{"at": "2026-12-29T23:32:22.749710+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 63, "arm": "distinct50", "hits": {"4": 0, "7": 5, "5": 7, "8": 12, "3": 14, "6": 19, "1": 21}, "counts": [7, 5, 17, 0, 7]}
+{"at": "2026-12-29T23:32:23.368893+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 0, "arm": "distinctD", "hits": {"9": 0, "8": 1, "12": 2, "17": 3, "6": 4, "11": 5, "10": 6, "16": 7, "1": 8, "14": 9, "4": 10, "2": 12, "5": 13, "3": 14, "15": 25, "19": 31, "7": 38, "0": 48, "23": 69}, "counts": [19, 13, 22, 0, 15]}
+{"at": "2026-12-29T23:32:23.370396+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 1, "arm": "distinctD", "hits": {"2": 0, "0": 1, "1": 3, "3": 7, "4": 34}, "counts": [5, 3, 11, 0, 5]}
+{"at": "2026-12-29T23:32:23.370802+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 2, "arm": "distinctD", "hits": {"0": 0}, "counts": [1, 1, 0, 0, 1]}
+{"at": "2026-12-29T23:32:23.371175+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 3, "arm": "distinctD", "hits": {"0": 0, "1": 1, "2": 2, "3": 3, "4": 14}, "counts": [5, 5, 0, 0, 4]}
+{"at": "2026-12-29T23:32:23.371932+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 4, "arm": "distinctD", "hits": {"0": 0, "1": 1, "2": 5}, "counts": [3, 3, 0, 0, 3]}
+{"at": "2026-12-29T23:32:23.372699+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 5, "arm": "distinctD", "hits": {"13": 1, "9": 2, "12": 3, "2": 4, "1": 5, "11": 6, "5": 7, "14": 18, "7": 20, "3": 36, "4": 59}, "counts": [11, 6, 9, 1, 8]}
+{"at": "2026-12-29T23:32:23.373066+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 6, "arm": "distinctD", "hits": {"0": 0}, "counts": [1, 1, 0, 0, 1]}
+{"at": "2026-12-29T23:32:23.373913+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 7, "arm": "distinctD", "hits": {"2": 0, "1": 1, "3": 2, "0": 19}, "counts": [4, 3, 1, 0, 4]}
+{"at": "2026-12-29T23:32:23.374258+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 8, "arm": "distinctD", "hits": {"0": 0}, "counts": [1, 1, 0, 0, 1]}
+{"at": "2026-12-29T23:32:23.374953+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 9, "arm": "distinctD", "hits": {"5": 1, "0": 2, "8": 3, "1": 4, "2": 5, "4": 7, "3": 17, "6": 54, "10": 56}, "counts": [9, 7, 17, 1, 8]}
+{"at": "2026-12-29T23:32:23.375762+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 10, "arm": "distinctD", "hits": {"0": 0, "14": 1, "15": 2, "20": 3, "8": 4, "18": 5, "6": 6, "1": 7, "17": 9, "2": 10, "3": 11, "4": 12, "10": 13, "5": 14, "13": 16, "9": 17, "16": 23, "7": 30, "12": 35, "19": 44}, "counts": [20, 9, 12, 1, 17]}
+{"at": "2026-12-29T23:32:23.377249+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 11, "arm": "distinctD", "hits": {"2": 0, "0": 2, "4": 15, "1": 63}, "counts": [4, 3, 0, 0, 3]}
+{"at": "2026-12-29T23:32:23.378284+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 12, "arm": "distinctD", "hits": {"9": 0, "12": 1, "21": 2, "23": 4, "10": 5, "5": 6, "1": 7, "2": 8, "3": 9, "24": 11, "25": 12, "4": 13, "18": 17, "11": 18, "15": 43, "22": 56}, "counts": [16, 8, 41, 1, 15]}
+{"at": "2026-12-29T23:32:23.379795+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 13, "arm": "distinctD", "hits": {"0": 0, "1": 2, "2": 10, "3": 14}, "counts": [4, 2, 0, 0, 3]}
+{"at": "2026-12-29T23:32:23.380689+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 14, "arm": "distinctD", "hits": {"2": 0, "1": 1, "0": 2, "16": 3, "14": 4, "4": 5, "3": 7, "11": 8, "15": 9, "8": 12, "5": 13, "10": 16, "6": 17, "13": 19, "17": 26, "7": 29, "21": 39, "20": 44, "18": 46, "12": 64}, "counts": [20, 11, 23, 3, 17]}
+{"at": "2026-12-29T23:32:23.381432+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 15, "arm": "distinctD", "hits": {"9": 0, "14": 1, "15": 3, "12": 4, "4": 5, "10": 6, "0": 7, "3": 12, "17": 14, "11": 20, "6": 30, "2": 38}, "counts": [12, 9, 18, 1, 12]}
+{"at": "2026-12-29T23:32:23.381812+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 16, "arm": "distinctD", "hits": {"1": 0, "0": 1}, "counts": [2, 2, 0, 0, 2]}
+{"at": "2026-12-29T23:32:23.382353+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 17, "arm": "distinctD", "hits": {"2": 0, "1": 1, "3": 49, "0": 69}, "counts": [4, 3, 1, 0, 4]}
+{"at": "2026-12-29T23:32:23.383230+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 18, "arm": "distinctD", "hits": {"1": 0, "3": 1, "2": 2}, "counts": [3, 3, 1, 0, 3]}
+{"at": "2026-12-29T23:32:23.383556+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 19, "arm": "distinctD", "hits": {"0": 0}, "counts": [1, 1, 0, 0, 1]}
+{"at": "2026-12-29T23:32:23.385007+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 20, "arm": "distinctD", "hits": {"0": 0, "3": 1, "5": 2, "1": 3, "2": 4, "4": 5, "7": 6, "6": 28}, "counts": [8, 6, 3, 1, 7]}
+{"at": "2026-12-29T23:32:23.385754+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 21, "arm": "distinctD", "hits": {"0": 0, "2": 1, "5": 2, "4": 4, "3": 56}, "counts": [5, 3, 2, 0, 5]}
+{"at": "2026-12-29T23:32:23.386141+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 22, "arm": "distinctD", "hits": {"1": 0, "2": 1, "0": 2, "4": 5, "3": 24}, "counts": [5, 5, 1, 1, 3]}
+{"at": "2026-12-29T23:32:23.386461+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 23, "arm": "distinctD", "hits": {"1": 0, "0": 1}, "counts": [2, 2, 0, 0, 2]}
+{"at": "2026-12-29T23:32:23.386870+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 24, "arm": "distinctD", "hits": {"1": 0, "0": 1}, "counts": [2, 2, 0, 0, 2]}
+{"at": "2026-12-29T23:32:23.388090+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 25, "arm": "distinctD", "hits": {"1": 0}, "counts": [1, 1, 2, 0, 1]}
+{"at": "2026-12-29T23:32:23.388476+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 26, "arm": "distinctD", "hits": {"1": 0, "0": 6}, "counts": [2, 2, 0, 0, 2]}
+{"at": "2026-12-29T23:32:23.388839+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 27, "arm": "distinctD", "hits": {"0": 0, "1": 1}, "counts": [2, 1, 0, 0, 2]}
+{"at": "2026-12-29T23:32:23.389154+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 28, "arm": "distinctD", "hits": {"1": 0, "0": 3}, "counts": [2, 2, 0, 0, 2]}
+{"at": "2026-12-29T23:32:23.389938+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 29, "arm": "distinctD", "hits": {"0": 0, "5": 1, "6": 2, "1": 4, "2": 6, "3": 18, "4": 65}, "counts": [7, 4, 6, 0, 6]}
+{"at": "2026-12-29T23:32:23.390313+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 30, "arm": "distinctD", "hits": {"1": 0, "0": 2}, "counts": [2, 2, 1, 0, 1]}
+{"at": "2026-12-29T23:32:23.393410+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 31, "arm": "distinctD", "hits": {"1": 0, "0": 1, "2": 12, "3": 44}, "counts": [4, 4, 1, 0, 3]}
+{"at": "2026-12-29T23:32:23.393905+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 32, "arm": "distinctD", "hits": {"1": 0}, "counts": [1, 1, 1, 0, 1]}
+{"at": "2026-12-29T23:32:23.394238+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 33, "arm": "distinctD", "hits": {"1": 6}, "counts": [1, 1, 2, 0, 1]}
+{"at": "2026-12-29T23:32:23.394570+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 34, "arm": "distinctD", "hits": {"0": 0, "1": 23}, "counts": [2, 2, 0, 0, 2]}
+{"at": "2026-12-29T23:32:23.395203+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 35, "arm": "distinctD", "hits": {"3": 0, "0": 1, "2": 2, "1": 34, "4": 70}, "counts": [5, 4, 3, 1, 4]}
+{"at": "2026-12-29T23:32:23.395526+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 36, "arm": "distinctD", "hits": {"1": 2, "0": 18}, "counts": [2, 2, 2, 0, 0]}
+{"at": "2026-12-29T23:32:23.396996+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 37, "arm": "distinctD", "hits": {"0": 0, "1": 1}, "counts": [2, 2, 0, 0, 2]}
+{"at": "2026-12-29T23:32:23.397367+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 38, "arm": "distinctD", "hits": {"0": 0, "4": 1, "1": 2, "2": 3, "3": 4}, "counts": [5, 5, 0, 0, 5]}
+{"at": "2026-12-29T23:32:23.397725+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 39, "arm": "distinctD", "hits": {"0": 0}, "counts": [1, 1, 1, 0, 1]}
+{"at": "2026-12-29T23:32:23.398309+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 40, "arm": "distinctD", "hits": {"1": 1, "0": 20, "3": 33, "2": 70}, "counts": [4, 2, 2, 0, 3]}
+{"at": "2026-12-29T23:32:23.398924+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 41, "arm": "distinctD", "hits": {"0": 0, "2": 57}, "counts": [2, 1, 3, 0, 1]}
+{"at": "2026-12-29T23:32:23.399430+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 42, "arm": "distinctD", "hits": {"1": 0, "0": 1}, "counts": [2, 2, 4, 0, 2]}
+{"at": "2026-12-29T23:32:23.400217+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 43, "arm": "distinctD", "hits": {"3": 0, "1": 1, "4": 4, "5": 5, "7": 9, "2": 14, "6": 16, "8": 68, "0": 69}, "counts": [9, 8, 6, 0, 8]}
+{"at": "2026-12-29T23:32:23.403061+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 44, "arm": "distinctD", "hits": {"8": 0, "6": 1, "5": 2, "1": 3, "2": 5, "3": 10, "0": 11, "7": 21}, "counts": [8, 4, 7, 3, 7]}
+{"at": "2026-12-29T23:32:23.403444+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 45, "arm": "distinctD", "hits": {"0": 0}, "counts": [1, 1, 0, 0, 1]}
+{"at": "2026-12-29T23:32:23.403917+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 46, "arm": "distinctD", "hits": {"0": 0, "1": 1}, "counts": [2, 2, 1, 0, 2]}
+{"at": "2026-12-29T23:32:23.404513+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 47, "arm": "distinctD", "hits": {"1": 1, "5": 2, "2": 3, "4": 5, "3": 9, "6": 27, "0": 34}, "counts": [7, 5, 4, 0, 6]}
+{"at": "2026-12-29T23:32:23.404921+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 48, "arm": "distinctD", "hits": {"1": 0, "0": 1}, "counts": [2, 2, 0, 0, 2]}
+{"at": "2026-12-29T23:32:23.405233+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 49, "arm": "distinctD", "hits": {"0": 0}, "counts": [1, 1, 1, 0, 1]}
+{"at": "2026-12-29T23:32:23.405538+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 50, "arm": "distinctD", "hits": {"0": 3}, "counts": [1, 1, 2, 0, 0]}
+{"at": "2026-12-29T23:32:23.405887+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 51, "arm": "distinctD", "hits": {"0": 0}, "counts": [1, 1, 0, 0, 1]}
+{"at": "2026-12-29T23:32:23.406452+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 52, "arm": "distinctD", "hits": {"0": 0, "2": 20}, "counts": [2, 2, 8, 0, 1]}
+{"at": "2026-12-29T23:32:23.407300+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 53, "arm": "distinctD", "hits": {"1": 0, "14": 1, "3": 2, "2": 3, "6": 4, "8": 5, "0": 6, "11": 7, "12": 8, "4": 9, "20": 10, "9": 11, "7": 12, "15": 13, "23": 14, "19": 15, "18": 16, "16": 17, "22": 19, "13": 22, "21": 23, "17": 28, "5": 51}, "counts": [23, 16, 19, 2, 22]}
+{"at": "2026-12-29T23:32:23.408094+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 54, "arm": "distinctD", "hits": {"4": 0, "0": 1, "1": 2, "2": 6, "3": 15, "5": 63}, "counts": [6, 5, 9, 1, 6]}
+{"at": "2026-12-29T23:32:23.408851+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 55, "arm": "distinctD", "hits": {"0": 0, "13": 1, "9": 4, "1": 51, "5": 53}, "counts": [5, 2, 15, 0, 3]}
+{"at": "2026-12-29T23:32:23.409469+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 56, "arm": "distinctD", "hits": {"1": 1, "2": 2, "8": 10, "6": 15, "4": 21, "0": 68}, "counts": [6, 3, 3, 0, 5]}
+{"at": "2026-12-29T23:32:23.411201+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 57, "arm": "distinctD", "hits": {"5": 0, "0": 1, "2": 3, "4": 4, "1": 5, "3": 6}, "counts": [6, 2, 3, 1, 6]}
+{"at": "2026-12-29T23:32:23.412049+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 58, "arm": "distinctD", "hits": {"4": 0, "5": 1, "6": 2, "12": 3, "3": 4, "2": 5, "14": 6, "10": 10, "15": 17, "7": 18, "8": 22, "1": 24, "9": 63}, "counts": [13, 11, 14, 1, 11]}
+{"at": "2026-12-29T23:32:23.412697+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 59, "arm": "distinctD", "hits": {"1": 0, "2": 1, "3": 2, "4": 3, "0": 7, "6": 10, "5": 28, "7": 67}, "counts": [8, 5, 7, 3, 6]}
+{"at": "2026-12-29T23:32:23.413059+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 60, "arm": "distinctD", "hits": {"0": 0, "2": 1, "1": 23}, "counts": [3, 3, 1, 0, 2]}
+{"at": "2026-12-29T23:32:23.414105+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 61, "arm": "distinctD", "hits": {"4": 0, "25": 1, "2": 2, "3": 3, "11": 4, "20": 5, "19": 6, "0": 7, "9": 8, "1": 9, "16": 10, "22": 11, "24": 12, "21": 13, "29": 16, "28": 19, "15": 21, "6": 22, "12": 24, "26": 30, "10": 31, "18": 39, "23": 42, "14": 43, "5": 53}, "counts": [25, 11, 19, 2, 24]}
+{"at": "2026-12-29T23:32:23.414459+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 62, "arm": "distinctD", "hits": {"0": 0}, "counts": [1, 1, 1, 0, 1]}
+{"at": "2026-12-29T23:32:23.419737+00:00", "phase": "assignment", "rank": 0, "epoch": null, "step": 63, "arm": "distinctD", "hits": {"4": 0, "7": 5, "5": 7, "8": 12, "3": 14, "6": 19, "1": 21, "10": 58}, "counts": [8, 6, 20, 0, 7]}
+{"at": "2026-12-29T23:32:23.420568+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 0, "ious": [0.8572450444474582], "lost": []}
+{"at": "2026-12-29T23:32:23.421153+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 1, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.421375+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 2, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.421841+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 3, "ious": [], "lost": [4]}
+{"at": "2026-12-29T23:32:23.422079+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 4, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.422446+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 5, "ious": [0.7786985840523863], "lost": []}
+{"at": "2026-12-29T23:32:23.424791+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 6, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.425311+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 7, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.425572+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 8, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.425999+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 9, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.426433+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 10, "ious": [0.5736597796160285], "lost": [7]}
+{"at": "2026-12-29T23:32:23.426943+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 11, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.427477+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 12, "ious": [0.5472599257175202], "lost": []}
+{"at": "2026-12-29T23:32:23.427816+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 13, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.428254+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 14, "ious": [0.592437897468986], "lost": []}
+{"at": "2026-12-29T23:32:23.429307+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 15, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.429564+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 16, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.429889+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 17, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.430585+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 18, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.430980+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 19, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.431533+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 20, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.431919+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 21, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.432165+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 22, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.432376+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 23, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.432577+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 24, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.432848+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 25, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.433057+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 26, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.433252+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 27, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.433445+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 28, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.435106+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 29, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.435479+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 30, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.435820+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 31, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.436034+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 32, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.436311+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 33, "ious": [], "lost": [0]}
+{"at": "2026-12-29T23:32:23.436518+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 34, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.436812+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 35, "ious": [0.7435391373092683], "lost": []}
+{"at": "2026-12-29T23:32:23.437041+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 36, "ious": [], "lost": [0]}
+{"at": "2026-12-29T23:32:23.437242+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 37, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.437463+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 38, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.437647+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 39, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.438032+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 40, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.438269+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 41, "ious": [0.7746358339013624], "lost": []}
+{"at": "2026-12-29T23:32:23.438493+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 42, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.441037+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 43, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.441448+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 44, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.441768+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 45, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.442039+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 46, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.442323+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 47, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.442550+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 48, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.442848+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 49, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.443062+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 50, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.443251+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 51, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.443481+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 52, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.444096+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 53, "ious": [0.5276055986507625, 0.7815833621689351], "lost": []}
+{"at": "2026-12-29T23:32:23.444401+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 54, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.444808+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 55, "ious": [0.6799220913624757], "lost": []}
+{"at": "2026-12-29T23:32:23.445133+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 56, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.445397+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 57, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.445812+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 58, "ious": [0.5419716003716881], "lost": []}
+{"at": "2026-12-29T23:32:23.446116+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 59, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.446333+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 60, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.447047+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 61, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.447257+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 62, "ious": [], "lost": []}
+{"at": "2026-12-29T23:32:23.447572+00:00", "phase": "gains", "rank": 0, "epoch": null, "step": 63, "ious": [0.7586406965698193], "lost": []}
+{"at": "2026-12-29T23:32:23.493310+00:00", "phase": "finish_test", "rank": 0, "epoch": null, "protocol": "M17"}

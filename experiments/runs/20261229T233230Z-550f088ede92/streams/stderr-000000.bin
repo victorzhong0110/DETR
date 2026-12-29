@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/8302f0b94c89/DETR/resolve_queries.py", line 170, in <module>
+    if __name__=='__main__':run(globals()[mode])
+                            ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/8302f0b94c89/DETR/resolution_core.py", line 150, in run
+    result=native(fn())
+                  ^^^^
+  File "/workspace/scratch/8302f0b94c89/DETR/resolve_queries.py", line 137, in M20
+    assert keep[:100]==e['kept'],(i,n)
+           ^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (9, 129)

@@ -1,0 +1,32 @@
+{
+  "kind": "research",
+  "protocol": "M18",
+  "question": "F24A F24B Q17A Q17B 未决预测的追加判别",
+  "hypotheses": "F24A F24B Q17A Q17B",
+  "baseline": "56ef8ca 既有分组与归档对照。固定同一图、输出或状态，单独检验指定差异。",
+  "change": "仅换已保存的损伤、自槽、置零名单。逐目标审计强命中、真重复和无近邻命中，比较NMS前后APnc。",
+  "dataset": "COCO 2017 归档预测与标注。只用开发数据，不使用 V4000。",
+  "split": "D32 自注意力干预",
+  "seed": 42,
+  "metric": "仅换已保存的损伤、自槽、置零名单。逐目标审计强命中、真重复和无近邻命中，比较NMS前后APnc。",
+  "decision_rule": "重复净增过半在低分且强TP保留至少95%支持单次预测。NMS使负差缩半支持去重，否则查孤立损失。不外推掩码。",
+  "stop_rule": "单线程 CPU，每个协议最多 180 秒。原件、对齐或基线校验失败立即停止并保留，不填补。稀少事件（分母不足100或事件图不足20）只报告局部读数。探索性，不作总体显著性结论。",
+  "falsification": "反向结果削弱该预测。代理不能直接裁决原协议，强度不足或跨零保留未决。",
+  "parent": "20261229T232835Z-19c96a3878cf",
+  "sources": {
+    "r234": "20261229T232835Z-19c96a3878cf",
+    "r4": "20261228T193550Z-e19f136dcbcf",
+    "r92": "20261229T030711Z-5e1760fcaa7a",
+    "r64": "20261228T202850Z-b937ce0a7a06",
+    "r54": "20261228T202156Z-ee754473ebe6",
+    "r62": "20261228T202744Z-054c42ab6dab"
+  },
+  "inputs": {
+    "r234": "experiments/runs/20261229T232835Z-19c96a3878cf/outputs",
+    "r4": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs",
+    "r92": "experiments/runs/20261229T030711Z-5e1760fcaa7a/outputs",
+    "r64": "experiments/runs/20261228T202850Z-b937ce0a7a06/outputs",
+    "r54": "experiments/runs/20261228T202156Z-ee754473ebe6/outputs",
+    "r62": "experiments/runs/20261228T202744Z-054c42ab6dab/outputs"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "kind": "research",
+  "protocol": "M21",
+  "question": "F30A F30B 未决预测的追加判别",
+  "hypotheses": "F30A F30B",
+  "baseline": "56ef8ca 既有分组与归档对照。固定同一图、输出或状态，单独检验指定差异。",
+  "change": "按原图和所选窗重算步长32的token数，核对像素，分调用顺序查看耗时比与序列长度平方和比的秩相关。",
+  "dataset": "COCO 2017 归档预测与标注。只用开发数据，不使用 V4000。",
+  "split": "D64 原图。普通目标，APnc仅作无crowd敏感性分析。",
+  "seed": 42,
+  "metric": "按原图和所选窗重算步长32的token数，核对像素，分调用顺序查看耗时比与序列长度平方和比的秩相关。",
+  "decision_rule": "两顺序相关均大于0.3支持变化趋势。两者均非正则削弱简单比例，不能替代算子计时。",
+  "stop_rule": "单线程 CPU，每个协议最多 180 秒。原件、对齐或基线校验失败立即停止并保留，不填补。稀少事件（分母不足100或事件图不足20）只报告局部读数。探索性，不作总体显著性结论。",
+  "falsification": "反向结果削弱该预测。代理不能直接裁决原协议，强度不足或跨零保留未决。",
+  "parent": "20261229T232835Z-19c96a3878cf",
+  "sources": {
+    "r234": "20261229T232835Z-19c96a3878cf",
+    "r4": "20261228T193550Z-e19f136dcbcf",
+    "r9": "20261228T193721Z-5d73740b9e10",
+    "r10": "20261228T193744Z-57cdbf28ebe3",
+    "r93": "20261229T030734Z-5f2aca95a3ba",
+    "r173": "20261229T052143Z-01fcf55ca908"
+  },
+  "inputs": {
+    "r234": "experiments/runs/20261229T232835Z-19c96a3878cf/outputs",
+    "r4": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs",
+    "r9": "experiments/runs/20261228T193721Z-5d73740b9e10/outputs",
+    "r10": "experiments/runs/20261228T193744Z-57cdbf28ebe3/outputs",
+    "r93": "experiments/runs/20261229T030734Z-5f2aca95a3ba/outputs",
+    "r173": "experiments/runs/20261229T052143Z-01fcf55ca908/outputs"
+  }
+}
