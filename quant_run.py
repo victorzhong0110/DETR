@@ -1,0 +1,3 @@
+from continue_study import *
+for name,bits in [('clean',0),('encoder',8),('decoder',8),('encoder',4),('decoder',4)]:
+ execute('weight'+name+str(bits),'quant.py','S-H3 Q37 Is weight rounding sensitivity different between transformer encoder and decoder at fixed precision?','AP, APS, AP/clean','Precheck clean logits and boxes <=1e-5 and identical metrics. >=.5 AP gap descriptive only. No latency or architecture claim.','P128, frozen C5, one forward each, symmetric per-row linear weights incl QKV, float activations and arithmetic',dict(features='../data/tcache',weights='../data/model.pth',subset=base['subset'],base=old('tc')/'outputs/summary.json'),old('weightclean0' if bits else 'tc').name,module=name,bits=bits,split='P128 320/533 no updates')
