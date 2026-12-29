@@ -1,0 +1,23 @@
+from screen import *
+torch.set_num_threads(2)
+net=model();net.backbone[0].body.return_layers={'layer3':'c4','layer4':'c5'}
+tr=net.transformer;dest=Path('../data/tcache');dest.mkdir(exist_ok=True)
+ann=json.load(open(P['subset']));rows=ann['images'][:128]+ann['images'][512:]
+zs=[];third=[]
+with torch.no_grad():
+ for j,r in enumerate(rows):
+  im=Image.open(P['pics']/r['file_name']).convert('RGB');w,h=im.size
+  x=prep(im,320,533);t=time.monotonic()
+  feats,pos=net.backbone(nested_tensor_from_tensor_list([x]))
+  c5=net.input_proj(feats[-1].tensors)
+  c4=torch.nn.functional.adaptive_avg_pool2d(feats[-2].tensors,c5.shape[-2:]).reshape(1,256,4,*c5.shape[-2:]).mean(2)
+  def flat(a):return a.flatten(2).permute(2,0,1)
+  mask=feats[-1].mask.flatten(1);assert not mask.any()
+  m=tr.encoder(flat(c5),src_key_padding_mask=mask,pos=flat(pos[-1]))
+  q=net.query_embed.weight[:,None];hs=tr.decoder(torch.zeros_like(q),m,memory_key_padding_mask=mask,pos=flat(pos[-1]),query_pos=q)[:,:,0]
+  a=net.class_embed(hs);b=net.bbox_embed(hs).sigmoid()
+  z=decode(a[-1],b[-1],torch.tensor([w,h]*2));zs.append(z);third.append(decode(a[2],b[2],torch.tensor([w,h]*2)))
+  f=dest/f'{j}.npz';np.savez(f,c5=flat(c5),c4=flat(c4),pos=flat(pos[-1]),a=a[[2,5]],b=b[[2,5]],h=hs[[2,5]],mem=m)
+  emit('features',step=j,image=r['id'],shape=list(x.shape),sha256=hashlib.sha256(f.read_bytes()).hexdigest(),seconds=time.monotonic()-t)
+  if j%32==31:pack('cache'+str(j//32),z=torch.stack(zs[-32:]),third=torch.stack(third[-32:]))
+ save(evaluate(rows[128:],zs[128:],COCO(str(P['subset']))))

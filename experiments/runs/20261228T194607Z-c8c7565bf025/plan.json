@@ -1,0 +1,27 @@
+{
+  "kind": "research",
+  "question": "Q12 各层AP与覆盖",
+  "baseline": "DETR-R50 e632da11 非 DC5、FP32、100 查询，或指定原表未加组件行",
+  "change": "固定全100槽只换层",
+  "metric": "COCO AP AR、C、重复、近邻",
+  "seed": 42,
+  "dataset": "COCO 2017 val bbox 或指定文献原表，详见输入角色",
+  "split": "SHA256 detr-v1|42|图号，按序前8/后248，校准128+128。文献按表内条件配对。",
+  "decision_rule": "AP差0.5点与覆盖1pp仅作探索",
+  "stop_rule": "一次指定配置，输入异常或非有限立即停。仅开发筛查，不因方向改阈值，不训练。",
+  "inputs": {
+    "ann": "../data/ann2.json",
+    "split": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs/split.json",
+    "raw0": "experiments/runs/20261228T193721Z-5d73740b9e10/outputs",
+    "raw1": "experiments/runs/20261228T193744Z-57cdbf28ebe3/outputs",
+    "raw2": "experiments/runs/20261228T194007Z-f4f8a64bcb89/outputs",
+    "raw3": "experiments/runs/20261228T194208Z-88fe558f5db5/outputs"
+  },
+  "external_weights": true,
+  "protocol": "docs/DETR-low-cost-experiments.md",
+  "sources": [
+    "https://huggingface.co/datasets/merve/coco/resolve/main/annotations/instances_val2017.json",
+    "https://dl.fbaipublicfiles.com/detr/detr-r50-e632da11.pth",
+    "https://github.com/victorzhong0110/DETR/blob/2950279f1a23a7c441fdea71e36a1c430ad62b81/docs/DETR-contradictions-and-assumptions.md"
+  ]
+}

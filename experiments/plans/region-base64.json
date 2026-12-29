@@ -1,0 +1,23 @@
+{
+  "kind": "research",
+  "question": "E04 Q14 Q20 同图整图与局部重看",
+  "baseline": "COCO DETR-R50 frozen e632da11, non-DC5, eval FP32, 100 queries",
+  "change": "原始基线或同类NMS 0.7，单图100上限；base64",
+  "metric": "AP小目标为主，AP、APL、AR和同类覆盖",
+  "decision_rule": "G0加密度窗比G1的APS增量至少1点，总AP不低于−0.5。不可只凭像素近似认定等时。",
+  "stop_rule": "前32或64图各一视图。输入缺失、非有限、等价检查失败即停，保留记录。",
+  "seed": 42,
+  "dataset": "COCO 2017 bbox",
+  "split": "val2017 预定 SHA256 顺序。0–255 开发、1000–4999 留出。train2017 另用 detr-train-v1。",
+  "inputs": {
+    "ann": "../data/ann2.json",
+    "ids": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs/images.json",
+    "part1": "experiments/runs/20261228T193721Z-5d73740b9e10/outputs",
+    "part2": "experiments/runs/20261228T193744Z-57cdbf28ebe3/outputs"
+  },
+  "external_weights": true,
+  "source": "https://dl.fbaipublicfiles.com/detr/detr-r50-e632da11.pth",
+  "parameters": {
+    "n": 64
+  }
+}

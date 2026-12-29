@@ -1,0 +1,8 @@
+{"bytes": 90112, "file": "experiments/runs/20261228T205035Z-74ff372f55c4/outputs/events-0000-000000.jsonl", "role": "data", "sha256": "974396e380325f5875f73535d95ade6d5b14ed5899b0d0ef72fe333927986fc7"}
+{"bytes": 384128, "file": "experiments/runs/20261228T205035Z-74ff372f55c4/outputs/samples-0.npy", "role": "data", "sha256": "7d20c033f8ac3de7565071b71c84cf2d1d669e6b361d61a0eeaa1affe4265142"}
+{"bytes": 384128, "file": "experiments/runs/20261228T205035Z-74ff372f55c4/outputs/samples-160.npy", "role": "data", "sha256": "10dc4fffa9eed9d757f4f77d839e86fa453cf8f25ff161667024de49ddcf2ce2"}
+{"bytes": 384128, "file": "experiments/runs/20261228T205035Z-74ff372f55c4/outputs/samples-320.npy", "role": "data", "sha256": "4e88a8315e9e3e40f287353552bb189f4efca3fc28e95ead7da35e626ddd5955"}
+{"bytes": 384128, "file": "experiments/runs/20261228T205035Z-74ff372f55c4/outputs/samples-480.npy", "role": "data", "sha256": "f6f28caec61d3bef24aa22e3a47ed8fdcedb0fa54c9d198e8bd080c52c9b41fb"}
+{"bytes": 39, "file": "experiments/runs/20261228T205035Z-74ff372f55c4/outputs/summary.json", "role": "data", "sha256": "91008cdffb438b1990bdfcc534448f2822ec4eb693ad221c0621661cffe81173"}
+{"bytes": 3069, "file": "confirm.md", "role": "protocol", "sha256": "a946017d89126687f5f00721278249fb2f2904fb6520a0662ecd243123921394"}
+{"bytes": 426, "file": "experiments/runs/20261228T205044Z-463a2ef55e62/outputs/summary.json", "role": "restore", "sha256": "0b18aa11927f06d719175f59bdfa86edd249d7decb5b031017ec58f1ecb61cf4"}

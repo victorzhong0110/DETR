@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/1ac2d75f9825/DETR/tie.py", line 17, in <module>
+    a=np.load(next(d/f'{i:03}.npy' for r,d in P.items() if r.startswith('raw') and (d/f'{i:03}.npy').exists()))[-1]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+StopIteration

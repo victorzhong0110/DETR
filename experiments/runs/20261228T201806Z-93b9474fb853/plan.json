@@ -1,0 +1,25 @@
+{
+  "kind": "research",
+  "question": "E05/E06 第三层后查询集合如何影响覆盖及重复？",
+  "baseline": "COCO DETR-R50 frozen e632da11, non-DC5, eval FP32, 100 queries",
+  "change": "top：identity保留100，top前50，distinct同类0.7去重补足50，self仅同槽自注意力。重算相同前缀避免保存巨大中间态。",
+  "metric": "末层同类C@.50、重复、AP、双命中近邻损失",
+  "decision_rule": "全量偏差≤1e-5且类一致。distinct对top覆盖至少+1pp才支持。self对原版看重复和召回。AP差0.5点。",
+  "stop_rule": "64张各一次前缀与一次尾段。输入缺失、非有限、等价检查失败即停，保留记录。",
+  "seed": 42,
+  "dataset": "COCO 2017 bbox",
+  "split": "val2017 预定 SHA256 顺序。0–255 开发、1000–4999 留出。train2017 另用 detr-train-v1。",
+  "inputs": {
+    "images": "../data/images",
+    "weights": "../data/model.pth",
+    "ann": "../data/ann2.json",
+    "ids": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs/images.json",
+    "part1": "experiments/runs/20261228T193721Z-5d73740b9e10/outputs",
+    "part2": "experiments/runs/20261228T193744Z-57cdbf28ebe3/outputs"
+  },
+  "external_weights": true,
+  "source": "https://dl.fbaipublicfiles.com/detr/detr-r50-e632da11.pth",
+  "parameters": {
+    "n": 64
+  }
+}

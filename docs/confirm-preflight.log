@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/1ac2d75f9825/DETR/confirm.py", line 12, in <module>
+    assert len(cache)==10
+           ^^^^^^^^^^^^^^
+AssertionError
