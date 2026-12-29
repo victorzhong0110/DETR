@@ -1,0 +1,32 @@
+{
+  "kind": "research",
+  "protocol": "M31",
+  "question": "F35A F35B F43A F43B 未决预测的追加判别",
+  "hypotheses": "F35A F35B F43A F43B",
+  "baseline": "56ef8ca 既有分组与归档对照。固定同一图、输出或状态，单独检验指定差异。",
+  "change": "逐槽交换原已训终点的框与分类分数，按顺序重放四格 AP与AP小。",
+  "dataset": "COCO 2017 归档预测与标注。只用开发数据，不使用 V4000。",
+  "split": "P128 原320终点",
+  "seed": 42,
+  "metric": "逐槽交换原已训终点的框与分类分数，按顺序重放四格 AP与AP小。",
+  "decision_rule": "各基准误差超过0.001停止。框或分类哪项单换重现大部分差异只说明端点贡献，不能代替梯度来源。",
+  "stop_rule": "单线程 CPU，每个协议最多 180 秒。原件、对齐或基线校验失败立即停止并保留，不填补。稀少事件（分母不足100或事件图不足20）只报告局部读数。探索性，不作总体显著性结论。",
+  "falsification": "反向结果削弱该预测。代理不能直接裁决原协议，强度不足或跨零保留未决。",
+  "parent": "20261229T051710Z-b76181e3d13e",
+  "sources": {
+    "r162": "20261229T051710Z-b76181e3d13e",
+    "r165": "20261229T051738Z-59934005d6cb",
+    "r97": "20261229T031111Z-8a1033d8a3f6",
+    "r99": "20261229T031121Z-5b8a046bb949",
+    "r100": "20261229T031131Z-bee3175d0517",
+    "r48": "20261228T201819Z-c535523b0ec1"
+  },
+  "inputs": {
+    "r162": "experiments/runs/20261229T051710Z-b76181e3d13e/outputs",
+    "r165": "experiments/runs/20261229T051738Z-59934005d6cb/outputs",
+    "r97": "experiments/runs/20261229T031111Z-8a1033d8a3f6/outputs",
+    "r99": "experiments/runs/20261229T031121Z-5b8a046bb949/outputs",
+    "r100": "experiments/runs/20261229T031131Z-bee3175d0517/outputs",
+    "r48": "experiments/runs/20261228T201819Z-c535523b0ec1/outputs"
+  }
+}
