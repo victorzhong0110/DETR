@@ -1,0 +1,34 @@
+{
+  "kind": "research",
+  "question": "V4000 选定校准头能否保序并降低ECE？",
+  "baseline": "COCO DETR-R50 frozen e632da11, non-DC5, eval FP32, 100 queries",
+  "change": "严格冻结评分头参数和P128阈值。137",
+  "metric": "ECE降幅、顺序、AP、实际误报与召回",
+  "decision_rule": "三个种子区间下界各超过0.01且全序保留。图像配对bootstrap种子42。",
+  "stop_rule": "V4000一次评估，各训练种子独立记录，2000个配对重抽。输入缺失、非有限、等价检查失败即停，保留记录。",
+  "seed": 137,
+  "dataset": "COCO 2017 bbox",
+  "split": "val2017 预定 SHA256 顺序。0–255 开发、1000–4999 留出。train2017 另用 detr-train-v1。",
+  "inputs": {
+    "cache20261228T201933Z-cb304f9c7096": "experiments/runs/20261228T201933Z-cb304f9c7096/outputs",
+    "cache20261228T202359Z-63e758e1fa7a": "experiments/runs/20261228T202359Z-63e758e1fa7a/outputs",
+    "cache20261228T202838Z-79d040555905": "experiments/runs/20261228T202838Z-79d040555905/outputs",
+    "cache20261228T203355Z-8d892ab11492": "experiments/runs/20261228T203355Z-8d892ab11492/outputs",
+    "cache20261228T204343Z-557bae2757a4": "experiments/runs/20261228T204343Z-557bae2757a4/outputs",
+    "cache20261228T205342Z-11cd0c87e610": "experiments/runs/20261228T205342Z-11cd0c87e610/outputs",
+    "cache20261229T000423Z-f62f7c801576": "experiments/runs/20261229T000423Z-f62f7c801576/outputs",
+    "cache20261229T000942Z-3252a322d69e": "experiments/runs/20261229T000942Z-3252a322d69e/outputs",
+    "cache20261229T001505Z-f4a3672e2101": "experiments/runs/20261229T001505Z-f4a3672e2101/outputs",
+    "ann": "../data/ann2.json",
+    "split": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs/split.json",
+    "choice": "experiments/runs/20261228T205111Z-f6f6ac5248ec/outputs/summary.json",
+    "protocol": "confirm.md",
+    "scoring": "scoring.py",
+    "params": "experiments/runs/20261228T205115Z-7c3773a660dc/outputs/summary.json"
+  },
+  "external_weights": true,
+  "source": "https://dl.fbaipublicfiles.com/detr/detr-r50-e632da11.pth",
+  "parameters": {
+    "label": "confirm-137"
+  }
+}

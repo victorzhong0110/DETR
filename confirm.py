@@ -9,7 +9,9 @@ runs={read(d/'plan.json').get('parameters',{}).get('label',d.name):d for d in id
 chosen=runs['score-select']/'outputs/summary.json'
 arm=read(chosen)['winner']
 cache={k:d/'outputs' for d in ids() if read(d/'start.json')['argv'][1:]==['fanout.py','hold'] for k in ['cache'+d.name]}
-assert len(cache)==10
+assert len(cache)==9
+spans=sorted((read(p.parent/"plan.json")["parameters"]["a"],read(p.parent/"plan.json")["parameters"]["b"]) for p in cache.values())
+assert [i for a,b in spans for i in range(a,b)]==list(range(4000))
 for seed in [0,42,137,2027]:
  name='confirm-'+str(seed)
  if name in runs:continue

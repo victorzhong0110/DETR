@@ -1,0 +1,26 @@
+loading annotations into memory...
+Done (t=0.35s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=1.14s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=17.51s).
+Accumulating evaluation results...
+DONE (t=2.92s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.424
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.629
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.445
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.209
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.463
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.614
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.337
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.534
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.576
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.318
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.628
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.803
+{'reference': {'ece': 0.06626614063424426, 'bce': 0.15298672817144343, 'count': 388973, 'TP': 15355, 'FP': 2962, 'GT': 28795, 'threshold': 0.9375108480453491, 'recall': 0.5332523007466574, 'fp_per_image': 0.7405}, 'observed': {'ece': 0.0075327127699703796, 'bce': 0.08262667159660765, 'count': 388973, 'TP': 15355, 'FP': 2962, 'GT': 28795, 'threshold': 0.6200940731551141, 'recall': 0.5332523007466574, 'fp_per_image': 0.7405}, 'AP': 0.42429423297617824, 'APS': 0.20906790369303732, 'AR': 0.5760355615234708, 'nonincreasing': 0, 'decision_changes': 0, 'gain': 0.05873342786427388, 'interval': [0.05647719829328353, 0.06117594566325465]}
