@@ -7,6 +7,10 @@ from models import build_model,backbone
 from datasets.coco import make_coco_transforms
 from experiment_log import active,emit
 d=active();cfg=json.load(open(d/'plan.json'));out=d/'outputs';p=cfg['parameters'];train=sys.argv[1]=='train'
+import os,experiment_log
+j=int(os.environ["WORKER"]);experiment_log.RANK=j
+length=(p["b"]-p["a"])//p["workers"]
+p["a"]+=j*length;p["b"]=p["a"]+length
 torch.set_num_threads(p['threads']);torch.manual_seed(42)
 backbone.is_main_process=lambda:False
 args=get_args_parser().parse_args(['--device','cpu']);args.aux_loss=False
@@ -33,7 +37,7 @@ with torch.inference_mode():
    u=torch.column_stack((y['scores'],y['labels'].float(),y['boxes']))
   assert u.isfinite().all() and u.shape==(100,96 if train else 6)
   buf.append(u.numpy())
-  if len(buf)==(16 if train else 200) or j==p['b']-1:
+  if len(buf)==(16 if train else 50) or j==p['b']-1:
    np.save(out/f'output-{j+1-len(buf):04}.npy',np.stack(buf));buf=[]
   emit('frozen',step=j,image=int(f.stem),size=im.size,tensor=x.shape,seconds=elapsed)
   if j%50==0:print(j,elapsed)
