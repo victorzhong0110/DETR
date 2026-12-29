@@ -1,0 +1,13 @@
+fatal: Unable to create '/workspace/scratch/1ac2d75f9825/DETR/.git/worktrees/train/index.lock': File exists.
+
+Another git process seems to be running in this repository, or the lock file may be stale
+Traceback (most recent call last):
+  File "/workspace/scratch/1ac2d75f9825/train/paired_run.py", line 7, in <module>
+    z=run(arm,'paired_heads.py','E07 指派保留，E09 正例数量与共享，E10 末层教第三层，E13 随机隐藏与负项忽略。各自对照free、k1、noTeacher、k1。','P128 AP，重复、改配与退化诊断','AP增加0.5仅作筛查，门控需超过等量随机。E07 分母不足不判。','冻结DETR，学习92个分类及4个回归偏置，AdamW .003 裁剪.1，32步每步4图。指派探针T前32，近似阈值沿用.13517。',data,parent)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/1ac2d75f9825/train/extra_run.py", line 8, in run
+    subprocess.run(['git','add',str(p)],check=True);subprocess.run(['git','commit','-qm','Register '+tag],check=True)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'add', 'experiments/plans/x-k1.json']' returned non-zero exit status 128.

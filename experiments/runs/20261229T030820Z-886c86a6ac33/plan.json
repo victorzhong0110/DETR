@@ -1,0 +1,19 @@
+{
+  "kind": "research",
+  "question": "E07 E09–13 配对探针的共同零步基线",
+  "baseline": "DETR R50 e632da11 frozen, paired default arm",
+  "change": "tc",
+  "metric": "P128 AP、APS",
+  "decision_rule": "固定同一个320/533基线，不和800尺度读数混比",
+  "stop_rule": "前128图与P128各一次，另保存C4分组均值与C5表征供重算。非有限或输入不全停止，重试另记。",
+  "dataset": "COCO 2017 bbox",
+  "split": "ab82d75 预定 val D256，train T512 前128及 P128，禁用 V4000",
+  "seed": 42,
+  "inputs": {
+    "subset": "../data/subset.json",
+    "weights": "../data/model.pth",
+    "pics": "../data/pics/train"
+  },
+  "parameters": {},
+  "upstream": "ab82d75df49ea5e7f83a81430c5ce4e3275204d5"
+}

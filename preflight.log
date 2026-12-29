@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/1ac2d75f9825/screens/ledger.py", line 480, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/workspace/scratch/1ac2d75f9825/screens/ledger.py", line 466, in main
+    return launch(args, lockfd)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/1ac2d75f9825/screens/ledger.py", line 231, in launch
+    raise RuntimeError("unsealed run: inspect and recover first")
+RuntimeError: unsealed run: inspect and recover first
+Traceback (most recent call last):
+  File "/workspace/scratch/1ac2d75f9825/screens/first.py", line 3, in <module>
+    if __name__=='__main__':run('prefix','screen.py','E05 E06 复算可否对齐原基线','AP 和匹配目标数','对照此前361/417，偏差需查明','D64 每图一次',val)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/1ac2d75f9825/screens/extra_run.py", line 10, in run
+    subprocess.run(['python3','ledger.py','run','--plan',str(p)]+(['--parent',str(parent)] if parent else [])+['--','python3',file,tag],check=True,env=dict(os.environ,OPENBLAS_NUM_THREADS='1',OMP_NUM_THREADS='3'))
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['python3', 'ledger.py', 'run', '--plan', 'experiments/plans/x-prefix.json', '--', 'python3', 'screen.py', 'prefix']' returned non-zero exit status 1.
