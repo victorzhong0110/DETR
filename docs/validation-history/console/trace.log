@@ -1,0 +1,3 @@
+registered 20261229T224834Z-de7f1297c602
+{"all": {"AP": [65.76774042777984, 65.76774042777984], "cells": 740, "changed": [], "maxPrecisionDiff": 0, "actualTPpairs": 1}, "small": {"AP": [35.810361842662374, 35.810361842662374], "cells": 440, "changed": [], "maxPrecisionDiff": 0, "actualTPpairs": 0}}
+20261229T224834Z-de7f1297c602   completed   579f0c028e7915f2d57c1b85aaa1cfc52e9a61bb
