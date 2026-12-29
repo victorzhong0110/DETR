@@ -1,0 +1,30 @@
+{
+  "kind": "research",
+  "protocol": "M24",
+  "question": "F26B 未决预测的追加判别",
+  "hypotheses": "F26B",
+  "baseline": "56ef8ca 既有分组与归档对照。固定同一图、输出或状态，单独检验指定差异。",
+  "change": "密度窗相对原低分辨率整图NMS终点，在0.75下逐个检查大目标、跨边界及是否有更高分窗口框压制原代表。",
+  "dataset": "COCO 2017 归档预测与标注。只用开发数据，不使用 V4000。",
+  "split": "D64 原GT，不计 crowd。APnc 仅作敏感性分析。",
+  "seed": 42,
+  "metric": "密度窗相对原低分辨率整图NMS终点，在0.75下逐个检查大目标、跨边界及是否有更高分窗口框压制原代表。",
+  "decision_rule": "出现未截断且被高分窗框压制的真实损失支持局部机制。无此案例削弱该具体预测。",
+  "stop_rule": "单线程 CPU，每个协议最多 180 秒。原件、对齐或基线校验失败立即停止并保留，不填补。稀少事件（分母不足100或事件图不足20）只报告局部读数。探索性，不作总体显著性结论。",
+  "falsification": "反向结果削弱该预测。代理不能直接裁决原协议，强度不足或跨零保留未决。",
+  "parent": "20261229T232835Z-19c96a3878cf",
+  "sources": {
+    "r234": "20261229T232835Z-19c96a3878cf",
+    "r4": "20261228T193550Z-e19f136dcbcf",
+    "r129": "20261229T031541Z-b38961913806",
+    "r132": "20261229T031602Z-ea37f48bdfcc",
+    "r93": "20261229T030734Z-5f2aca95a3ba"
+  },
+  "inputs": {
+    "r234": "experiments/runs/20261229T232835Z-19c96a3878cf/outputs",
+    "r4": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs",
+    "r129": "experiments/runs/20261229T031541Z-b38961913806/outputs",
+    "r132": "experiments/runs/20261229T031602Z-ea37f48bdfcc/outputs",
+    "r93": "experiments/runs/20261229T030734Z-5f2aca95a3ba/outputs"
+  }
+}
