@@ -1,0 +1,3 @@
+from continue_study import *
+for seed in [42,137,2027]:
+ execute('matchedTeacher'+str(seed),'quota_teacher.py','E10 Does higher-IoU teaching outperform a random subset matched exactly to teachBest by training step and area?','P128 AP, total selected, per-step area counts','Best must beat all equal-count draws and noTeacher by 0.5 AP; else no screening support','32 x 4, fixed order 42, only random selection stream changes, AdamW .003 clip .1, same 96 biases',dict(features='../data/tcache',subset=base['subset'],reference=old('teachBest')/'outputs'),old('teachBest').name,seed=seed,baseline='teachBest and noTeacher 320/533')

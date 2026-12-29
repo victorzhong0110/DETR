@@ -1,0 +1,18 @@
+{
+  "kind": "research",
+  "question": "E07 固定free轨迹，近似平局是否有可区分的同额保留机会？",
+  "baseline": "free consecutive states, mean changed cost .13517",
+  "change": "commonSwitch",
+  "metric": "改配图事件、接管、丢失、可选批次",
+  "decision_rule": "不足10个可选步暂停因果推断。总数相同随机仅描述",
+  "stop_rule": "32固定图×32检查点，1000次全池无放回，不回写优化器 Stop on missing inputs or nonfinite values.",
+  "dataset": "COCO 2017 bbox",
+  "split": "T first 32",
+  "seed": 42,
+  "inputs": {
+    "features": "../data/tcache",
+    "subset": "../data/subset.json",
+    "free": "experiments/runs/20261229T031306Z-88f28e216ae9/outputs"
+  },
+  "parameters": {}
+}

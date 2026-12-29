@@ -1,0 +1,18 @@
+{
+  "kind": "research",
+  "question": "S-H1 仅改变分类代价(-log p)、回归项全批归一化或将IoU<.3的匹配改为背景（不重配）之一，能否改善小目标？",
+  "baseline": "localRef per-image CE and box loss",
+  "change": "reject30",
+  "metric": "APS, AP, switches vs same-state -p, per-image small positive gradient before batch reduction",
+  "decision_rule": "APS +1 and AP loss <=.5. Reference must match k1 within .001 AP",
+  "stop_rule": "32x4 AdamW .003 clip .1, fixed biases only, 320/533 Stop on missing inputs or nonfinite values.",
+  "dataset": "COCO 2017 bbox",
+  "split": "T128 + P128, V4000 excluded",
+  "seed": 42,
+  "inputs": {
+    "features": "../data/tcache",
+    "subset": "../data/subset.json",
+    "reference": "experiments/runs/20261229T031111Z-8a1033d8a3f6/outputs/summary.json"
+  },
+  "parameters": {}
+}
