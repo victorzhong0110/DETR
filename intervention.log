@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/1ac2d75f9825/trials/ledger.py", line 480, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/workspace/scratch/1ac2d75f9825/trials/ledger.py", line 466, in main
+    return launch(args, lockfd)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/1ac2d75f9825/trials/ledger.py", line 229, in launch
+    raise RuntimeError("commit code and plan first; recover incomplete runs before starting")
+RuntimeError: commit code and plan first; recover incomplete runs before starting
+Traceback (most recent call last):
+  File "/workspace/scratch/1ac2d75f9825/trials/intervene_run.py", line 10, in <module>
+    for a in ['energy','random','oracle','top25','top75','distinct25','distinct75','strata50','denseK','permK']:arms[a]=runarm(a)
+                                                                                                                        ^^^^^^^^^
+  File "/workspace/scratch/1ac2d75f9825/trials/intervene_run.py", line 8, in runarm
+    return run(a,'intervene.py','E06 后五层保留30%更新，响应是否优于随机' if enc else 'E05 数量、去重、分数十分位及跨图配额谁能改善独立覆盖','小目标AP、中心落框覆盖' if enc else '匹配独立覆盖、重复、AP','主差至少1点且总AP不降0.5点，仅探索。Oracle只作诊断。','D32 单臂' if enc else 'D64 单臂，密度对照共用top25和75',inputs,p)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/1ac2d75f9825/trials/extra_run.py", line 10, in run
+    subprocess.run(['python3','ledger.py','run','--plan',str(p)]+(['--parent',str(parent)] if parent else [])+['--','python3',file,tag],check=True,env=dict(os.environ,OPENBLAS_NUM_THREADS='1',OMP_NUM_THREADS='3'))
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['python3', 'ledger.py', 'run', '--plan', 'experiments/plans/x-energy.json', '--parent', '20261229T030711Z-5e1760fcaa7a', '--', 'python3', 'intervene.py', 'energy']' returned non-zero exit status 1.

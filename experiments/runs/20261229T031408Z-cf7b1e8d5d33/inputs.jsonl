@@ -1,0 +1,11 @@
+{"bytes": 19987840, "file": "../data/val.json", "role": "ann", "sha256": "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f"}
+{"bytes": 72096, "file": "../data/images.json", "role": "ids", "sha256": "29b1bd7c3a79fc4bd2e5a090316627fa9627305655e29c8edd1c9fc6d5e15064"}
+{"bytes": 41084, "file": "experiments/runs/20261229T031313Z-646da9ec321f/outputs/events-0000-000000.jsonl", "role": "large", "sha256": "5bd9e4fe8d3f9e4bd895c5a944378716d4b3dd1a8c985151adad809026eda51a"}
+{"bytes": 129596, "file": "experiments/runs/20261229T031313Z-646da9ec321f/outputs/pred.000.b64", "role": "large", "sha256": "18956b50cab1e43629d02e65b250974807097cebf98dc1a42576a63a4791ce39"}
+{"bytes": 168, "file": "experiments/runs/20261229T031313Z-646da9ec321f/outputs/summary.json", "role": "large", "sha256": "8edb9e2d73018aecabd29276097ffb81b8641cca68e556acb6fdece008a50ddc"}
+{"bytes": 27217, "file": "experiments/runs/20261229T030711Z-5e1760fcaa7a/outputs/events-0000-000000.jsonl", "role": "ref", "sha256": "36441894d8a9ae1425f602a1b513b0c840df1a4143eb24ac6ba38907f3cc7d8a"}
+{"bytes": 347676, "file": "experiments/runs/20261229T030711Z-5e1760fcaa7a/outputs/orig.000.b64", "role": "ref", "sha256": "2bc84420dd5b184afea808859e7ef4399df330945e8939877b2bc53da0534b58"}
+{"bytes": 167, "file": "experiments/runs/20261229T030711Z-5e1760fcaa7a/outputs/summary.json", "role": "ref", "sha256": "a55dc6f1aff5edc0f6ab673ea2d7ba2fb4f53014fe8ec814f939261d5148657a"}
+{"bytes": 28522, "file": "experiments/runs/20261229T031258Z-b649a58d35d4/outputs/events-0000-000000.jsonl", "role": "small", "sha256": "e45576bf44b69602b1c7e071fc3e41d86166a0f24321dd363cdc495449943a23"}
+{"bytes": 43204, "file": "experiments/runs/20261229T031258Z-b649a58d35d4/outputs/pred.000.b64", "role": "small", "sha256": "7cb0a039651e6debc081414acb9ef27a0ea3a8a3d51ae2e51d162833f9ab0df7"}
+{"bytes": 165, "file": "experiments/runs/20261229T031258Z-b649a58d35d4/outputs/summary.json", "role": "small", "sha256": "b50eae94f6b74e82c265e5f465739f8cec80c354efe5660adf8aa9ad0fe08cea"}

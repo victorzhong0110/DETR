@@ -1,0 +1,19 @@
+{
+  "kind": "research",
+  "question": "E08、E15 RT-DETR-R50vd sigmoid 头，固定原指派，IoU指数1/0.75 × 置信指数0/0.25。另比较焦点损失及加倍、QFL、VFL。",
+  "baseline": "DETR R50 e632da11 frozen, paired default arm",
+  "change": "vfl",
+  "metric": "P128 AP，APS，计算两种IoU指数下的置信条件差",
+  "decision_rule": "同a的b效应0.5点作筛查，交互以a=.75减a=1，不能推断显著性。",
+  "stop_rule": "每类学习正增益和偏置，固定框。原始匹配代价2/5/2，正项按目标数归一。AdamW .003，32×4，裁剪.1。baselineRT零步。。非有限或输入不全停止，重试另记。",
+  "dataset": "COCO 2017 bbox",
+  "split": "ab82d75 预定 val D256，train T512 前128及 P128，禁用 V4000",
+  "seed": 42,
+  "inputs": {
+    "subset": "../data/subset.json",
+    "rtcache": "../data/rth",
+    "source": "experiments/runs/20261229T030823Z-bb67f9946766/outputs"
+  },
+  "parameters": {},
+  "upstream": "ab82d75df49ea5e7f83a81430c5ce4e3275204d5"
+}

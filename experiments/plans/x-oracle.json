@@ -1,0 +1,21 @@
+{
+  "kind": "research",
+  "question": "E06 后五层保留30%更新，响应是否优于随机",
+  "baseline": "DETR R50 e632da11 frozen, paired default arm",
+  "change": "oracle",
+  "metric": "小目标AP、中心落框覆盖",
+  "decision_rule": "主差至少1点且总AP不降0.5点，仅探索。Oracle只作诊断。",
+  "stop_rule": "D32 单臂。非有限或输入不全停止，重试另记。",
+  "dataset": "COCO 2017 bbox",
+  "split": "ab82d75 预定 val D256，train T512 前128及 P128，禁用 V4000",
+  "seed": 42,
+  "inputs": {
+    "ann": "../data/val.json",
+    "ids": "../data/images.json",
+    "ref": "experiments/runs/20261229T030711Z-5e1760fcaa7a/outputs",
+    "weights": "../data/model.pth",
+    "prefix": "../data/prefix"
+  },
+  "parameters": {},
+  "upstream": "ab82d75df49ea5e7f83a81430c5ce4e3275204d5"
+}
