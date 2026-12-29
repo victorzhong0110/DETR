@@ -1,0 +1,20 @@
+{
+  "kind": "research",
+  "question": "E05 E15 Does density allocation trade coverage for AP under both selection rules?",
+  "baseline": "distinct50 and denseK",
+  "change": "denseDistinct",
+  "metric": "AP, APS, hits, duplicates at 3200 slots",
+  "decision_rule": "Same gate +1pp coverage and AP loss <=0.5 versus fixed distinct50. Exploratory cell after observing top scores.",
+  "stop_rule": "Cached D64 unmodified quotas, no model calls Stop on missing inputs or nonfinite values.",
+  "dataset": "COCO 2017 bbox",
+  "split": "D64",
+  "seed": 42,
+  "inputs": {
+    "ids": "../data/images.json",
+    "ann": "../data/val.json",
+    "dense": "experiments/runs/20261229T031408Z-cf7b1e8d5d33/outputs",
+    "25": "experiments/runs/20261229T031329Z-2908b45cb8e3/outputs",
+    "75": "experiments/runs/20261229T031339Z-581f885e6a8a/outputs"
+  },
+  "parameters": {}
+}

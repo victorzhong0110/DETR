@@ -1,0 +1,2 @@
+from continue_study import *
+execute('quotaInteraction','quota_audit.py','E15 Does quota effect on coverage differ between Top and distinct? Check random budget for distinct','hits, pair damage, interaction pp, paired CI','If interval spans zero do not infer interaction. Reuse identical draws, no retuning','10000 archived balanced allocations and paired image resamples',dict(pool=old('budgetReplay')/'outputs',quota=old('denseK')/'outputs',result=old('denseDistinct')/'outputs/summary.json'),old('denseDistinct').name,baseline='fixed K50 vs 25/75 within rule',split='D64')
