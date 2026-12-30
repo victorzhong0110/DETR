@@ -1,0 +1,25 @@
+{
+  "protocol": "P14k8",
+  "parent": "20261230T201546Z-5c5a8514f35a",
+  "hypotheses": "Q24A Q24B",
+  "question": "Q24A Q24B 原massK1/5两侧补守恒k=8，固定100槽与正负总权重，密集图上限99//目标数。冻结头偏置32步。",
+  "baseline": "原 R50 e632da11 FP32 或原 RT-R50vd，冻结COCO标注及原顺序。",
+  "change": "原massK1/5两侧补守恒k=8，固定100槽与正负总权重，密集图上限99//目标数。冻结头偏置32步。",
+  "metric": "P128 AP、重复及覆盖，新增与丢失。",
+  "decision_rule": "k1→3增加覆盖后5、8增量归零且重复仍增加才支持本地平台；等权下不单调只能排除数量完全决定，不等同原生辅助分支。",
+  "inputs": {
+    "subset": "experiments/runs/20261228T201819Z-c535523b0ec1/outputs/subset.json",
+    "features": "../data/20261230T024213Z-de1daf4d6a9b",
+    "one": "experiments/runs/20261229T052448Z-cac3c7406742/outputs",
+    "five": "experiments/runs/20261229T052459Z-e153794f2c9c/outputs"
+  },
+  "parameters": {
+    "arm": "massK8"
+  },
+  "seed": 42,
+  "split": "T128训练、P128回放",
+  "dataset": "COCO2017 仅开发，V4000禁止推理、选择和评价。",
+  "external_weights": true,
+  "stop_rule": "CPU≤4线程，预算180秒。名单、散列或数值异常停止。按图配对重抽2000次中央95%区间；事件图不足20不判群体方向。探索性，未校正多重比较。",
+  "kind": "research"
+}
