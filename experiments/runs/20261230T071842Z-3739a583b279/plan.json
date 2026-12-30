@@ -1,0 +1,48 @@
+{
+  "kind": "research",
+  "protocol": "N36",
+  "hypotheses": "F43A F43B",
+  "question": "F43A F43B 核验N35原始数组及指纹",
+  "seed": 42,
+  "split": "P128",
+  "dataset": "原COCO train2017开发探针，未用V4000。",
+  "baseline": "封存的不完整N35，不重新执行原检验。",
+  "change": "仅以原始数组重建每臂差值极值与正向次数并比对摘要。",
+  "metric": "8×128条原始AP及原输入清单SHA-256",
+  "decision_rule": "全部原清单指纹、臂名、条数、极值、正向次数一致才报告保存数组的方向，不能恢复退出码或替代原完整执行。",
+  "stop_rule": "单CPU 120秒，缺失或不符立即停。",
+  "sources": {
+    "r48": "20261228T201819Z-c535523b0ec1",
+    "r311": "20261230T025353Z-6ecdc7d847e7",
+    "r319": "20261230T025632Z-bff906b562ab",
+    "r100": "20261229T031131Z-bee3175d0517",
+    "r99": "20261229T031121Z-5b8a046bb949",
+    "r315": "20261230T025513Z-01a0774ccd81",
+    "r316": "20261230T025535Z-48a32585e76d",
+    "r317": "20261230T025554Z-6896461a9e57",
+    "r318": "20261230T025613Z-e6697d0781b4"
+  },
+  "inputs": {
+    "r48": "experiments/runs/20261228T201819Z-c535523b0ec1/outputs",
+    "r311": "experiments/runs/20261230T025353Z-6ecdc7d847e7/outputs",
+    "r319": "experiments/runs/20261230T025632Z-bff906b562ab/outputs",
+    "r100": "experiments/runs/20261229T031131Z-bee3175d0517/outputs",
+    "r99": "experiments/runs/20261229T031121Z-5b8a046bb949/outputs",
+    "r315": "experiments/runs/20261230T025513Z-01a0774ccd81/outputs",
+    "r316": "experiments/runs/20261230T025535Z-48a32585e76d/outputs",
+    "r317": "experiments/runs/20261230T025554Z-6896461a9e57/outputs",
+    "r318": "experiments/runs/20261230T025613Z-e6697d0781b4/outputs",
+    "original": "experiments/runs/20261230T031350Z-0857abc49664"
+  },
+  "arms": {
+    "base": 311,
+    "soft": 319,
+    "i42": 100,
+    "b42": 99,
+    "i137": 315,
+    "b137": 316,
+    "i2027": 317,
+    "b2027": 318
+  },
+  "parent": "20261230T031350Z-0857abc49664"
+}
