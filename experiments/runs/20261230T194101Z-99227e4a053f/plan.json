@@ -1,0 +1,25 @@
+{
+  "protocol": "P09",
+  "parent": "20261230T191045Z-24595d6abc30",
+  "hypotheses": "F25B",
+  "question": "F25B 按N38等30%预算、核心与近邻各更新2次、末层相同。交叉远端两安慰组身份，有效日程相同复用。",
+  "baseline": "原 R50 e632da11 FP32 或原 RT-R50vd，冻结COCO标注及原顺序。",
+  "change": "按N38等30%预算、核心与近邻各更新2次、末层相同。交叉远端两安慰组身份，有效日程相同复用。",
+  "metric": "各核心相位、两安慰交换下同步减异步COCO AP与小目标命中。",
+  "decision_rule": "四个差均正且平均>1 AP、小目标净增支持，反向削弱；部分变号不判断。核心为空无信息。",
+  "inputs": {
+    "weights": "../data/model.pth",
+    "ann": "../data/pann.json",
+    "cache": "experiments/runs/20261230T191045Z-24595d6abc30/outputs"
+  },
+  "parameters": {
+    "arm": "test"
+  },
+  "seed": 42,
+  "split": "E前64图",
+  "dataset": "COCO2017 仅开发，V4000禁止推理、选择和评价。",
+  "external_weights": true,
+  "stop_rule": "CPU≤4线程，预算1500秒。名单、散列或数值异常停止。按图配对重抽2000次中央95%区间；事件图不足20不判群体方向。探索性，未校正多重比较。",
+  "kind": "research",
+  "seconds": 1500
+}
