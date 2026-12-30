@@ -1,0 +1,162 @@
+{"at": "2026-12-30T02:28:25.471211+00:00", "phase": "start_test", "rank": 0, "epoch": null, "protocol": "N15", "seed": 42, "sources": {"r212": "20261229T161445Z-b9438978fee2", "r99": "20261229T031121Z-5b8a046bb949", "r48": "20261228T201819Z-c535523b0ec1", "r51": "20261228T201916Z-b4c578b29898", "r55": "20261228T202216Z-cc1e1d4806a3", "r68": "20261228T204411Z-ce94cd15215d"}}
+{"at": "2026-12-30T02:28:25.538068+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 0, "assign": [92, 2, 48, 33, 13, 21, 24, 51, 63, 10, 43, 80, 15, 76, 27], "hidden": [3, 9], "classes": [64, 64], "small": 0}
+{"at": "2026-12-30T02:28:25.539952+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 1, "assign": [95, 92, 80, 71, 51, 57, 60, 20, 98, 30, 75, 13, 66, 16, 70, 39, 52, 14, 94, 93, 40, 33, 41, 97, 85, 67, 12, 19, 50, 7, 99, 25, 82, 28], "hidden": [16, 15, 11], "classes": [31, 37, 62], "small": 3}
+{"at": "2026-12-30T02:28:25.540457+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 2, "assign": [43, 98], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.541523+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 3, "assign": [71, 92], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.542219+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 4, "assign": [95, 20, 12, 92, 45, 67, 5, 51, 81, 38, 80, 70], "hidden": [10], "classes": [3], "small": 0}
+{"at": "2026-12-30T02:28:25.542722+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 5, "assign": [71, 91, 2, 31, 58, 97, 30, 32], "hidden": [6], "classes": [1], "small": 1}
+{"at": "2026-12-30T02:28:25.543692+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 6, "assign": [61, 12, 98, 45], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.544625+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 7, "assign": [71, 55, 76, 67, 44], "hidden": [4], "classes": [1], "small": 1}
+{"at": "2026-12-30T02:28:25.545249+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 8, "assign": [61, 71, 42, 44], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.545693+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 9, "assign": [43, 54], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.546711+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 10, "assign": [12, 71, 81, 10], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.547305+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 11, "assign": [61, 75, 36, 90, 10, 80, 47, 39], "hidden": [3], "classes": [57], "small": 0}
+{"at": "2026-12-30T02:28:25.550382+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 12, "assign": [98, 58, 61], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.553141+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 13, "assign": [98, 18, 20, 24, 15, 76, 84, 68, 45, 57, 66, 35, 41, 63, 31], "hidden": [12], "classes": [38], "small": 1}
+{"at": "2026-12-30T02:28:25.554270+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 14, "assign": [43, 61, 98], "hidden": [0], "classes": [25], "small": 0}
+{"at": "2026-12-30T02:28:25.554725+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 15, "assign": [57, 71], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.555812+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 16, "assign": [71, 4, 92], "hidden": [0], "classes": [1], "small": 0}
+{"at": "2026-12-30T02:28:25.556565+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 17, "assign": [67, 55, 71, 46, 98, 47, 41, 17, 34, 31], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.557332+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 18, "assign": [48, 72, 63, 16, 98, 90, 87, 58, 61, 67, 11, 46, 28, 81, 14, 49, 2, 70], "hidden": [3, 16], "classes": [75, 1], "small": 1}
+{"at": "2026-12-30T02:28:25.557771+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 19, "assign": [71, 5], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.558354+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 20, "assign": [71, 92, 37], "hidden": [2], "classes": [1], "small": 1}
+{"at": "2026-12-30T02:28:25.558720+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 21, "assign": [], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.560004+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 22, "assign": [61, 45, 87, 43, 92, 21, 56], "hidden": [5], "classes": [41], "small": 0}
+{"at": "2026-12-30T02:28:25.560549+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 23, "assign": [78, 60, 65, 67, 95, 44], "hidden": [2], "classes": [47], "small": 0}
+{"at": "2026-12-30T02:28:25.561130+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 24, "assign": [45, 98, 55, 67, 81, 90, 46, 12, 23], "hidden": [8], "classes": [62], "small": 0}
+{"at": "2026-12-30T02:28:25.561536+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 25, "assign": [71, 89], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.563095+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 26, "assign": [81, 59, 98, 37, 43, 46, 95, 90], "hidden": [2], "classes": [88], "small": 0}
+{"at": "2026-12-30T02:28:25.564623+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 27, "assign": [], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.565306+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 28, "assign": [12, 2, 57, 50, 27, 60, 98, 67], "hidden": [3], "classes": [86], "small": 1}
+{"at": "2026-12-30T02:28:25.566976+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 29, "assign": [88, 61, 92, 63, 67, 50, 58, 27, 91, 99, 51, 80, 87, 53, 47], "hidden": [14, 10], "classes": [88, 88], "small": 0}
+{"at": "2026-12-30T02:28:25.568651+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 30, "assign": [71, 67, 34], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.572374+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 31, "assign": [13, 54, 11, 90, 76, 61, 5, 45, 98, 64, 12, 51, 99, 75, 26, 79, 47, 7, 21, 86, 78], "hidden": [9, 13], "classes": [1, 1], "small": 0}
+{"at": "2026-12-30T02:28:25.573507+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 32, "assign": [71], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.574009+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 33, "assign": [71, 81, 67], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.574881+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 34, "assign": [1, 88, 60, 45, 48, 67, 43, 89, 71, 98, 21, 91, 34, 80, 30, 85, 84], "hidden": [6, 2], "classes": [40, 1], "small": 1}
+{"at": "2026-12-30T02:28:25.575941+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 35, "assign": [67, 43, 48, 20, 25, 15, 95], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.576457+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 36, "assign": [41, 13, 61, 52, 25, 36], "hidden": [4], "classes": [81], "small": 0}
+{"at": "2026-12-30T02:28:25.576932+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 37, "assign": [71, 40], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.577371+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 38, "assign": [72, 12, 71], "hidden": [0], "classes": [9], "small": 0}
+{"at": "2026-12-30T02:28:25.578922+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 39, "assign": [20, 2, 95, 92, 43, 53, 37, 79, 67, 26, 36, 51, 58, 61, 56, 66, 54, 86, 60, 19], "hidden": [16, 13], "classes": [1, 31], "small": 2}
+{"at": "2026-12-30T02:28:25.579369+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 40, "assign": [71], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.579974+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 41, "assign": [43, 95, 61, 26, 71, 83, 48, 98], "hidden": [6], "classes": [8], "small": 1}
+{"at": "2026-12-30T02:28:25.580521+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 42, "assign": [12, 87, 43, 27, 67, 50, 58, 95], "hidden": [7], "classes": [33], "small": 0}
+{"at": "2026-12-30T02:28:25.580947+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 43, "assign": [31], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.581376+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 44, "assign": [20, 71, 95], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.582466+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 45, "assign": [46, 4, 99, 33, 73, 61, 64, 98, 34, 21, 27, 45, 81, 71, 63, 83, 30, 74, 13, 31, 36, 44, 16], "hidden": [11, 9], "classes": [1, 1], "small": 0}
+{"at": "2026-12-30T02:28:25.582953+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 46, "assign": [98], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.583434+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 47, "assign": [98, 43, 5, 61, 21, 88, 84, 49, 71], "hidden": [5], "classes": [67], "small": 0}
+{"at": "2026-12-30T02:28:25.585091+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 48, "assign": [11, 67, 5, 35, 76, 10, 34, 43, 8, 47, 80, 70, 22, 21, 81], "hidden": [7], "classes": [1], "small": 1}
+{"at": "2026-12-30T02:28:25.585585+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 49, "assign": [55, 53], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.586100+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 50, "assign": [98, 61], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.586581+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 51, "assign": [71, 72, 89], "hidden": [2], "classes": [76], "small": 1}
+{"at": "2026-12-30T02:28:25.587191+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 52, "assign": [55, 71, 15, 89, 65, 79, 88], "hidden": [0], "classes": [44], "small": 0}
+{"at": "2026-12-30T02:28:25.588047+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 53, "assign": [42, 72, 47, 89, 21, 7, 38, 76, 91], "hidden": [7], "classes": [62], "small": 0}
+{"at": "2026-12-30T02:28:25.588698+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 54, "assign": [45, 87, 53, 99, 67, 26, 22, 56, 63, 73, 0, 37, 36, 18, 89, 71, 54], "hidden": [1, 5], "classes": [1, 1], "small": 0}
+{"at": "2026-12-30T02:28:25.589156+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 55, "assign": [71, 43], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.589586+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 56, "assign": [34, 96, 27, 37, 38, 71], "hidden": [2], "classes": [50], "small": 1}
+{"at": "2026-12-30T02:28:25.590276+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 57, "assign": [71, 61, 67, 98, 4, 65, 11], "hidden": [2], "classes": [1], "small": 0}
+{"at": "2026-12-30T02:28:25.592780+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 58, "assign": [71, 45, 53, 52], "hidden": [2], "classes": [36], "small": 1}
+{"at": "2026-12-30T02:28:25.593411+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 59, "assign": [4, 55, 71, 91, 24], "hidden": [0], "classes": [85], "small": 1}
+{"at": "2026-12-30T02:28:25.594210+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 60, "assign": [45, 53, 63, 83, 92, 61, 55, 59], "hidden": [6], "classes": [54], "small": 0}
+{"at": "2026-12-30T02:28:25.594681+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 61, "assign": [5, 71, 95], "hidden": [1], "classes": [9], "small": 0}
+{"at": "2026-12-30T02:28:25.595381+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 62, "assign": [34, 26, 16, 95, 25, 67, 5, 31, 43, 61, 84, 81, 76, 30, 75, 36], "hidden": [7, 2], "classes": [18, 20], "small": 1}
+{"at": "2026-12-30T02:28:25.596543+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 63, "assign": [71, 43, 5, 90, 81, 10, 24, 9, 53, 60, 58, 85, 93], "hidden": [10], "classes": [5], "small": 0}
+{"at": "2026-12-30T02:28:25.598537+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 64, "assign": [51, 92, 25, 12, 58, 31, 32, 19, 84, 76, 37, 68, 24, 43, 40, 45, 8, 60, 96, 56, 50, 98, 72, 67], "hidden": [6, 20, 8], "classes": [47, 47, 47], "small": 3}
+{"at": "2026-12-30T02:28:25.599045+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 65, "assign": [71], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.599520+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 66, "assign": [71, 58, 55, 91, 12, 27, 7], "hidden": [0], "classes": [6], "small": 0}
+{"at": "2026-12-30T02:28:25.600275+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 67, "assign": [12, 85, 51, 83, 64, 21, 87, 52, 2, 55, 32, 37, 81, 95, 89, 25, 20, 45, 72, 36], "hidden": [10, 13], "classes": [55, 55], "small": 0}
+{"at": "2026-12-30T02:28:25.603696+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 68, "assign": [71, 42, 27, 22, 51, 26], "hidden": [4], "classes": [1], "small": 0}
+{"at": "2026-12-30T02:28:25.604331+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 69, "assign": [61, 5, 98], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.604764+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 70, "assign": [71, 90], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.605189+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 71, "assign": [98, 61, 58, 21], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.605663+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 72, "assign": [4, 46, 61, 26, 98], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.606213+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 73, "assign": [59, 75, 2, 80, 61, 67, 95, 58], "hidden": [1], "classes": [49], "small": 0}
+{"at": "2026-12-30T02:28:25.606705+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 74, "assign": [71, 48, 37, 20, 75, 66, 34], "hidden": [4], "classes": [6], "small": 1}
+{"at": "2026-12-30T02:28:25.607224+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 75, "assign": [15, 75, 61, 92], "hidden": [2], "classes": [73], "small": 0}
+{"at": "2026-12-30T02:28:25.607761+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 76, "assign": [71, 90, 51, 91, 31, 97, 25, 34, 67], "hidden": [6], "classes": [1], "small": 1}
+{"at": "2026-12-30T02:28:25.608391+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 77, "assign": [87, 43, 74, 57, 35, 40, 59, 52, 28, 5, 73, 12, 50, 39, 17, 84], "hidden": [11, 12], "classes": [56, 56], "small": 1}
+{"at": "2026-12-30T02:28:25.609471+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 78, "assign": [71, 12, 77], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.609917+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 79, "assign": [], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.610289+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 80, "assign": [5], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.610810+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 81, "assign": [91, 71, 43, 98, 2], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.611552+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 82, "assign": [71, 66, 34, 47, 61, 90, 69, 84, 32, 65, 44, 37, 76, 36, 58, 87], "hidden": [14], "classes": [1], "small": 0}
+{"at": "2026-12-30T02:28:25.612096+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 83, "assign": [12, 51, 76, 72, 61, 98], "hidden": [3], "classes": [67], "small": 0}
+{"at": "2026-12-30T02:28:25.612462+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 84, "assign": [71, 90], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.613009+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 85, "assign": [5, 71], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.613409+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 86, "assign": [71, 72], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.614140+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 87, "assign": [61, 98, 45, 15, 35, 26, 90, 4, 6, 0, 8, 63, 76, 43, 57, 50, 32, 38], "hidden": [1, 9], "classes": [3, 2], "small": 0}
+{"at": "2026-12-30T02:28:25.614522+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 88, "assign": [5], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.615007+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 89, "assign": [71, 87, 6, 26], "hidden": [2], "classes": [16], "small": 1}
+{"at": "2026-12-30T02:28:25.615440+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 90, "assign": [92, 71], "hidden": [0], "classes": [16], "small": 0}
+{"at": "2026-12-30T02:28:25.618154+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 91, "assign": [89, 58, 67, 55, 37, 15, 71], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.619102+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 92, "assign": [61, 98], "hidden": [0], "classes": [79], "small": 0}
+{"at": "2026-12-30T02:28:25.619708+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 93, "assign": [98, 57, 81, 37, 71, 26, 91, 55, 67, 60, 35], "hidden": [7], "classes": [1], "small": 1}
+{"at": "2026-12-30T02:28:25.620360+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 94, "assign": [27, 98, 45, 51, 48, 26, 10, 5, 11, 58, 53, 63], "hidden": [1], "classes": [1], "small": 0}
+{"at": "2026-12-30T02:28:25.620800+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 95, "assign": [71, 95], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.621231+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 96, "assign": [87, 53, 92, 76], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.621775+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 97, "assign": [71, 67, 21, 48, 34, 58, 66, 5], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.622445+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 98, "assign": [72, 61, 71, 58, 31, 21, 83], "hidden": [3], "classes": [51], "small": 0}
+{"at": "2026-12-30T02:28:25.623006+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 99, "assign": [15, 71], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.624974+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 100, "assign": [71, 87, 75, 90, 12, 27, 2, 35, 76, 0, 8, 48, 18, 14, 41], "hidden": [0], "classes": [1], "small": 0}
+{"at": "2026-12-30T02:28:25.625495+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 101, "assign": [71, 72], "hidden": [0], "classes": [17], "small": 0}
+{"at": "2026-12-30T02:28:25.627992+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 102, "assign": [71, 55], "hidden": [1], "classes": [36], "small": 0}
+{"at": "2026-12-30T02:28:25.628483+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 103, "assign": [55, 2, 15, 75, 51], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.629125+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 104, "assign": [11, 43, 61, 42, 58, 67, 87, 41, 12, 34, 36, 35, 98], "hidden": [5, 7], "classes": [1, 1], "small": 0}
+{"at": "2026-12-30T02:28:25.629822+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 105, "assign": [90, 61, 60, 91, 34, 98], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.630306+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 106, "assign": [67, 98, 4, 60, 89, 90, 76], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.631208+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 107, "assign": [98, 45, 95, 37, 20], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.631698+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 108, "assign": [34, 87, 61, 88], "hidden": [3], "classes": [31], "small": 0}
+{"at": "2026-12-30T02:28:25.632237+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 109, "assign": [71, 95, 49, 37, 36, 50], "hidden": [0], "classes": [51], "small": 0}
+{"at": "2026-12-30T02:28:25.632608+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 110, "assign": [71], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.634291+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 111, "assign": [60, 27, 67, 0, 25, 13, 70, 98], "hidden": [5], "classes": [1], "small": 1}
+{"at": "2026-12-30T02:28:25.634715+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 112, "assign": [72, 71], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.635241+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 113, "assign": [58, 98, 71, 37], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.635635+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 114, "assign": [98, 37], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.636429+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 115, "assign": [71, 98, 34, 92, 75, 55, 57, 94, 80, 62, 22, 18, 31, 69, 35, 36], "hidden": [7], "classes": [1], "small": 1}
+{"at": "2026-12-30T02:28:25.636959+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 116, "assign": [71, 48, 87, 59], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.637363+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 117, "assign": [90, 81], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.637786+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 118, "assign": [61, 90], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.638388+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 119, "assign": [92, 48, 44, 67, 15, 91, 97, 27, 73, 30, 6, 49, 89, 26], "hidden": [9, 13], "classes": [1, 1], "small": 2}
+{"at": "2026-12-30T02:28:25.639205+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 120, "assign": [71, 98, 67, 24, 31, 47, 10, 85, 50, 70, 23, 69, 56, 55, 60, 51, 65, 95, 38, 25, 83, 35], "hidden": [15, 8], "classes": [9, 9], "small": 2}
+{"at": "2026-12-30T02:28:25.639932+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 121, "assign": [34, 36, 45, 67, 92, 90, 71, 55, 17, 73, 3, 93, 37, 80, 48, 8, 4, 94, 38, 98], "hidden": [9, 2], "classes": [8, 10], "small": 2}
+{"at": "2026-12-30T02:28:25.640308+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 122, "assign": [71], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.643884+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 123, "assign": [90, 43, 92, 71, 2, 47, 37], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.644519+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 124, "assign": [71, 12], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.645062+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 125, "assign": [20, 81, 98, 71, 87], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.645505+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 126, "assign": [71, 53, 2], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.645925+00:00", "phase": "fixed", "rank": 0, "epoch": null, "step": 127, "assign": [71], "hidden": [], "classes": [], "small": 0}
+{"at": "2026-12-30T02:28:25.653887+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 1, "images": [33, 2, 38, 99], "norm": 1.081339245173077}
+{"at": "2026-12-30T02:28:25.658139+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 2, "images": [63, 104, 4, 3], "norm": 1.109968526259798}
+{"at": "2026-12-30T02:28:25.662506+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 3, "images": [84, 94, 0, 50], "norm": 1.4700293665722262}
+{"at": "2026-12-30T02:28:25.666326+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 4, "images": [83, 24, 85, 76], "norm": 1.4147420790305998}
+{"at": "2026-12-30T02:28:25.669328+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 5, "images": [125, 25, 20, 117], "norm": 14.402810139850835}
+{"at": "2026-12-30T02:28:25.672322+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 6, "images": [124, 93, 51, 103], "norm": 4.455934728460155}
+{"at": "2026-12-30T02:28:25.680273+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 7, "images": [121, 86, 45, 18], "norm": 3.1285056098083017}
+{"at": "2026-12-30T02:28:25.685127+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 8, "images": [111, 28, 71, 37], "norm": 1.1815824513415587}
+{"at": "2026-12-30T02:28:25.687982+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 9, "images": [68, 127, 75, 27], "norm": 0.9432771565009876}
+{"at": "2026-12-30T02:28:25.691287+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 10, "images": [88, 115, 21, 79], "norm": 1.9888241580191366}
+{"at": "2026-12-30T02:28:25.696690+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 11, "images": [56, 73, 46, 87], "norm": 1.486447016381354}
+{"at": "2026-12-30T02:28:25.701508+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 12, "images": [100, 7, 81, 5], "norm": 2.1961661164704096}
+{"at": "2026-12-30T02:28:25.704588+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 13, "images": [26, 78, 110, 89], "norm": 1.0395887323990474}
+{"at": "2026-12-30T02:28:25.708679+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 14, "images": [105, 10, 59, 122], "norm": 4.907134192847695}
+{"at": "2026-12-30T02:28:25.714804+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 15, "images": [29, 69, 55, 52], "norm": 3.1326979881294625}
+{"at": "2026-12-30T02:28:25.718155+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 16, "images": [70, 42, 98, 17], "norm": 2.325744912458369}
+{"at": "2026-12-30T02:28:25.722887+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 17, "images": [39, 108, 118, 80], "norm": 3.145081429145355}
+{"at": "2026-12-30T02:28:25.727145+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 18, "images": [40, 90, 1, 72], "norm": 3.730468261418439}
+{"at": "2026-12-30T02:28:25.732241+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 19, "images": [101, 91, 119, 120], "norm": 4.912970789129183}
+{"at": "2026-12-30T02:28:25.735404+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 20, "images": [43, 96, 32, 61], "norm": 3.1815263531101188}
+{"at": "2026-12-30T02:28:25.738505+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 21, "images": [57, 82, 23, 123], "norm": 0.6846287405832828}
+{"at": "2026-12-30T02:28:25.746424+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 22, "images": [92, 15, 48, 60], "norm": 1.4485354934458947}
+{"at": "2026-12-30T02:28:25.750793+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 23, "images": [9, 62, 31, 95], "norm": 0.6355680529878386}
+{"at": "2026-12-30T02:28:25.754899+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 24, "images": [16, 44, 106, 67], "norm": 2.53851988259612}
+{"at": "2026-12-30T02:28:25.759760+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 25, "images": [34, 30, 58, 74], "norm": 1.7251254679740855}
+{"at": "2026-12-30T02:28:25.762950+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 26, "images": [112, 126, 54, 49], "norm": 4.097628811581191}
+{"at": "2026-12-30T02:28:25.767890+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 27, "images": [6, 102, 114, 11], "norm": 0.4835250781325933}
+{"at": "2026-12-30T02:28:25.772662+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 28, "images": [116, 41, 22, 19], "norm": 1.0587661346360466}
+{"at": "2026-12-30T02:28:25.776803+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 29, "images": [35, 64, 47, 113], "norm": 0.5254510583387945}
+{"at": "2026-12-30T02:28:25.781288+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 30, "images": [109, 12, 53, 107], "norm": 3.4423834308621153}
+{"at": "2026-12-30T02:28:25.786128+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 31, "images": [14, 13, 66, 36], "norm": 2.684353259142508}
+{"at": "2026-12-30T02:28:25.789528+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 32, "images": [97, 65, 77, 8], "norm": 2.2379853439375466}
+{"at": "2026-12-30T02:28:27.083192+00:00", "phase": "finish_test", "rank": 0, "epoch": null, "protocol": "N15"}
