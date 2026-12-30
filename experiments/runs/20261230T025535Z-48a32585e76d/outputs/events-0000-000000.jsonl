@@ -1,0 +1,288 @@
+{"at": "2026-12-30T02:55:43.436613+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 0, "index": 33, "nominal": [], "match": [71, 81, 2]}
+{"at": "2026-12-30T02:55:43.439654+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 0, "index": 2, "nominal": [], "match": [27, 41]}
+{"at": "2026-12-30T02:55:43.442861+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 0, "index": 38, "nominal": [1], "match": [72, 71]}
+{"at": "2026-12-30T02:55:43.445970+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 0, "index": 99, "nominal": [], "match": [72, 71]}
+{"at": "2026-12-30T02:55:43.451500+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 0, "norm": 2.9553608894348145, "loss": 0.7780727744102478}
+{"at": "2026-12-30T02:55:43.465193+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 1, "index": 63, "nominal": [11], "match": [71, 43, 55, 90, 81, 10, 40, 9, 78, 60, 93, 39]}
+{"at": "2026-12-30T02:55:43.467679+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 1, "index": 104, "nominal": [2, 3], "match": [2, 95, 58, 67, 87, 91, 12, 34, 21, 28, 98]}
+{"at": "2026-12-30T02:55:43.469986+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 1, "index": 4, "nominal": [5], "match": [14, 20, 91, 25, 71, 5, 64, 38, 6, 80, 41]}
+{"at": "2026-12-30T02:55:43.475302+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 1, "index": 3, "nominal": [], "match": [71, 92]}
+{"at": "2026-12-30T02:55:43.482877+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 1, "norm": 1.4684313535690308, "loss": 1.3881847858428955}
+{"at": "2026-12-30T02:55:43.488456+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 2, "index": 84, "nominal": [], "match": [98, 90]}
+{"at": "2026-12-30T02:55:43.490500+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 2, "index": 94, "nominal": [2], "match": [7, 98, 51, 15, 26, 92, 43, 32, 58, 53, 96]}
+{"at": "2026-12-30T02:55:43.494548+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 2, "index": 0, "nominal": [14, 8], "match": [90, 55, 67, 36, 13, 91, 87, 64, 21, 5, 80, 76, 84]}
+{"at": "2026-12-30T02:55:43.497217+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 2, "index": 50, "nominal": [], "match": [98, 61]}
+{"at": "2026-12-30T02:55:43.502589+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 2, "norm": 1.4271210432052612, "loss": 1.347367286682129}
+{"at": "2026-12-30T02:55:43.504842+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 3, "index": 83, "nominal": [2], "match": [34, 51, 72, 61, 98]}
+{"at": "2026-12-30T02:55:43.506598+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 3, "index": 24, "nominal": [4], "match": [45, 98, 55, 67, 5, 51, 12, 23]}
+{"at": "2026-12-30T02:55:43.508420+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 3, "index": 85, "nominal": [], "match": [5, 71]}
+{"at": "2026-12-30T02:55:43.510163+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 3, "index": 76, "nominal": [2], "match": [71, 90, 21, 38, 42, 25, 26, 15]}
+{"at": "2026-12-30T02:55:43.516294+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 3, "norm": 1.499695062637329, "loss": 0.7972056865692139}
+{"at": "2026-12-30T02:55:43.521396+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 4, "index": 125, "nominal": [], "match": [20, 81, 98, 90, 42]}
+{"at": "2026-12-30T02:55:43.523501+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 4, "index": 25, "nominal": [], "match": [71, 13]}
+{"at": "2026-12-30T02:55:43.525792+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 4, "index": 20, "nominal": [1], "match": [71, 63]}
+{"at": "2026-12-30T02:55:43.527869+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 4, "index": 117, "nominal": [], "match": [58, 35]}
+{"at": "2026-12-30T02:55:43.532114+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 4, "norm": 6.079803466796875, "loss": 1.0165982246398926}
+{"at": "2026-12-30T02:55:43.534916+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 5, "index": 124, "nominal": [], "match": [71, 12]}
+{"at": "2026-12-30T02:55:43.537361+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 5, "index": 93, "nominal": [2], "match": [98, 90, 27, 71, 9, 40, 65, 76, 60, 1]}
+{"at": "2026-12-30T02:55:43.540502+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 5, "index": 51, "nominal": [1], "match": [87, 90]}
+{"at": "2026-12-30T02:55:43.544129+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 5, "index": 103, "nominal": [], "match": [55, 54, 96, 39, 51]}
+{"at": "2026-12-30T02:55:43.551052+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 5, "norm": 2.0138309001922607, "loss": 2.0112264156341553}
+{"at": "2026-12-30T02:55:43.554520+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 6, "index": 121, "nominal": [3, 1], "match": [34, 58, 10, 90, 43, 55, 46, 24, 42, 83, 68, 80, 48, 8, 50, 1, 53, 98]}
+{"at": "2026-12-30T02:55:43.558282+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 6, "index": 86, "nominal": [], "match": [71, 72]}
+{"at": "2026-12-30T02:55:43.561130+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 6, "index": 45, "nominal": [10, 20], "match": [46, 4, 99, 40, 73, 61, 41, 98, 34, 91, 72, 35, 71, 84, 83, 48, 74, 21, 31, 96, 11]}
+{"at": "2026-12-30T02:55:43.563407+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 6, "index": 18, "nominal": [14, 15], "match": [11, 72, 9, 79, 98, 90, 87, 58, 43, 67, 0, 46, 81, 31, 54, 17]}
+{"at": "2026-12-30T02:55:43.568938+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 6, "norm": 1.82211434841156, "loss": 1.7433345317840576}
+{"at": "2026-12-30T02:55:43.572391+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 7, "index": 111, "nominal": [6], "match": [60, 27, 11, 48, 75, 33, 91]}
+{"at": "2026-12-30T02:55:43.574851+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 7, "index": 28, "nominal": [1], "match": [91, 28, 50, 37, 60, 92, 2]}
+{"at": "2026-12-30T02:55:43.577888+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 7, "index": 71, "nominal": [], "match": [98, 61, 58, 21]}
+{"at": "2026-12-30T02:55:43.580146+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 7, "index": 37, "nominal": [], "match": [71, 17]}
+{"at": "2026-12-30T02:55:43.585004+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 7, "norm": 2.5465972423553467, "loss": 1.5233113765716553}
+{"at": "2026-12-30T02:55:43.588324+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 8, "index": 68, "nominal": [3], "match": [71, 42, 27, 98, 41]}
+{"at": "2026-12-30T02:55:43.590605+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 8, "index": 127, "nominal": [], "match": [71]}
+{"at": "2026-12-30T02:55:43.592994+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 8, "index": 75, "nominal": [3], "match": [37, 98, 71]}
+{"at": "2026-12-30T02:55:43.594583+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 8, "index": 27, "nominal": [], "match": []}
+{"at": "2026-12-30T02:55:43.598429+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 8, "norm": 1.165804386138916, "loss": 0.5942757725715637}
+{"at": "2026-12-30T02:55:43.601585+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 9, "index": 88, "nominal": [], "match": [81]}
+{"at": "2026-12-30T02:55:43.605971+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 9, "index": 115, "nominal": [2], "match": [71, 98, 87, 24, 55, 57, 90, 80, 70, 22, 91, 43, 69, 4, 40]}
+{"at": "2026-12-30T02:55:43.608355+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 9, "index": 21, "nominal": [], "match": []}
+{"at": "2026-12-30T02:55:43.609807+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 9, "index": 79, "nominal": [], "match": []}
+{"at": "2026-12-30T02:55:43.612983+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 9, "norm": 1.2660460472106934, "loss": 0.701948344707489}
+{"at": "2026-12-30T02:55:43.615990+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 10, "index": 56, "nominal": [2], "match": [12, 84, 68, 7, 98]}
+{"at": "2026-12-30T02:55:43.618437+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 10, "index": 73, "nominal": [3], "match": [59, 75, 2, 61, 11, 95, 90]}
+{"at": "2026-12-30T02:55:43.621099+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 10, "index": 46, "nominal": [], "match": [98]}
+{"at": "2026-12-30T02:55:43.623471+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 10, "index": 87, "nominal": [0, 12], "match": [98, 45, 15, 6, 41, 94, 58, 1, 56, 49, 37, 72, 90, 35, 55, 31]}
+{"at": "2026-12-30T02:55:43.627277+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 10, "norm": 2.6119544506073, "loss": 1.6381564140319824}
+{"at": "2026-12-30T02:55:43.630080+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 11, "index": 100, "nominal": [4], "match": [71, 87, 75, 90, 27, 2, 35, 76, 44, 68, 67, 18, 95, 41]}
+{"at": "2026-12-30T02:55:43.632016+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 11, "index": 7, "nominal": [2], "match": [71, 27, 55, 44]}
+{"at": "2026-12-30T02:55:43.634406+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 11, "index": 81, "nominal": [], "match": [91, 71, 43, 98, 2]}
+{"at": "2026-12-30T02:55:43.636611+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 11, "index": 5, "nominal": [7], "match": [71, 75, 55, 65, 31, 78, 22]}
+{"at": "2026-12-30T02:55:43.641499+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 11, "norm": 0.5079662799835205, "loss": 1.3531322479248047}
+{"at": "2026-12-30T02:55:43.645101+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 12, "index": 26, "nominal": [1], "match": [81, 98, 37, 43, 73, 95, 89]}
+{"at": "2026-12-30T02:55:43.648277+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 12, "index": 78, "nominal": [], "match": [71, 80, 32]}
+{"at": "2026-12-30T02:55:43.650320+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 12, "index": 110, "nominal": [], "match": [71]}
+{"at": "2026-12-30T02:55:43.652145+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 12, "index": 89, "nominal": [2], "match": [71, 3, 64]}
+{"at": "2026-12-30T02:55:43.657141+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 12, "norm": 2.2036502361297607, "loss": 1.5391900539398193}
+{"at": "2026-12-30T02:55:43.660193+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 13, "index": 105, "nominal": [], "match": [90, 61, 60, 40, 69, 75]}
+{"at": "2026-12-30T02:55:43.663097+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 13, "index": 10, "nominal": [], "match": [36, 71, 81, 10]}
+{"at": "2026-12-30T02:55:43.667395+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 13, "index": 59, "nominal": [4], "match": [58, 38, 71, 40]}
+{"at": "2026-12-30T02:55:43.670427+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 13, "index": 122, "nominal": [], "match": [71]}
+{"at": "2026-12-30T02:55:43.675258+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 13, "norm": 4.47987174987793, "loss": 1.1559879779815674}
+{"at": "2026-12-30T02:55:43.680202+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 14, "index": 29, "nominal": [10, 9], "match": [88, 71, 92, 63, 11, 50, 58, 31, 91, 12, 87, 53, 47]}
+{"at": "2026-12-30T02:55:43.684087+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 14, "index": 69, "nominal": [], "match": [61, 5, 98]}
+{"at": "2026-12-30T02:55:43.687942+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 14, "index": 55, "nominal": [], "match": [71, 5]}
+{"at": "2026-12-30T02:55:43.690603+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 14, "index": 52, "nominal": [3], "match": [55, 71, 15, 65, 44, 88]}
+{"at": "2026-12-30T02:55:43.696132+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 14, "norm": 1.1249768733978271, "loss": 1.134472131729126}
+{"at": "2026-12-30T02:55:43.699193+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 15, "index": 70, "nominal": [], "match": [71, 25]}
+{"at": "2026-12-30T02:55:43.702084+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 15, "index": 42, "nominal": [3], "match": [12, 91, 43, 67, 60, 42, 90]}
+{"at": "2026-12-30T02:55:43.704855+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 15, "index": 98, "nominal": [2], "match": [72, 61, 89, 14, 21, 19]}
+{"at": "2026-12-30T02:55:43.708502+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 15, "index": 17, "nominal": [], "match": [67, 61, 71, 18, 98, 74, 91, 17, 80, 31]}
+{"at": "2026-12-30T02:55:43.713582+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 15, "norm": 2.1837053298950195, "loss": 1.0964124202728271}
+{"at": "2026-12-30T02:55:43.717308+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 16, "index": 39, "nominal": [9, 11], "match": [20, 61, 95, 98, 5, 53, 63, 76, 67, 40, 58, 68, 96, 48, 7, 33, 60, 54]}
+{"at": "2026-12-30T02:55:43.719852+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 16, "index": 108, "nominal": [3], "match": [86, 71, 61]}
+{"at": "2026-12-30T02:55:43.722162+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 16, "index": 118, "nominal": [], "match": [61, 94]}
+{"at": "2026-12-30T02:55:43.724140+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 16, "index": 80, "nominal": [], "match": [58]}
+{"at": "2026-12-30T02:55:43.728392+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 16, "norm": 1.0274291038513184, "loss": 1.091759443283081}
+{"at": "2026-12-30T02:55:43.730867+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 17, "index": 40, "nominal": [], "match": [87]}
+{"at": "2026-12-30T02:55:43.734291+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 17, "index": 90, "nominal": [1], "match": [21]}
+{"at": "2026-12-30T02:55:43.738061+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 17, "index": 1, "nominal": [1, 26, 30], "match": [47, 80, 43, 46, 57, 68, 74, 98, 48, 75, 20, 16, 63, 70, 39, 52, 14, 94, 93, 91, 40, 41, 51, 13, 2, 24, 50, 27, 90, 34, 1]}
+{"at": "2026-12-30T02:55:43.742278+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 17, "index": 72, "nominal": [], "match": [78, 46, 61, 26, 98]}
+{"at": "2026-12-30T02:55:43.750379+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 17, "norm": 1.7266061305999756, "loss": 1.558319091796875}
+{"at": "2026-12-30T02:55:43.753457+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 18, "index": 101, "nominal": [1], "match": [71]}
+{"at": "2026-12-30T02:55:43.756236+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 18, "index": 91, "nominal": [], "match": [58, 6, 2, 54, 37, 76, 71]}
+{"at": "2026-12-30T02:55:43.759161+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 18, "index": 119, "nominal": [4, 0], "match": [48, 0, 67, 75, 51, 81, 73, 29, 57, 38, 47, 80]}
+{"at": "2026-12-30T02:55:43.761462+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 18, "index": 120, "nominal": [15, 3], "match": [71, 98, 67, 31, 89, 21, 20, 58, 80, 86, 26, 56, 68, 53, 52, 95, 43, 6, 1, 14]}
+{"at": "2026-12-30T02:55:43.767286+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 18, "norm": 2.506990671157837, "loss": 1.716625690460205}
+{"at": "2026-12-30T02:55:43.769615+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 19, "index": 43, "nominal": [], "match": [74]}
+{"at": "2026-12-30T02:55:43.773005+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 19, "index": 96, "nominal": [], "match": [42, 53, 92, 76]}
+{"at": "2026-12-30T02:55:43.776389+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 19, "index": 32, "nominal": [], "match": [71]}
+{"at": "2026-12-30T02:55:43.779223+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 19, "index": 61, "nominal": [1], "match": [5, 95]}
+{"at": "2026-12-30T02:55:43.785231+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 19, "norm": 3.78106427192688, "loss": 1.0096505880355835}
+{"at": "2026-12-30T02:55:43.787910+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 20, "index": 57, "nominal": [2], "match": [71, 61, 98, 83, 65, 11]}
+{"at": "2026-12-30T02:55:43.790671+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 20, "index": 82, "nominal": [12], "match": [71, 96, 12, 47, 61, 25, 33, 49, 2, 65, 44, 37, 18, 58, 75]}
+{"at": "2026-12-30T02:55:43.793119+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 20, "index": 23, "nominal": [5], "match": [28, 60, 2, 11, 47]}
+{"at": "2026-12-30T02:55:43.795303+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 20, "index": 123, "nominal": [], "match": [90, 43, 20, 71, 2, 47, 37]}
+{"at": "2026-12-30T02:55:43.799701+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 20, "norm": 0.6572800874710083, "loss": 1.550889253616333}
+{"at": "2026-12-30T02:55:43.802336+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 21, "index": 92, "nominal": [0], "match": [98]}
+{"at": "2026-12-30T02:55:43.805909+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 21, "index": 15, "nominal": [], "match": [14, 42]}
+{"at": "2026-12-30T02:55:43.808212+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 21, "index": 48, "nominal": [11], "match": [2, 76, 5, 81, 67, 21, 86, 43, 50, 93, 80, 69, 18, 28]}
+{"at": "2026-12-30T02:55:43.810378+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 21, "index": 60, "nominal": [0], "match": [53, 8, 42, 95, 61, 55, 59]}
+{"at": "2026-12-30T02:55:43.814864+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 21, "norm": 3.90218186378479, "loss": 1.0573060512542725}
+{"at": "2026-12-30T02:55:43.817427+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 22, "index": 9, "nominal": [], "match": [90, 11]}
+{"at": "2026-12-30T02:55:43.820418+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 22, "index": 62, "nominal": [8, 0], "match": [40, 15, 90, 25, 67, 89, 81, 65, 55, 31, 76, 48, 10, 21]}
+{"at": "2026-12-30T02:55:43.823127+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 22, "index": 31, "nominal": [19, 20], "match": [20, 32, 11, 89, 76, 37, 45, 53, 71, 64, 12, 51, 42, 75, 26, 40, 74, 65, 21]}
+{"at": "2026-12-30T02:55:43.824884+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 22, "index": 95, "nominal": [], "match": [71, 95]}
+{"at": "2026-12-30T02:55:43.829143+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 22, "norm": 0.9601026773452759, "loss": 1.203067421913147}
+{"at": "2026-12-30T02:55:43.832414+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 23, "index": 16, "nominal": [0], "match": [4, 92]}
+{"at": "2026-12-30T02:55:43.834552+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 23, "index": 44, "nominal": [], "match": [20, 71, 95]}
+{"at": "2026-12-30T02:55:43.839242+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 23, "index": 106, "nominal": [], "match": [67, 98, 42, 60, 38, 90, 76]}
+{"at": "2026-12-30T02:55:43.841986+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 23, "index": 67, "nominal": [11, 5], "match": [12, 85, 51, 3, 99, 87, 43, 2, 27, 32, 35, 47, 89, 94, 80, 45, 72, 36]}
+{"at": "2026-12-30T02:55:43.846552+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 23, "norm": 4.2563652992248535, "loss": 0.8421865701675415}
+{"at": "2026-12-30T02:55:43.849451+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 24, "index": 34, "nominal": [3, 15], "match": [99, 61, 68, 48, 67, 27, 89, 71, 98, 36, 91, 26, 86, 77, 84]}
+{"at": "2026-12-30T02:55:43.852160+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 24, "index": 30, "nominal": [], "match": [71, 67, 12]}
+{"at": "2026-12-30T02:55:43.854436+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 24, "index": 58, "nominal": [3], "match": [71, 42, 27]}
+{"at": "2026-12-30T02:55:43.857156+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 24, "index": 74, "nominal": [5], "match": [71, 67, 37, 10, 21, 36]}
+{"at": "2026-12-30T02:55:43.861872+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 24, "norm": 2.0865557193756104, "loss": 1.1686453819274902}
+{"at": "2026-12-30T02:55:43.865448+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 25, "index": 112, "nominal": [], "match": [72, 87]}
+{"at": "2026-12-30T02:55:43.867928+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 25, "index": 126, "nominal": [], "match": [71, 4, 88]}
+{"at": "2026-12-30T02:55:43.870992+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 25, "index": 54, "nominal": [16, 14], "match": [5, 90, 81, 24, 67, 36, 69, 56, 37, 73, 44, 55, 85, 13, 88]}
+{"at": "2026-12-30T02:55:43.874180+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 25, "index": 49, "nominal": [], "match": [2, 27]}
+{"at": "2026-12-30T02:55:43.879927+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 25, "norm": 2.195932626724243, "loss": 1.1780319213867188}
+{"at": "2026-12-30T02:55:43.883884+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 26, "index": 6, "nominal": [], "match": [43, 12, 92, 45]}
+{"at": "2026-12-30T02:55:43.887904+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 26, "index": 102, "nominal": [0], "match": [55]}
+{"at": "2026-12-30T02:55:43.890462+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 26, "index": 114, "nominal": [], "match": [98, 37]}
+{"at": "2026-12-30T02:55:43.894404+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 26, "index": 11, "nominal": [3], "match": [61, 75, 36, 10, 80, 94, 39]}
+{"at": "2026-12-30T02:55:43.899239+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 26, "norm": 4.089749336242676, "loss": 0.9622818231582642}
+{"at": "2026-12-30T02:55:43.904673+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 27, "index": 116, "nominal": [], "match": [71, 24, 87, 59]}
+{"at": "2026-12-30T02:55:43.908384+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 27, "index": 41, "nominal": [0], "match": [92, 61, 41, 45, 50, 63, 98]}
+{"at": "2026-12-30T02:55:43.912540+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 27, "index": 22, "nominal": [5], "match": [67, 45, 87, 43, 92, 79]}
+{"at": "2026-12-30T02:55:43.915485+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 27, "index": 19, "nominal": [], "match": [71, 5]}
+{"at": "2026-12-30T02:55:43.921372+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 27, "norm": 0.5453097224235535, "loss": 1.1743910312652588}
+{"at": "2026-12-30T02:55:43.926531+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 28, "index": 35, "nominal": [], "match": [67, 43, 11, 21, 25, 61, 95]}
+{"at": "2026-12-30T02:55:43.930761+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 28, "index": 64, "nominal": [8, 11, 20], "match": [51, 92, 25, 12, 57, 31, 55, 60, 7, 19, 93, 52, 33, 35, 50, 8, 63, 68, 10, 72, 11]}
+{"at": "2026-12-30T02:55:43.934169+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 28, "index": 47, "nominal": [8], "match": [98, 31, 58, 27, 18, 88, 68, 50]}
+{"at": "2026-12-30T02:55:43.936575+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 28, "index": 113, "nominal": [], "match": [90, 98, 71, 45]}
+{"at": "2026-12-30T02:55:43.945356+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 28, "norm": 1.2428878545761108, "loss": 1.4749951362609863}
+{"at": "2026-12-30T02:55:43.950198+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 29, "index": 109, "nominal": [0], "match": [43, 49, 27, 33, 50]}
+{"at": "2026-12-30T02:55:43.954465+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 29, "index": 12, "nominal": [], "match": [98, 89, 61]}
+{"at": "2026-12-30T02:55:43.957384+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 29, "index": 53, "nominal": [1], "match": [42, 47, 92, 74, 54, 7, 55, 98]}
+{"at": "2026-12-30T02:55:43.962501+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 29, "index": 107, "nominal": [], "match": [98, 60, 43, 37, 21]}
+{"at": "2026-12-30T02:55:43.968146+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 29, "norm": 1.334504246711731, "loss": 2.6280598640441895}
+{"at": "2026-12-30T02:55:43.973808+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 30, "index": 14, "nominal": [0], "match": [61, 98]}
+{"at": "2026-12-30T02:55:43.977614+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 30, "index": 13, "nominal": [14], "match": [98, 18, 20, 39, 63, 76, 37, 68, 45, 90, 44, 35, 41, 8]}
+{"at": "2026-12-30T02:55:43.980203+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 30, "index": 66, "nominal": [2], "match": [71, 5, 21, 12, 27, 55]}
+{"at": "2026-12-30T02:55:43.983642+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 30, "index": 36, "nominal": [5], "match": [41, 13, 27, 52, 92]}
+{"at": "2026-12-30T02:55:43.991282+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 30, "norm": 2.643385410308838, "loss": 1.3889456987380981}
+{"at": "2026-12-30T02:55:43.996410+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 31, "index": 97, "nominal": [], "match": [71, 55, 21, 11, 12, 58, 66, 5]}
+{"at": "2026-12-30T02:55:43.999380+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 31, "index": 65, "nominal": [], "match": [45]}
+{"at": "2026-12-30T02:55:44.003168+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 31, "index": 77, "nominal": [8, 3], "match": [98, 5, 10, 35, 33, 59, 88, 81, 18, 36, 50, 46, 17, 96]}
+{"at": "2026-12-30T02:55:44.007081+00:00", "phase": "mask", "rank": 0, "epoch": null, "step": 31, "index": 8, "nominal": [], "match": [61, 90, 99, 26]}
+{"at": "2026-12-30T02:55:44.012527+00:00", "phase": "step", "rank": 0, "epoch": null, "step": 31, "norm": 1.2943367958068848, "loss": 1.3194806575775146}
+{"at": "2026-12-30T02:55:44.078597+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 0, "image": 93314, "hit": 7, "n": 12, "slots": [0, 1, 2, 3, 4, 5, 6, 20, 26, 61, 75, 79], "targets": [3, 6, 4, 8, 9, 10, 11, 2, 1, 0, 5, 7]}
+{"at": "2026-12-30T02:55:44.083090+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 1, "image": 362642, "hit": 2, "n": 2, "slots": [19, 90], "targets": [1, 0]}
+{"at": "2026-12-30T02:55:44.086210+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 2, "image": 420308, "hit": 3, "n": 3, "slots": [36, 61, 87], "targets": [2, 0, 1]}
+{"at": "2026-12-30T02:55:44.090091+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 3, "image": 570360, "hit": 1, "n": 7, "slots": [0, 1, 2, 3, 4, 5, 45], "targets": [0, 1, 2, 3, 4, 6, 5]}
+{"at": "2026-12-30T02:55:44.092888+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 4, "image": 291528, "hit": 5, "n": 6, "slots": [0, 37, 42, 89, 95, 98], "targets": [4, 1, 2, 3, 0, 5]}
+{"at": "2026-12-30T02:55:44.094336+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 5, "image": 10991, "hit": 3, "n": 8, "slots": [0, 1, 2, 3, 4, 73, 74, 95], "targets": [2, 4, 5, 6, 7, 3, 1, 0]}
+{"at": "2026-12-30T02:55:44.095787+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 6, "image": 241026, "hit": 1, "n": 1, "slots": [92], "targets": [0]}
+{"at": "2026-12-30T02:55:44.097911+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 7, "image": 251750, "hit": 2, "n": 2, "slots": [90, 95], "targets": [0, 1]}
+{"at": "2026-12-30T02:55:44.099037+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 8, "image": 156069, "hit": 3, "n": 3, "slots": [24, 61, 71], "targets": [0, 2, 1]}
+{"at": "2026-12-30T02:55:44.100621+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 9, "image": 527022, "hit": 1, "n": 16, "slots": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 60], "targets": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 10]}
+{"at": "2026-12-30T02:55:44.102055+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 10, "image": 216160, "hit": 3, "n": 4, "slots": [0, 67, 71, 76], "targets": [2, 1, 3, 0]}
+{"at": "2026-12-30T02:55:44.104057+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 11, "image": 200710, "hit": 7, "n": 7, "slots": [4, 55, 71, 72, 87, 95, 97], "targets": [5, 1, 4, 0, 3, 2, 6]}
+{"at": "2026-12-30T02:55:44.105755+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 12, "image": 446834, "hit": 6, "n": 8, "slots": [0, 1, 31, 33, 45, 67, 71, 80], "targets": [1, 6, 4, 0, 3, 7, 2, 5]}
+{"at": "2026-12-30T02:55:44.110390+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 13, "image": 308487, "hit": 20, "n": 28, "slots": [0, 1, 2, 3, 4, 5, 6, 7, 12, 24, 27, 31, 37, 39, 45, 48, 52, 59, 68, 71, 73, 76, 79, 87, 89, 90, 92, 98], "targets": [17, 18, 20, 22, 23, 25, 26, 27, 11, 6, 5, 4, 13, 19, 12, 15, 7, 8, 24, 9, 0, 14, 21, 16, 3, 2, 1, 10]}
+{"at": "2026-12-30T02:55:44.112368+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 14, "image": 458083, "hit": 2, "n": 2, "slots": [71, 73], "targets": [0, 1]}
+{"at": "2026-12-30T02:55:44.384890+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 15, "image": 187396, "hit": 11, "n": 16, "slots": [0, 1, 2, 3, 4, 5, 14, 19, 34, 44, 60, 71, 78, 90, 91, 94], "targets": [4, 5, 1, 6, 13, 15, 8, 14, 7, 3, 9, 0, 10, 11, 12, 2]}
+{"at": "2026-12-30T02:55:44.386683+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 16, "image": 215170, "hit": 11, "n": 13, "slots": [0, 1, 5, 12, 15, 20, 49, 55, 57, 61, 88, 94, 95], "targets": [4, 8, 10, 11, 12, 2, 7, 5, 3, 0, 1, 9, 6]}
+{"at": "2026-12-30T02:55:44.388720+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 17, "image": 239398, "hit": 2, "n": 2, "slots": [27, 92], "targets": [1, 0]}
+{"at": "2026-12-30T02:55:44.391938+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 18, "image": 316332, "hit": 1, "n": 2, "slots": [0, 12], "targets": [1, 0]}
+{"at": "2026-12-30T02:55:44.393826+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 19, "image": 174751, "hit": 5, "n": 5, "slots": [36, 50, 61, 71, 74], "targets": [3, 0, 2, 1, 4]}
+{"at": "2026-12-30T02:55:44.394996+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 20, "image": 8339, "hit": 12, "n": 18, "slots": [0, 1, 2, 3, 4, 5, 6, 7, 8, 19, 27, 36, 52, 67, 75, 78, 80, 92], "targets": [0, 11, 1, 12, 9, 14, 15, 16, 17, 13, 7, 5, 2, 8, 6, 10, 3, 4]}
+{"at": "2026-12-30T02:55:44.396846+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 21, "image": 271092, "hit": 1, "n": 1, "slots": [99], "targets": [0]}
+{"at": "2026-12-30T02:55:44.400018+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 22, "image": 391656, "hit": 6, "n": 6, "slots": [10, 41, 42, 61, 93, 98], "targets": [3, 5, 4, 1, 2, 0]}
+{"at": "2026-12-30T02:55:44.401492+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 23, "image": 160669, "hit": 13, "n": 15, "slots": [0, 1, 4, 5, 12, 26, 36, 42, 44, 61, 67, 75, 91, 97, 98], "targets": [9, 11, 7, 4, 1, 0, 10, 14, 13, 5, 6, 12, 2, 8, 3]}
+{"at": "2026-12-30T02:55:44.405893+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 24, "image": 24351, "hit": 2, "n": 2, "slots": [20, 71], "targets": [1, 0]}
+{"at": "2026-12-30T02:55:44.407615+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 25, "image": 345417, "hit": 12, "n": 15, "slots": [0, 1, 2, 3, 18, 38, 40, 43, 47, 55, 57, 71, 77, 98, 99], "targets": [2, 10, 4, 14, 7, 13, 8, 9, 12, 5, 11, 0, 3, 1, 6]}
+{"at": "2026-12-30T02:55:44.408882+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 26, "image": 2732, "hit": 4, "n": 14, "slots": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 43, 71, 75], "targets": [3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 2, 1, 0, 5]}
+{"at": "2026-12-30T02:55:44.409982+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 27, "image": 433259, "hit": 7, "n": 7, "slots": [6, 19, 59, 65, 67, 71, 98], "targets": [5, 0, 1, 6, 4, 3, 2]}
+{"at": "2026-12-30T02:55:44.410994+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 28, "image": 481856, "hit": 3, "n": 3, "slots": [5, 21, 61], "targets": [0, 1, 2]}
+{"at": "2026-12-30T02:55:44.412045+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 29, "image": 451674, "hit": 9, "n": 9, "slots": [6, 12, 22, 25, 36, 65, 71, 83, 92], "targets": [7, 4, 8, 3, 6, 1, 0, 5, 2]}
+{"at": "2026-12-30T02:55:44.413991+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 30, "image": 245227, "hit": 11, "n": 15, "slots": [0, 1, 2, 3, 4, 5, 12, 21, 34, 51, 58, 61, 76, 90, 95], "targets": [0, 3, 5, 6, 4, 8, 7, 11, 12, 13, 9, 1, 2, 10, 14]}
+{"at": "2026-12-30T02:55:44.415679+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 31, "image": 347359, "hit": 4, "n": 4, "slots": [5, 41, 71, 91], "targets": [1, 2, 0, 3]}
+{"at": "2026-12-30T02:55:44.417673+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 32, "image": 344031, "hit": 8, "n": 11, "slots": [0, 1, 2, 11, 20, 26, 35, 38, 61, 90, 98], "targets": [4, 8, 9, 7, 10, 6, 5, 0, 3, 2, 1]}
+{"at": "2026-12-30T02:55:44.418723+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 33, "image": 561054, "hit": 2, "n": 2, "slots": [71, 72], "targets": [1, 0]}
+{"at": "2026-12-30T02:55:44.420038+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 34, "image": 142942, "hit": 3, "n": 11, "slots": [0, 1, 2, 3, 4, 5, 6, 7, 58, 61, 98], "targets": [3, 4, 5, 6, 7, 8, 9, 10, 2, 0, 1]}
+{"at": "2026-12-30T02:55:44.422353+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 35, "image": 77854, "hit": 5, "n": 11, "slots": [0, 1, 2, 3, 4, 5, 41, 67, 72, 87, 92], "targets": [3, 6, 7, 8, 9, 10, 5, 2, 0, 1, 4]}
+{"at": "2026-12-30T02:55:44.424124+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 36, "image": 71807, "hit": 5, "n": 5, "slots": [4, 16, 32, 71, 75], "targets": [0, 2, 4, 1, 3]}
+{"at": "2026-12-30T02:55:44.425379+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 37, "image": 417729, "hit": 3, "n": 4, "slots": [0, 52, 58, 71], "targets": [2, 1, 3, 0]}
+{"at": "2026-12-30T02:55:44.427313+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 38, "image": 377716, "hit": 11, "n": 17, "slots": [0, 1, 2, 3, 4, 5, 11, 12, 27, 42, 46, 69, 84, 86, 91, 92, 95], "targets": [1, 2, 6, 8, 14, 16, 5, 9, 7, 0, 13, 11, 15, 10, 12, 4, 3]}
+{"at": "2026-12-30T02:55:44.429804+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 39, "image": 421648, "hit": 9, "n": 13, "slots": [0, 1, 2, 3, 6, 11, 12, 61, 69, 76, 81, 87, 92], "targets": [3, 7, 9, 11, 5, 10, 1, 0, 8, 12, 4, 6, 2]}
+{"at": "2026-12-30T02:55:44.431240+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 40, "image": 46055, "hit": 4, "n": 4, "slots": [55, 92, 93, 96], "targets": [1, 0, 2, 3]}
+{"at": "2026-12-30T02:55:44.432678+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 41, "image": 344187, "hit": 5, "n": 5, "slots": [12, 27, 40, 65, 71], "targets": [3, 2, 4, 0, 1]}
+{"at": "2026-12-30T02:55:44.434501+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 42, "image": 4246, "hit": 5, "n": 12, "slots": [0, 1, 2, 3, 4, 5, 6, 12, 18, 35, 90, 92], "targets": [1, 4, 5, 7, 8, 9, 11, 10, 6, 3, 0, 2]}
+{"at": "2026-12-30T02:55:44.435647+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 43, "image": 310683, "hit": 1, "n": 1, "slots": [71], "targets": [0]}
+{"at": "2026-12-30T02:55:44.437095+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 44, "image": 501762, "hit": 2, "n": 2, "slots": [55, 71], "targets": [1, 0]}
+{"at": "2026-12-30T02:55:44.438410+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 45, "image": 496575, "hit": 19, "n": 26, "slots": [0, 1, 2, 3, 4, 5, 6, 7, 12, 37, 39, 45, 48, 49, 52, 55, 60, 63, 67, 74, 77, 83, 90, 91, 92, 98], "targets": [4, 10, 14, 20, 17, 22, 23, 24, 18, 9, 16, 0, 2, 25, 21, 6, 12, 13, 1, 5, 15, 8, 3, 7, 19, 11]}
+{"at": "2026-12-30T02:55:44.440045+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 46, "image": 491140, "hit": 3, "n": 3, "slots": [71, 72, 90], "targets": [0, 1, 2]}
+{"at": "2026-12-30T02:55:44.441493+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 47, "image": 542081, "hit": 5, "n": 5, "slots": [42, 43, 55, 58, 75], "targets": [2, 0, 1, 4, 3]}
+{"at": "2026-12-30T02:55:44.442980+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 48, "image": 240263, "hit": 1, "n": 4, "slots": [0, 1, 2, 4], "targets": [0, 2, 3, 1]}
+{"at": "2026-12-30T02:55:44.444395+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 49, "image": 425117, "hit": 13, "n": 15, "slots": [0, 1, 12, 26, 36, 37, 41, 43, 44, 67, 87, 88, 90, 92, 93], "targets": [3, 6, 2, 9, 13, 12, 10, 5, 8, 0, 1, 11, 4, 7, 14]}
+{"at": "2026-12-30T02:55:44.445807+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 50, "image": 315403, "hit": 7, "n": 8, "slots": [0, 42, 43, 53, 58, 75, 76, 98], "targets": [5, 7, 6, 4, 0, 3, 2, 1]}
+{"at": "2026-12-30T02:55:44.447299+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 51, "image": 514416, "hit": 2, "n": 2, "slots": [71, 85], "targets": [1, 0]}
+{"at": "2026-12-30T02:55:44.448542+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 52, "image": 202856, "hit": 3, "n": 3, "slots": [53, 61, 75], "targets": [1, 0, 2]}
+{"at": "2026-12-30T02:55:44.450559+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 53, "image": 217039, "hit": 1, "n": 1, "slots": [71], "targets": [0]}
+{"at": "2026-12-30T02:55:44.452165+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 54, "image": 271422, "hit": 3, "n": 3, "slots": [47, 71, 75], "targets": [1, 0, 2]}
+{"at": "2026-12-30T02:55:44.453515+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 55, "image": 476575, "hit": 10, "n": 26, "slots": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 28, 34, 44, 54, 64, 92, 93], "targets": [1, 2, 5, 6, 7, 8, 10, 11, 14, 19, 17, 18, 16, 20, 9, 22, 21, 24, 25, 12, 4, 13, 3, 23, 0, 15]}
+{"at": "2026-12-30T02:55:44.455291+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 56, "image": 528468, "hit": 1, "n": 1, "slots": [71], "targets": [0]}
+{"at": "2026-12-30T02:55:44.456416+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 57, "image": 570775, "hit": 4, "n": 4, "slots": [25, 61, 81, 91], "targets": [1, 2, 3, 0]}
+{"at": "2026-12-30T02:55:44.458002+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 58, "image": 535226, "hit": 1, "n": 1, "slots": [71], "targets": [0]}
+{"at": "2026-12-30T02:55:44.459040+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 59, "image": 379529, "hit": 1, "n": 1, "slots": [37], "targets": [0]}
+{"at": "2026-12-30T02:55:44.460224+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 60, "image": 481894, "hit": 13, "n": 15, "slots": [0, 1, 2, 12, 27, 37, 42, 43, 46, 60, 71, 79, 91, 96, 99], "targets": [2, 13, 10, 14, 1, 3, 11, 0, 5, 7, 12, 9, 4, 8, 6]}
+{"at": "2026-12-30T02:55:44.461717+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 61, "image": 22270, "hit": 1, "n": 1, "slots": [61], "targets": [0]}
+{"at": "2026-12-30T02:55:44.463425+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 62, "image": 416741, "hit": 2, "n": 2, "slots": [43, 98], "targets": [1, 0]}
+{"at": "2026-12-30T02:55:44.466079+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 63, "image": 319591, "hit": 4, "n": 4, "slots": [5, 42, 55, 67], "targets": [1, 0, 3, 2]}
+{"at": "2026-12-30T02:55:44.467373+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 64, "image": 218294, "hit": 3, "n": 3, "slots": [5, 57, 71], "targets": [2, 0, 1]}
+{"at": "2026-12-30T02:55:44.468850+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 65, "image": 580264, "hit": 8, "n": 8, "slots": [18, 36, 46, 61, 64, 72, 92, 99], "targets": [7, 3, 5, 1, 6, 2, 0, 4]}
+{"at": "2026-12-30T02:55:44.470802+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 66, "image": 252160, "hit": 1, "n": 1, "slots": [92], "targets": [0]}
+{"at": "2026-12-30T02:55:44.471960+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 67, "image": 85085, "hit": 3, "n": 3, "slots": [37, 57, 90], "targets": [2, 1, 0]}
+{"at": "2026-12-30T02:55:44.474015+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 68, "image": 121891, "hit": 2, "n": 2, "slots": [27, 71], "targets": [1, 0]}
+{"at": "2026-12-30T02:55:44.475165+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 69, "image": 168817, "hit": 2, "n": 3, "slots": [0, 71, 92], "targets": [2, 0, 1]}
+{"at": "2026-12-30T02:55:44.476414+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 70, "image": 404826, "hit": 4, "n": 7, "slots": [0, 1, 2, 19, 33, 80, 81], "targets": [0, 2, 3, 1, 5, 6, 4]}
+{"at": "2026-12-30T02:55:44.477813+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 71, "image": 498368, "hit": 13, "n": 14, "slots": [0, 9, 21, 31, 35, 37, 42, 46, 51, 55, 71, 90, 91, 95], "targets": [9, 8, 11, 10, 5, 3, 7, 12, 6, 2, 0, 4, 1, 13]}
+{"at": "2026-12-30T02:55:44.479169+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 72, "image": 393227, "hit": 2, "n": 2, "slots": [71, 95], "targets": [0, 1]}
+{"at": "2026-12-30T02:55:44.480687+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 73, "image": 263901, "hit": 2, "n": 2, "slots": [2, 74], "targets": [1, 0]}
+{"at": "2026-12-30T02:55:44.482335+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 74, "image": 99626, "hit": 3, "n": 3, "slots": [27, 59, 98], "targets": [1, 2, 0]}
+{"at": "2026-12-30T02:55:44.484362+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 75, "image": 566499, "hit": 8, "n": 8, "slots": [2, 26, 45, 46, 53, 71, 92, 98], "targets": [4, 1, 0, 6, 5, 2, 3, 7]}
+{"at": "2026-12-30T02:55:44.485605+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 76, "image": 89931, "hit": 6, "n": 6, "slots": [31, 36, 45, 57, 71, 80], "targets": [0, 2, 4, 1, 3, 5]}
+{"at": "2026-12-30T02:55:44.487101+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 77, "image": 209718, "hit": 4, "n": 5, "slots": [0, 20, 61, 63, 91], "targets": [2, 3, 0, 4, 1]}
+{"at": "2026-12-30T02:55:44.488181+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 78, "image": 73650, "hit": 1, "n": 1, "slots": [98], "targets": [0]}
+{"at": "2026-12-30T02:55:44.490576+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 79, "image": 152785, "hit": 7, "n": 7, "slots": [12, 43, 46, 55, 67, 71, 75], "targets": [6, 2, 5, 1, 0, 3, 4]}
+{"at": "2026-12-30T02:55:44.492398+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 80, "image": 511642, "hit": 3, "n": 4, "slots": [0, 27, 71, 98], "targets": [3, 0, 2, 1]}
+{"at": "2026-12-30T02:55:44.493780+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 81, "image": 382890, "hit": 2, "n": 2, "slots": [71, 98], "targets": [0, 1]}
+{"at": "2026-12-30T02:55:44.495384+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 82, "image": 305690, "hit": 2, "n": 2, "slots": [61, 72], "targets": [1, 0]}
+{"at": "2026-12-30T02:55:44.497073+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 83, "image": 462908, "hit": 4, "n": 5, "slots": [0, 61, 76, 87, 92], "targets": [3, 4, 1, 2, 0]}
+{"at": "2026-12-30T02:55:44.498261+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 84, "image": 120987, "hit": 2, "n": 2, "slots": [5, 97], "targets": [0, 1]}
+{"at": "2026-12-30T02:55:44.499351+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 85, "image": 102555, "hit": 8, "n": 14, "slots": [0, 1, 2, 3, 4, 5, 13, 27, 42, 50, 55, 56, 70, 71], "targets": [0, 2, 3, 5, 7, 9, 6, 12, 4, 13, 10, 11, 8, 1]}
+{"at": "2026-12-30T02:55:44.500551+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 86, "image": 399353, "hit": 2, "n": 2, "slots": [43, 45], "targets": [0, 1]}
+{"at": "2026-12-30T02:55:44.502181+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 87, "image": 340200, "hit": 6, "n": 7, "slots": [0, 32, 52, 76, 89, 93, 98], "targets": [4, 3, 2, 6, 0, 5, 1]}
+{"at": "2026-12-30T02:55:44.504282+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 88, "image": 200583, "hit": 4, "n": 4, "slots": [14, 43, 67, 75], "targets": [3, 1, 2, 0]}
+{"at": "2026-12-30T02:55:44.505860+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 89, "image": 83325, "hit": 1, "n": 1, "slots": [90], "targets": [0]}
+{"at": "2026-12-30T02:55:44.507529+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 90, "image": 139230, "hit": 9, "n": 11, "slots": [0, 1, 34, 43, 58, 61, 67, 71, 73, 75, 90], "targets": [9, 10, 8, 0, 5, 2, 6, 7, 1, 4, 3]}
+{"at": "2026-12-30T02:55:44.511232+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 91, "image": 241911, "hit": 5, "n": 7, "slots": [0, 1, 2, 67, 70, 71, 72], "targets": [4, 2, 6, 0, 3, 1, 5]}
+{"at": "2026-12-30T02:55:44.513116+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 92, "image": 462802, "hit": 2, "n": 2, "slots": [52, 71], "targets": [1, 0]}
+{"at": "2026-12-30T02:55:44.514942+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 93, "image": 311637, "hit": 5, "n": 5, "slots": [4, 12, 61, 84, 88], "targets": [4, 2, 0, 1, 3]}
+{"at": "2026-12-30T02:55:44.516057+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 94, "image": 450581, "hit": 5, "n": 9, "slots": [0, 1, 2, 3, 52, 57, 71, 81, 92], "targets": [2, 4, 6, 7, 1, 8, 3, 5, 0]}
+{"at": "2026-12-30T02:55:44.517510+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 95, "image": 371392, "hit": 12, "n": 13, "slots": [0, 2, 3, 20, 40, 47, 61, 68, 80, 83, 95, 96, 98], "targets": [12, 0, 7, 8, 2, 10, 5, 6, 9, 3, 11, 1, 4]}
+{"at": "2026-12-30T02:55:44.519092+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 96, "image": 567290, "hit": 6, "n": 7, "slots": [0, 8, 15, 39, 66, 80, 96], "targets": [3, 1, 0, 4, 2, 6, 5]}
+{"at": "2026-12-30T02:55:44.520434+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 97, "image": 258815, "hit": 3, "n": 3, "slots": [55, 57, 98], "targets": [2, 0, 1]}
+{"at": "2026-12-30T02:55:44.523211+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 98, "image": 463924, "hit": 4, "n": 4, "slots": [14, 41, 81, 85], "targets": [2, 0, 1, 3]}
+{"at": "2026-12-30T02:55:44.525134+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 99, "image": 364464, "hit": 1, "n": 1, "slots": [45], "targets": [0]}
+{"at": "2026-12-30T02:55:44.526860+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 100, "image": 391139, "hit": 2, "n": 2, "slots": [59, 71], "targets": [1, 0]}
+{"at": "2026-12-30T02:55:44.527943+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 101, "image": 234685, "hit": 3, "n": 3, "slots": [27, 63, 71], "targets": [1, 2, 0]}
+{"at": "2026-12-30T02:55:44.529192+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 102, "image": 311041, "hit": 3, "n": 4, "slots": [0, 20, 43, 59], "targets": [2, 0, 1, 3]}
+{"at": "2026-12-30T02:55:44.530769+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 103, "image": 324051, "hit": 2, "n": 2, "slots": [71, 92], "targets": [1, 0]}
+{"at": "2026-12-30T02:55:44.532149+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 104, "image": 500408, "hit": 3, "n": 3, "slots": [58, 60, 71], "targets": [2, 0, 1]}
+{"at": "2026-12-30T02:55:44.533806+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 105, "image": 101283, "hit": 2, "n": 2, "slots": [67, 98], "targets": [0, 1]}
+{"at": "2026-12-30T02:55:44.535222+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 106, "image": 470975, "hit": 12, "n": 13, "slots": [0, 1, 2, 5, 8, 12, 17, 35, 47, 53, 67, 90, 98], "targets": [6, 11, 12, 3, 1, 9, 7, 2, 4, 0, 8, 10, 5]}
+{"at": "2026-12-30T02:55:44.536799+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 107, "image": 185070, "hit": 1, "n": 1, "slots": [71], "targets": [0]}
+{"at": "2026-12-30T02:55:44.538617+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 108, "image": 419226, "hit": 2, "n": 2, "slots": [61, 91], "targets": [1, 0]}
+{"at": "2026-12-30T02:55:44.539932+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 109, "image": 242376, "hit": 4, "n": 4, "slots": [55, 58, 71, 75], "targets": [1, 3, 0, 2]}
+{"at": "2026-12-30T02:55:44.541209+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 110, "image": 156572, "hit": 5, "n": 6, "slots": [0, 12, 40, 61, 90, 98], "targets": [5, 0, 2, 1, 4, 3]}
+{"at": "2026-12-30T02:55:44.544139+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 111, "image": 334032, "hit": 6, "n": 7, "slots": [0, 12, 27, 41, 67, 87, 92], "targets": [6, 4, 3, 1, 5, 0, 2]}
+{"at": "2026-12-30T02:55:44.545832+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 112, "image": 510264, "hit": 2, "n": 2, "slots": [35, 71], "targets": [0, 1]}
+{"at": "2026-12-30T02:55:44.547195+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 113, "image": 263612, "hit": 1, "n": 1, "slots": [92], "targets": [0]}
+{"at": "2026-12-30T02:55:44.549066+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 114, "image": 229598, "hit": 6, "n": 6, "slots": [24, 36, 61, 72, 95, 98], "targets": [4, 5, 1, 3, 2, 0]}
+{"at": "2026-12-30T02:55:44.550718+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 115, "image": 106736, "hit": 12, "n": 15, "slots": [0, 1, 2, 3, 4, 27, 60, 70, 74, 75, 80, 86, 89, 90, 95], "targets": [8, 10, 6, 1, 11, 4, 9, 14, 7, 3, 2, 13, 12, 0, 5]}
+{"at": "2026-12-30T02:55:44.552208+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 116, "image": 19388, "hit": 1, "n": 1, "slots": [45], "targets": [0]}
+{"at": "2026-12-30T02:55:44.553614+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 117, "image": 29525, "hit": 6, "n": 17, "slots": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 37, 87, 90], "targets": [0, 2, 7, 8, 9, 10, 11, 12, 13, 15, 1, 14, 5, 16, 6, 3, 4]}
+{"at": "2026-12-30T02:55:44.554678+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 118, "image": 321036, "hit": 5, "n": 7, "slots": [0, 1, 26, 53, 71, 81, 84], "targets": [4, 6, 0, 1, 2, 5, 3]}
+{"at": "2026-12-30T02:55:44.555761+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 119, "image": 441264, "hit": 1, "n": 1, "slots": [71], "targets": [0]}
+{"at": "2026-12-30T02:55:44.557253+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 120, "image": 212271, "hit": 2, "n": 2, "slots": [31, 71], "targets": [1, 0]}
+{"at": "2026-12-30T02:55:44.560356+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 121, "image": 205108, "hit": 7, "n": 20, "slots": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 45, 58, 67, 72, 74, 98], "targets": [4, 5, 7, 8, 9, 10, 11, 13, 14, 15, 16, 6, 17, 18, 0, 3, 1, 19, 12, 2]}
+{"at": "2026-12-30T02:55:44.561860+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 122, "image": 143096, "hit": 4, "n": 4, "slots": [12, 37, 43, 87], "targets": [0, 3, 2, 1]}
+{"at": "2026-12-30T02:55:44.563315+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 123, "image": 161602, "hit": 8, "n": 13, "slots": [0, 1, 2, 3, 4, 7, 27, 36, 42, 48, 67, 73, 98], "targets": [1, 7, 8, 9, 11, 4, 5, 6, 0, 3, 2, 12, 10]}
+{"at": "2026-12-30T02:55:44.565585+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 124, "image": 145741, "hit": 6, "n": 9, "slots": [0, 1, 2, 10, 40, 43, 54, 61, 98], "targets": [0, 3, 8, 5, 7, 4, 1, 6, 2]}
+{"at": "2026-12-30T02:55:44.567378+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 125, "image": 448269, "hit": 10, "n": 18, "slots": [0, 1, 2, 3, 4, 5, 6, 7, 12, 13, 20, 23, 25, 33, 34, 71, 89, 94], "targets": [0, 1, 2, 9, 10, 13, 14, 17, 5, 12, 4, 6, 15, 8, 7, 11, 3, 16]}
+{"at": "2026-12-30T02:55:44.568593+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 126, "image": 1590, "hit": 1, "n": 2, "slots": [0, 74], "targets": [1, 0]}
+{"at": "2026-12-30T02:55:44.570299+00:00", "phase": "eval", "rank": 0, "epoch": null, "step": 127, "image": 80337, "hit": 3, "n": 3, "slots": [43, 71, 98], "targets": [2, 0, 1]}
