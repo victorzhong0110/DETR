@@ -1,0 +1,7 @@
+{"bytes": 252907541, "file": "../data/annotations_trainval2017.zip", "role": "archive", "sha256": "113a836d90195ee1f884e704da6304dfaaecff1f023f49b6ca93c4aaae470268"}
+{"bytes": 71915, "file": "experiments/runs/20261229T232835Z-19c96a3878cf/outputs/events-0000-000000.jsonl", "role": "r234", "sha256": "10b3809c8310b1033a203b46945741cb770d33751c8b08b1ea3f609634eba230"}
+{"bytes": 94, "file": "experiments/runs/20261229T232835Z-19c96a3878cf/outputs/summary.json", "role": "r234", "sha256": "24ef1963439e7dbf52bb5fd69534990dbdcd79ef5379ff8b89a24e88927f9b6b"}
+{"bytes": 216200, "file": "experiments/runs/20261229T232835Z-19c96a3878cf/outputs/verified.json", "role": "r234", "sha256": "0492c636fac51afc7b628b592e08e6be7adcc13c85fb538d07781371b01a8864"}
+{"bytes": 34769, "file": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs/events-0000-000000.jsonl", "role": "r4", "sha256": "05205ede584173455f6d89f997d3d1a5fe044900753a42129bd53a2f37d9faab"}
+{"bytes": 72096, "file": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs/images.json", "role": "r4", "sha256": "29b1bd7c3a79fc4bd2e5a090316627fa9627305655e29c8edd1c9fc6d5e15064"}
+{"bytes": 39038, "file": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs/split.json", "role": "r4", "sha256": "764bebc9d93fffbe0254abe369b3afaaf346c494f22eb5e04876fa17561d865c"}
