@@ -1,0 +1,26 @@
+{
+  "protocol": "P05",
+  "parent": "20261230T191007Z-6b450b338d30",
+  "hypotheses": "F49A",
+  "question": "F49A RT原640方形预处理，N28阈值6061。前300、全局100、各类首个保底再填满100。",
+  "baseline": "原 R50 e632da11 FP32 或原 RT-R50vd，冻结COCO标注及原顺序。",
+  "change": "RT原640方形预处理，N28阈值6061。前300、全局100、各类首个保底再填满100。",
+  "metric": "同类0.5最大匹配，低频占比相对全量命中之差、低频净差、官方AP按训练频次拆分。",
+  "decision_rule": "至少20损失图且低频占损失过半、份额差区间全正、保底低频净差全正支持低频富集；20图且份额差全负削弱。仅检验富集，不否认个例。",
+  "inputs": {
+    "ann": "../data/pann.json",
+    "images": "../data/pval",
+    "rt": "../data/prt",
+    "freq": "experiments/runs/20261230T024600Z-fab01b7b4e35/outputs/events-0000-000000.jsonl"
+  },
+  "parameters": {
+    "arm": "test"
+  },
+  "seed": 42,
+  "split": "E256 = COCO val2017 固定序 [256,512)",
+  "dataset": "COCO2017 仅开发，V4000禁止推理、选择和评价。",
+  "external_weights": true,
+  "stop_rule": "CPU≤4线程，预算1500秒。名单、散列或数值异常停止。按图配对重抽2000次中央95%区间；事件图不足20不判群体方向。探索性，未校正多重比较。",
+  "kind": "research",
+  "seconds": 1500
+}
