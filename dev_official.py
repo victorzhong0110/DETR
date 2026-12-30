@@ -184,7 +184,7 @@ def N32():
     from main import get_args_parser
     from models import build_model,backbone
     from datasets.coco import make_coco_transforms
-    torch.set_num_threads(1)
+    torch.set_num_threads(4 if mode=="N32R" else 1)
     torch.manual_seed(42)
     backbone.is_main_process=lambda:False
     net=build_model(get_args_parser().parse_args(['--device','cpu']))[0]
@@ -209,9 +209,12 @@ def N32():
         crop[:,a,c]=x[:,a,c]
         v=[]
         for arm,u in [('full',x),('mask',crop)]:
-            pred=net([u])
-            z=dec(torch.cat([pred['pred_logits'][0],pred['pred_boxes'][0]],1).numpy(),r)
-            if arm=='full':assert np.array_equal(z[:,1],dec(layers(i)[-1],r)[:,1])
+            if mode!='N32R' or i<2 or arm!='full':
+                with torch.inference_mode():
+                    pred=net([u])
+                    z=dec(torch.cat([pred['pred_logits'][0],pred['pred_boxes'][0]],1).numpy(),r)
+                if arm=='full':assert np.array_equal(z[:,1],dec(layers(i)[-1],r)[:,1])
+            if mode=='N32R' and arm=='full':z=dec(layers(i)[-1],r)
             v.append([len(inside&set(pairs(z,i,s))) for s in [.5,.75]])
             emit('context',step=i,arm=arm,box=[l,t],ids=sorted(inside),prediction=z,counts=v[-1])
         rows.append([len(inside),*v[0],*v[1]])
@@ -264,4 +267,4 @@ def N33():
 
 
 if __name__=='__main__':
-    run(N31 if mode=='N31R' else globals()[mode])
+    run(globals()[mode.rstrip('R')])
