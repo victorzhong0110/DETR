@@ -1,0 +1,25 @@
+{
+  "protocol": "P10",
+  "parent": "20261230T191045Z-24595d6abc30",
+  "hypotheses": "F30A F30B",
+  "question": "F30A F30B 缓存编码器输入，无IO。首层裁尾至4倍数，同token全段、1:3、1:1顺序及等半批并行；预热后两顺序各5次。",
+  "baseline": "原 R50 e632da11 FP32 或原 RT-R50vd，冻结COCO标注及原顺序。",
+  "change": "缓存编码器输入，无IO。首层裁尾至4倍数，同token全段、1:3、1:1顺序及等半批并行；预热后两顺序各5次。",
+  "metric": "分段平方和比1/.625/.5，按图取时间中位比，等半批与顺序控制算子形状。",
+  "decision_rule": "两顺序各≥10/12图等半<不等<整段支持首层局部计算趋势；同平方和批与序在两顺序均≥10/12同向且中位差>整段耗时10%支持形状敏感。不判原整机主因。",
+  "inputs": {
+    "weights": "../data/model.pth",
+    "ann": "../data/pann.json",
+    "cache": "experiments/runs/20261230T191045Z-24595d6abc30/outputs"
+  },
+  "parameters": {
+    "arm": "test"
+  },
+  "seed": 42,
+  "split": "E前12图，3线程，共享主机",
+  "dataset": "COCO2017 仅开发，V4000禁止推理、选择和评价。",
+  "external_weights": true,
+  "stop_rule": "CPU≤4线程，预算600秒。名单、散列或数值异常停止。按图配对重抽2000次中央95%区间；事件图不足20不判群体方向。探索性，未校正多重比较。",
+  "kind": "research",
+  "seconds": 600
+}
