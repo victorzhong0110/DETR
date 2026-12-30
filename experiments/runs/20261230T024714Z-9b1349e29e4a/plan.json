@@ -1,0 +1,36 @@
+{
+  "kind": "research",
+  "protocol": "N30",
+  "question": "F16B 原标注与条件控制",
+  "hypotheses": "F16B",
+  "seed": 42,
+  "split": "D256",
+  "dataset": "COCO 2017，仅读取训练频次或按原开发集图号白名单评价。禁止V4000评价或选择。",
+  "baseline": "原冻结预测或R50 e632da11；压缩包 https://images.cocodataset.org/annotations/annotations_trainval2017.zip 。完整标注使用原ann2.json指纹。",
+  "change": "以COCO含crowd的原AP50贪心匹配为准，分别单删被抑制TP或其他、合删。",
+  "metric": "以COCO含crowd的原AP50贪心匹配为准，分别单删被抑制TP或其他、合删。",
+  "decision_rule": "基准及合删误差<.001，沿用M13双向0.2点且净差小于两种单删绝对值才支持大幅抵消。",
+  "stop_rule": "单线程CPU 180秒。指纹、类别、计数或原始AP校验不符即停，少于20事件图只报告局部。",
+  "sources": {
+    "r4": "20261228T193550Z-e19f136dcbcf",
+    "r234": "20261229T232835Z-19c96a3878cf",
+    "r9": "20261228T193721Z-5d73740b9e10",
+    "r10": "20261228T193744Z-57cdbf28ebe3",
+    "r11": "20261228T194007Z-f4f8a64bcb89",
+    "r12": "20261228T194208Z-88fe558f5db5",
+    "r14": "20261228T194419Z-9d13bcd6c50f",
+    "r16": "20261228T194510Z-7b3ad6cac7f3"
+  },
+  "inputs": {
+    "r4": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs",
+    "r234": "experiments/runs/20261229T232835Z-19c96a3878cf/outputs",
+    "r9": "experiments/runs/20261228T193721Z-5d73740b9e10/outputs",
+    "r10": "experiments/runs/20261228T193744Z-57cdbf28ebe3/outputs",
+    "r11": "experiments/runs/20261228T194007Z-f4f8a64bcb89/outputs",
+    "r12": "experiments/runs/20261228T194208Z-88fe558f5db5/outputs",
+    "r14": "experiments/runs/20261228T194419Z-9d13bcd6c50f/outputs",
+    "r16": "experiments/runs/20261228T194510Z-7b3ad6cac7f3/outputs",
+    "annotations": "experiments/runs/20261230T024548Z-5d588cad1295/outputs/development.json"
+  },
+  "external_weights": false
+}
