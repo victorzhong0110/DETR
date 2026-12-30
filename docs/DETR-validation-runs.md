@@ -1903,3 +1903,207 @@ P128。仅以原始数组重建每臂差值极值与正向次数并比对摘要�
 **判据**　全部原清单指纹、臂名、条数、极值、正向次数一致才报告保存数组的方向，不能恢复退出码或替代原完整执行。
 
 **记录**　原36项输入指纹、8臂×128个AP、全部配对差极值及正向次数一致。7个非基准臂保存的128次差各自均正，最小+0.04767点。仅报告存量数组一致性，不恢复N35完成状态，不能替代独立训练。
+
+## N25o137aligned　F31A
+
+[20261230T072218Z-6ed333ad1027](../experiments/runs/20261230T072218Z-6ed333ad1027/) · [failed](../experiments/runs/20261230T072218Z-6ed333ad1027/end.json) · [计划](../experiments/runs/20261230T072218Z-6ed333ad1027/plan.json) · [输入](../experiments/runs/20261230T072218Z-6ed333ad1027/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T072218Z-6ed333ad1027/start.json) · [原始流](../experiments/runs/20261230T072218Z-6ed333ad1027/streams/) · [输出](../experiments/runs/20261230T072218Z-6ed333ad1027/outputs/) · 排除 · [批注](../experiments/runs/20261230T072218Z-6ed333ad1027/notes/20261230T075856Z-0c29fc7a8d81.json)
+
+上级 `20261230T030438Z-a6000cc2a0f5`。登记源码 `64e2e8ddb25af8953993b7621c12ecb31191a44a`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。只换训练排列，零初始化不变。aligned
+
+**判据**　连同42，三次均同时胜两个对照的两项才削弱F31A，交叉保留未决。
+
+**记录**　启动缺少占位参数，screen.py读取argv[1]时报IndexError，尚未训练。排除，保留原计划并以子编号补参数重试。
+
+## N25o137aligned　F31A
+
+[20261230T072237Z-a96d3b4e9001](../experiments/runs/20261230T072237Z-a96d3b4e9001/) · [completed](../experiments/runs/20261230T072237Z-a96d3b4e9001/end.json) · [计划](../experiments/runs/20261230T072237Z-a96d3b4e9001/plan.json) · [输入](../experiments/runs/20261230T072237Z-a96d3b4e9001/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T072237Z-a96d3b4e9001/start.json) · [原始流](../experiments/runs/20261230T072237Z-a96d3b4e9001/streams/) · [输出](../experiments/runs/20261230T072237Z-a96d3b4e9001/outputs/) · [汇总](../experiments/runs/20261230T072237Z-a96d3b4e9001/outputs/summary.json) · [批注](../experiments/runs/20261230T072237Z-a96d3b4e9001/notes/20261230T075856Z-02476651771b.json)
+
+上级 `20261230T072218Z-6ed333ad1027`。登记源码 `4b7cb0022a22ec534fab66e94f251d788fd5739e`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。只换训练排列，零初始化不变。aligned
+
+**判据**　连同42，三次均同时胜两个对照的两项才削弱F31A，交叉保留未决。
+
+**记录**　aligned，排列种子137。P128 AP75 45.92431，AP小 8.95826，AP 42.21931。固定5%输入幅度。三臂只比较同序，不据一臂推断稳定性。
+
+## N25o137shift　F31A
+
+[20261230T072354Z-c81dcea9e9c6](../experiments/runs/20261230T072354Z-c81dcea9e9c6/) · [completed](../experiments/runs/20261230T072354Z-c81dcea9e9c6/end.json) · [计划](../experiments/runs/20261230T072354Z-c81dcea9e9c6/plan.json) · [输入](../experiments/runs/20261230T072354Z-c81dcea9e9c6/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T072354Z-c81dcea9e9c6/start.json) · [原始流](../experiments/runs/20261230T072354Z-c81dcea9e9c6/streams/) · [输出](../experiments/runs/20261230T072354Z-c81dcea9e9c6/outputs/) · [汇总](../experiments/runs/20261230T072354Z-c81dcea9e9c6/outputs/summary.json) · [批注](../experiments/runs/20261230T072354Z-c81dcea9e9c6/notes/20261230T075857Z-06b8cc3ca785.json)
+
+上级 `20261230T030613Z-eaa4e8231d1f`。登记源码 `2471a95cbce74acf06d1a2846d027d53ddd54f0c`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。只换训练排列，零初始化不变。shift
+
+**判据**　连同42，三次均同时胜两个对照的两项才削弱F31A，交叉保留未决。
+
+**记录**　shift，排列种子137。P128 AP75 45.01059，AP小 9.19837，AP 42.08550。固定5%输入幅度。三臂只比较同序，不据一臂推断稳定性。
+
+## N25o137same　F31A
+
+[20261230T072507Z-8f691aa0385b](../experiments/runs/20261230T072507Z-8f691aa0385b/) · [completed](../experiments/runs/20261230T072507Z-8f691aa0385b/end.json) · [计划](../experiments/runs/20261230T072507Z-8f691aa0385b/plan.json) · [输入](../experiments/runs/20261230T072507Z-8f691aa0385b/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T072507Z-8f691aa0385b/start.json) · [原始流](../experiments/runs/20261230T072507Z-8f691aa0385b/streams/) · [输出](../experiments/runs/20261230T072507Z-8f691aa0385b/outputs/) · [汇总](../experiments/runs/20261230T072507Z-8f691aa0385b/outputs/summary.json) · [批注](../experiments/runs/20261230T072507Z-8f691aa0385b/notes/20261230T075857Z-c5740e11c0f2.json)
+
+上级 `20261230T030736Z-6d0b575ab687`。登记源码 `1203b1aecdbab502d154770eb1e0512d00322566`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。只换训练排列，零初始化不变。same
+
+**判据**　连同42，三次均同时胜两个对照的两项才削弱F31A，交叉保留未决。
+
+**记录**　same，排列种子137。P128 AP75 45.68971，AP小 9.14145，AP 42.16354。固定5%输入幅度。三臂只比较同序，不据一臂推断稳定性。
+
+## N25o2027aligned　F31A
+
+[20261230T072625Z-a099235b97b4](../experiments/runs/20261230T072625Z-a099235b97b4/) · [completed](../experiments/runs/20261230T072625Z-a099235b97b4/end.json) · [计划](../experiments/runs/20261230T072625Z-a099235b97b4/plan.json) · [输入](../experiments/runs/20261230T072625Z-a099235b97b4/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T072625Z-a099235b97b4/start.json) · [原始流](../experiments/runs/20261230T072625Z-a099235b97b4/streams/) · [输出](../experiments/runs/20261230T072625Z-a099235b97b4/outputs/) · [汇总](../experiments/runs/20261230T072625Z-a099235b97b4/outputs/summary.json) · [批注](../experiments/runs/20261230T072625Z-a099235b97b4/notes/20261230T075858Z-0bb045788fa3.json)
+
+上级 `20261230T030438Z-a6000cc2a0f5`。登记源码 `ddfe4054a9284feece9e515551e1f2a1fedd8628`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。只换训练排列，零初始化不变。aligned
+
+**判据**　连同42，三次均同时胜两个对照的两项才削弱F31A，交叉保留未决。
+
+**记录**　aligned，排列种子2027。P128 AP75 46.16303，AP小 9.46609，AP 42.58701。固定5%输入幅度。三臂只比较同序，不据一臂推断稳定性。
+
+## N25o2027shift　F31A
+
+[20261230T072742Z-066f7649c4c2](../experiments/runs/20261230T072742Z-066f7649c4c2/) · [completed](../experiments/runs/20261230T072742Z-066f7649c4c2/end.json) · [计划](../experiments/runs/20261230T072742Z-066f7649c4c2/plan.json) · [输入](../experiments/runs/20261230T072742Z-066f7649c4c2/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T072742Z-066f7649c4c2/start.json) · [原始流](../experiments/runs/20261230T072742Z-066f7649c4c2/streams/) · [输出](../experiments/runs/20261230T072742Z-066f7649c4c2/outputs/) · [汇总](../experiments/runs/20261230T072742Z-066f7649c4c2/outputs/summary.json) · [批注](../experiments/runs/20261230T072742Z-066f7649c4c2/notes/20261230T075858Z-fa5395f2ba65.json)
+
+上级 `20261230T030613Z-eaa4e8231d1f`。登记源码 `25618608a7ad1566b94080bb6d86c0ef8ed59612`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。只换训练排列，零初始化不变。shift
+
+**判据**　连同42，三次均同时胜两个对照的两项才削弱F31A，交叉保留未决。
+
+**记录**　shift，排列种子2027。P128 AP75 45.28009，AP小 9.29855，AP 42.21720。固定5%输入幅度。三臂只比较同序，不据一臂推断稳定性。
+
+## N25o2027same　F31A
+
+[20261230T072902Z-4fe55e95196f](../experiments/runs/20261230T072902Z-4fe55e95196f/) · [completed](../experiments/runs/20261230T072902Z-4fe55e95196f/end.json) · [计划](../experiments/runs/20261230T072902Z-4fe55e95196f/plan.json) · [输入](../experiments/runs/20261230T072902Z-4fe55e95196f/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T072902Z-4fe55e95196f/start.json) · [原始流](../experiments/runs/20261230T072902Z-4fe55e95196f/streams/) · [输出](../experiments/runs/20261230T072902Z-4fe55e95196f/outputs/) · [汇总](../experiments/runs/20261230T072902Z-4fe55e95196f/outputs/summary.json) · [批注](../experiments/runs/20261230T072902Z-4fe55e95196f/notes/20261230T075858Z-3db7b102f518.json)
+
+上级 `20261230T030736Z-6d0b575ab687`。登记源码 `e063e21995ca5e34f99a47c0cc8dff2e1f503d5a`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。只换训练排列，零初始化不变。same
+
+**判据**　连同42，三次均同时胜两个对照的两项才削弱F31A，交叉保留未决。
+
+**记录**　same，排列种子2027。P128 AP75 45.72099，AP小 9.47685，AP 42.33441。固定5%输入幅度。三臂只比较同序，不据一臂推断稳定性。
+
+## N37s42　F23B
+
+[20261230T073024Z-348548dae461](../experiments/runs/20261230T073024Z-348548dae461/) · [completed](../experiments/runs/20261230T073024Z-348548dae461/end.json) · [计划](../experiments/runs/20261230T073024Z-348548dae461/plan.json) · [输入](../experiments/runs/20261230T073024Z-348548dae461/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T073024Z-348548dae461/start.json) · [原始流](../experiments/runs/20261230T073024Z-348548dae461/streams/) · [输出](../experiments/runs/20261230T073024Z-348548dae461/outputs/) · [汇总](../experiments/runs/20261230T073024Z-348548dae461/outputs/summary.json) · [批注](../experiments/runs/20261230T073024Z-348548dae461/notes/20261230T075859Z-13251368d4f1.json)
+
+上级 `20261230T022237Z-5bd554f1a88c`。登记源码 `a329f874f4776262a38ff59e4126552090a10701`，仓库入口 [dev_forward.py](../dev_forward.py)。
+
+D32。第4/5/6层各自从完整状态单独旋转自注意力输出。逐槽正交随机方向，固定原范数，后续层正常。反向为确定对照。
+
+**判据**　三种子各至少两层均随角度单调损失且90°比完整低至少1 APnc才支持局部方向敏感，不能解释原同槽的主因。
+
+**记录**　完整APnc 57.0424，第4至6层分别单独旋转90°为56.1640、57.8517、55.9611，180°为55.6709、55.7556、56.0109。固定单层输入，反向确定，种子只改变正交方向。
+
+## N37s137　F23B
+
+[20261230T073236Z-2938df46e284](../experiments/runs/20261230T073236Z-2938df46e284/) · [completed](../experiments/runs/20261230T073236Z-2938df46e284/end.json) · [计划](../experiments/runs/20261230T073236Z-2938df46e284/plan.json) · [输入](../experiments/runs/20261230T073236Z-2938df46e284/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T073236Z-2938df46e284/start.json) · [原始流](../experiments/runs/20261230T073236Z-2938df46e284/streams/) · [输出](../experiments/runs/20261230T073236Z-2938df46e284/outputs/) · [汇总](../experiments/runs/20261230T073236Z-2938df46e284/outputs/summary.json) · [批注](../experiments/runs/20261230T073236Z-2938df46e284/notes/20261230T075859Z-91f679964859.json)
+
+上级 `20261230T022237Z-5bd554f1a88c`。登记源码 `36c1977623e3d8ad44df9f3ef98ba7eeb73ae122`，仓库入口 [dev_forward.py](../dev_forward.py)。
+
+D32。第4/5/6层各自从完整状态单独旋转自注意力输出。逐槽正交随机方向，固定原范数，后续层正常。反向为确定对照。
+
+**判据**　三种子各至少两层均随角度单调损失且90°比完整低至少1 APnc才支持局部方向敏感，不能解释原同槽的主因。
+
+**记录**　完整APnc 57.0424，第4至6层分别单独旋转90°为55.5823、55.7964、56.1698，180°为55.6709、55.7556、56.0109。固定单层输入，反向确定，种子只改变正交方向。
+
+## N37s2027　F23B
+
+[20261230T073432Z-1b4feeade97c](../experiments/runs/20261230T073432Z-1b4feeade97c/) · [completed](../experiments/runs/20261230T073432Z-1b4feeade97c/end.json) · [计划](../experiments/runs/20261230T073432Z-1b4feeade97c/plan.json) · [输入](../experiments/runs/20261230T073432Z-1b4feeade97c/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T073432Z-1b4feeade97c/start.json) · [原始流](../experiments/runs/20261230T073432Z-1b4feeade97c/streams/) · [输出](../experiments/runs/20261230T073432Z-1b4feeade97c/outputs/) · [汇总](../experiments/runs/20261230T073432Z-1b4feeade97c/outputs/summary.json) · [批注](../experiments/runs/20261230T073432Z-1b4feeade97c/notes/20261230T075859Z-555253ded9b7.json)
+
+上级 `20261230T022237Z-5bd554f1a88c`。登记源码 `d09da39f17cb246202abff57578cee5e51c3689f`，仓库入口 [dev_forward.py](../dev_forward.py)。
+
+D32。第4/5/6层各自从完整状态单独旋转自注意力输出。逐槽正交随机方向，固定原范数，后续层正常。反向为确定对照。
+
+**判据**　三种子各至少两层均随角度单调损失且90°比完整低至少1 APnc才支持局部方向敏感，不能解释原同槽的主因。
+
+**记录**　完整APnc 57.0424，第4至6层分别单独旋转90°为55.7078、55.8101、57.2409，180°为55.6709、55.7556、56.0109。固定单层输入，反向确定，种子只改变正交方向。
+
+## N38　F25B
+
+[20261230T073625Z-816cff204d97](../experiments/runs/20261230T073625Z-816cff204d97/) · [completed](../experiments/runs/20261230T073625Z-816cff204d97/end.json) · [计划](../experiments/runs/20261230T073625Z-816cff204d97/plan.json) · [输入](../experiments/runs/20261230T073625Z-816cff204d97/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T073625Z-816cff204d97/start.json) · [原始流](../experiments/runs/20261230T073625Z-816cff204d97/streams/) · [输出](../experiments/runs/20261230T073625Z-816cff204d97/outputs/) · [汇总](../experiments/runs/20261230T073625Z-816cff204d97/outputs/summary.json) · [批注](../experiments/runs/20261230T073625Z-816cff204d97/notes/20261230T075900Z-ce7873c43133.json)
+
+上级 `20261230T022603Z-8901c057a7d1`。登记源码 `466dc726ebf7cfb26cf6044f35c5aaff76389fc6`，仓库入口 [dev_forward.py](../dev_forward.py)。
+
+D32。第2–5层各更新30%。核心及同数近邻按奇偶层各更新两次，远端同数对照交换时相，余位固定。第6层共用原近邻表。四格配对。
+
+**判据**　两核心相位均同向且均差>1点并增加小目标命中支持同步，反向削弱。D32仅条件筛查，核心为空无对比，不外推。
+
+**记录**　D32同步减错层，两相位APnc差−0.69937与+0.16833，小目标各多2和1个。APnc异号且平均−0.266点，不支持稳定同步增益。需更多有核心的图并轮换远端对照。
+
+## N39　F30A F30B
+
+[20261230T073837Z-9e21b2f48f4a](../experiments/runs/20261230T073837Z-9e21b2f48f4a/) · [interrupted](../experiments/runs/20261230T073837Z-9e21b2f48f4a/end.json) · [计划](../experiments/runs/20261230T073837Z-9e21b2f48f4a/plan.json) · [输入](../experiments/runs/20261230T073837Z-9e21b2f48f4a/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T073837Z-9e21b2f48f4a/start.json) · [原始流](../experiments/runs/20261230T073837Z-9e21b2f48f4a/streams/) · [输出](../experiments/runs/20261230T073837Z-9e21b2f48f4a/outputs/) · 排除 · [批注](../experiments/runs/20261230T073837Z-9e21b2f48f4a/notes/20261230T075900Z-81a6901b18e9.json)
+
+上级 `20261230T023135Z-29b056b957db`。登记源码 `6eb215919bb276be3b50abf297772b695a14ff9f`，仓库入口 [dev_more.py](../dev_more.py)。
+
+D32三图。D32按长宽比排序，取最小、中位下、最大各一，预解码，每图预热一对再各5次AB与BA。另计读解码、选窗和坐标合并，不加NMS。
+
+**判据**　两顺序均三图编码比<1且按平方和比严格同序支持局部趋势。模型比跨序翻转至少两图支持顺序敏感。仅三图不能区分形状与token。
+
+**记录**　180秒中断。三档图各有10、10、2组完整计时及独立预热，原运行无汇总。排除为独立完成证据，仅由关联续跑核对并复用完整记录。
+
+## N40　F37A
+
+[20261230T074149Z-04fef2c1cbde](../experiments/runs/20261230T074149Z-04fef2c1cbde/) · [completed](../experiments/runs/20261230T074149Z-04fef2c1cbde/end.json) · [计划](../experiments/runs/20261230T074149Z-04fef2c1cbde/plan.json) · [输入](../experiments/runs/20261230T074149Z-04fef2c1cbde/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T074149Z-04fef2c1cbde/start.json) · [原始流](../experiments/runs/20261230T074149Z-04fef2c1cbde/streams/) · [输出](../experiments/runs/20261230T074149Z-04fef2c1cbde/outputs/) · [汇总](../experiments/runs/20261230T074149Z-04fef2c1cbde/outputs/summary.json) · [批注](../experiments/runs/20261230T074149Z-04fef2c1cbde/notes/20261230T075901Z-72a72b8f709b.json)
+
+上级 `20261230T025436Z-7045d3217fc0`。登记源码 `097ef8444910a02b6ef6fdc0271bd7dfea2ecd92`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。重建800隐藏态，原T128后96图24批与P128，沿用N21阈值及改配。
+
+**判据**　至少20改配批且整头区间全正支持局部预测，全负削弱。偏置仅对照。
+
+**记录**　800新增24批中17批改配，未达20。整头余弦差+0.02884，区间−0.04819至+0.12760，偏置+0.03584，区间−0.08294至+0.19298。两者均跨零，需新增图。
+
+## N25hood　F32B
+
+[20261230T075300Z-0086d4e0ee8a](../experiments/runs/20261230T075300Z-0086d4e0ee8a/) · [completed](../experiments/runs/20261230T075300Z-0086d4e0ee8a/end.json) · [计划](../experiments/runs/20261230T075300Z-0086d4e0ee8a/plan.json) · [输入](../experiments/runs/20261230T075300Z-0086d4e0ee8a/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T075300Z-0086d4e0ee8a/start.json) · [原始流](../experiments/runs/20261230T075300Z-0086d4e0ee8a/streams/) · [输出](../experiments/runs/20261230T075300Z-0086d4e0ee8a/outputs/) · [汇总](../experiments/runs/20261230T075300Z-0086d4e0ee8a/outputs/summary.json) · [批注](../experiments/runs/20261230T075300Z-0086d4e0ee8a/notes/20261230T075901Z-aee4c9630727.json)
+
+上级 `20261230T031024Z-c88c5bb6828d`。登记源码 `27926fbef5dd5f93c8c7ad6ad4126a31e90effb6`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。按图双路范数叠加3×3均值，位置对应。固定5%增量，配对既有N25local及N25context。
+
+**判据**　仅对应邻域超过.005且AP小超过局部、图均和打乱才支持空间上下文。P128未训练但已查看，不能替代新增样本。
+
+**记录**　hood，排列种子42。P128 AP75 45.64625，AP小 9.49207，AP 42.45312。门控图内标准差均值 0.0024779，同图探索，新增独立样本前不外推。
+
+## N25permuted　F32B
+
+[20261230T075429Z-b68ee9fbae8b](../experiments/runs/20261230T075429Z-b68ee9fbae8b/) · [completed](../experiments/runs/20261230T075429Z-b68ee9fbae8b/end.json) · [计划](../experiments/runs/20261230T075429Z-b68ee9fbae8b/plan.json) · [输入](../experiments/runs/20261230T075429Z-b68ee9fbae8b/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T075429Z-b68ee9fbae8b/start.json) · [原始流](../experiments/runs/20261230T075429Z-b68ee9fbae8b/streams/) · [输出](../experiments/runs/20261230T075429Z-b68ee9fbae8b/outputs/) · [汇总](../experiments/runs/20261230T075429Z-b68ee9fbae8b/outputs/summary.json) · [批注](../experiments/runs/20261230T075429Z-b68ee9fbae8b/notes/20261230T075901Z-75e801529c64.json)
+
+上级 `20261230T031024Z-c88c5bb6828d`。登记源码 `5351f7ec4c396085f0afdce19e887a011c5d4b64`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。按图双路范数叠加3×3均值，同一图内固定共同打乱均值。固定5%增量，配对既有N25local及N25context。
+
+**判据**　仅对应邻域超过.005且AP小超过局部、图均和打乱才支持空间上下文。P128未训练但已查看，不能替代新增样本。
+
+**记录**　permuted，排列种子42。P128 AP75 45.63699，AP小 9.48240，AP 42.48569。门控图内标准差均值 0.0000481，同图探索，新增独立样本前不外推。
+
+## N41　F49A
+
+[20261230T075559Z-bd27c90d86ce](../experiments/runs/20261230T075559Z-bd27c90d86ce/) · [completed](../experiments/runs/20261230T075559Z-bd27c90d86ce/end.json) · [计划](../experiments/runs/20261230T075559Z-bd27c90d86ce/plan.json) · [输入](../experiments/runs/20261230T075559Z-bd27c90d86ce/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T075559Z-bd27c90d86ce/start.json) · [原始流](../experiments/runs/20261230T075559Z-bd27c90d86ce/streams/) · [输出](../experiments/runs/20261230T075559Z-bd27c90d86ce/outputs/) · [汇总](../experiments/runs/20261230T075559Z-bd27c90d86ce/outputs/summary.json) · [批注](../experiments/runs/20261230T075559Z-bd27c90d86ce/notes/20261230T075901Z-213ccd7c2ad3.json)
+
+上级 `20261230T024600Z-fab01b7b4e35`。登记源码 `486ea8011993f0d9c936ccbf49a3323ce8a1c569`，仓库入口 [dev_official.py](../dev_official.py)。
+
+T128 P128。固定N28阈值。另取RT归档train0–7，与D64不重叠，T/P分开列出。比较前300、全局100和每类首个保底后填满100。
+
+**判据**　至少20损失图且低频占损失过半、份额差区间全正、保底低频净差全正才支持训练图局部富集，份额差全负削弱。不能代替新验证图。
+
+**记录**　训练图损失21项中低频仅1，原304/1631。频次份额差区间−21.47至−3.63个百分点，等额保底低频净差−1。局部削弱富集，只有16张损失图，未决原D64 AP归因。
+
+## N39R　F30A F30B
+
+[20261230T075640Z-594584ea50c5](../experiments/runs/20261230T075640Z-594584ea50c5/) · [completed](../experiments/runs/20261230T075640Z-594584ea50c5/end.json) · [计划](../experiments/runs/20261230T075640Z-594584ea50c5/plan.json) · [输入](../experiments/runs/20261230T075640Z-594584ea50c5/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T075640Z-594584ea50c5/start.json) · [原始流](../experiments/runs/20261230T075640Z-594584ea50c5/streams/) · [输出](../experiments/runs/20261230T075640Z-594584ea50c5/outputs/) · [汇总](../experiments/runs/20261230T075640Z-594584ea50c5/outputs/summary.json) · [批注](../experiments/runs/20261230T075640Z-594584ea50c5/notes/20261230T075902Z-8c24ade1819f.json)
+
+上级 `20261230T073837Z-9e21b2f48f4a`。登记源码 `96609eb44ce8c985a8fd0db373dcf252b39b19e1`，仓库入口 [dev_more.py](../dev_more.py)。
+
+D32三图。D32按长宽比排序，取最小、中位下、最大各一，预解码，每图预热一对再各5次AB与BA。另计读解码、选窗和坐标合并，不加NMS。
+
+**判据**　两顺序均三图编码比<1且按平方和比严格同序支持局部趋势。模型比跨序翻转至少两图支持顺序敏感。仅三图不能区分形状与token。
+
+**记录**　复核22对并补8对。按长宽比升序，双调用先行与整图先行的编码器时间比分别为1.398/0.726、0.924/0.932、0.991/1.069，模型时间比仅中档跨1。两项判据均未过，三图且第三图跨进程。
