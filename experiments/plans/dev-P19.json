@@ -1,0 +1,27 @@
+{
+  "protocol": "P19",
+  "parent": "20261230T194329Z-4a9a5551f666",
+  "hypotheses": "F03A F08A F15A F15B F17B F19A F20B F21A F21B Q15A",
+  "question": "F03A F08A F15A F15B F17B F19A F20B F21A F21B Q15A 开发尾段488独立报告；另按原定义把P11已有几何回退、内区面积、近邻和冗余与本段共744图作描述合并。高低冗余按各段中位去并列。",
+  "baseline": "原 R50 e632da11 FP32 或原 RT-R50vd，冻结COCO标注及原顺序。",
+  "change": "开发尾段488独立报告；另按原定义把P11已有几何回退、内区面积、近邻和冗余与本段共744图作描述合并。高低冗余按各段中位去并列。",
+  "metric": "同类最大匹配.5/.75；内区扩缩5%；标准化超阈负例；同图同类同尺寸近邻；三档K与等总额四格；逐类COCO AP与留一类交互。",
+  "decision_rule": "F03原槽首次跌破时仍有同类替补占比区间高于一半且20图才支持先后，低于一半削弱。F08面积>1占比高于一半且扩减缩IoU区间均正支持，均反向削弱。F15密度3档及与人/横幅交叉，共同层双向标准化，两个划分均≥1000有效重抽且均差缩半支持A、均全正支持B。F17同图可比≥100图且非零≥20，近邻风险差区间正支持、负削弱。F19去中位并列K25两组均≥20变化图，组差区间正支持、负削弱。F20新增IoU<.6过半且严格净差区间全负且AP75下降大于AP50支持；反向且低质占比区间低于半削弱。F21A严格覆盖与AP交互区间均正且高额覆盖净增支持。B仅AP区间正且几何不增、留一类反号支持。Q15仅局部计数诊断。 前段未达事件门槛者，合并结果仅为探索性，方向与H488冲突不判。",
+  "inputs": {
+    "ann": "experiments/runs/20261230T192407Z-cb6298f7c500/outputs/extra.json",
+    "cache": "experiments/runs/20261230T194329Z-4a9a5551f666/outputs",
+    "subset": "experiments/runs/20261228T201819Z-c535523b0ec1/outputs/subset.json",
+    "threshold": "experiments/runs/20261228T205111Z-f6f6ac5248ec/outputs/summary.json",
+    "probe": "experiments/runs/20261230T024753Z-32eee9fe682e/outputs/sample.b64",
+    "early": "experiments/runs/20261230T191917Z-acf1dbf64129/outputs"
+  },
+  "parameters": {
+    "arm": "test"
+  },
+  "seed": 42,
+  "split": "H488，另列E256+H488，旧D256不纳入。",
+  "dataset": "COCO2017 仅开发，V4000禁止推理、选择和评价。",
+  "external_weights": true,
+  "stop_rule": "CPU≤4线程，预算1200秒。名单、散列或数值异常停止。按图配对重抽2000次中央95%区间；事件图不足20不判群体方向。探索性，未校正多重比较。",
+  "kind": "research"
+}
