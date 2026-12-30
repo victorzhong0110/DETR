@@ -1,0 +1,28 @@
+{
+  "protocol": "N37s42",
+  "kind": "research",
+  "seed": 42,
+  "question": "F23B 开发集边界核查",
+  "hypotheses": "F23B",
+  "split": "D32",
+  "dataset": "COCO 2017 dev only, no V4000",
+  "baseline": "R50 e632da11 原图原权重核验。末层最大绝对误差<.002且100槽类别一致。",
+  "change": "第4/5/6层各自从完整状态单独旋转自注意力输出。逐槽正交随机方向，固定原范数，后续层正常。反向为确定对照。",
+  "metric": "各层90°与180°相对完整APnc和命中",
+  "decision_rule": "三种子各至少两层均随角度单调损失且90°比完整低至少1 APnc才支持局部方向敏感，不能解释原同槽的主因。",
+  "stop_rule": "4 CPU线程，180秒，基线断言失败即停。只判D32方向。",
+  "sources": {
+    "r4": "20261228T193550Z-e19f136dcbcf",
+    "r9": "20261228T193721Z-5d73740b9e10",
+    "r10": "20261228T193744Z-57cdbf28ebe3",
+    "r234": "20261229T232835Z-19c96a3878cf"
+  },
+  "inputs": {
+    "r4": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs",
+    "r9": "experiments/runs/20261228T193721Z-5d73740b9e10/outputs",
+    "r10": "experiments/runs/20261228T193744Z-57cdbf28ebe3/outputs",
+    "r234": "experiments/runs/20261229T232835Z-19c96a3878cf/outputs",
+    "images": "../data/images",
+    "weights": "../data/model.pth"
+  }
+}

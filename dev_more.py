@@ -79,6 +79,43 @@ def N18():
         z=dec(torch.cat([net.class_embed(u),net.bbox_embed(u).sigmoid()],-1).numpy(),dict(width=im.width,height=im.height))
         return np.array([a-t,b-a,c-b,clock()-c,len(p)**2]),z
     rows=[]
+    if mode=='N39':
+        ids=sorted(range(32),key=lambda j:dev()[j][0]['width']/dev()[j][0]['height'])
+        table=[]
+        for i in [ids[j] for j in [0,15,31]]:
+            r=dev()[i][0]
+            t=clock()
+            im=Image.open(Path(plan['inputs']['images'])/r['file_name']).convert('RGB')
+            emit('decode',image=r['id'],elapsed=clock()-t,size=im.size)
+            w,h=im.size
+            iw,ih=round(5*w/9),round(5*h/9)
+            ref=dec(layers(i)[-1],r)[:,1]
+            trials=[]
+            for rep in range(-1,10):
+                for arm in (['full','crop'] if rep%2 else ['crop','full']):
+                    if arm=='full':
+                        f,pred=measure(im,800,1333)
+                    else:
+                        a,z=measure(im,480,800)
+                        start=clock()
+                        cx,cy=((z[:,2:4]+z[:,4:])/2).T
+                        corners=[(x,y) for y in [0,h-ih] for x in [0,w-iw]]
+                        counts=[int(((cx>=x)&(cx<x+iw)&(cy>=y)&(cy<y+ih)&(z[:,0]>=.1)).sum()) for x,y in corners]
+                        x,y=corners[max([(r['id']+j)%4 for j in range(4)],key=lambda k:counts[k])]
+                        cut=im.crop((x,y,x+iw,y+ih))
+                        select=clock()-start
+                        b,window=measure(cut,640,1067)
+                        start=clock()
+                        window[:,2:]+=[x,y,x,y]
+                        both=np.concatenate([z,window])
+                        merge=clock()-start
+                assert np.array_equal(pred[:,1],ref)
+                emit('trial',step=rep,image=r['id'],full=f,low=a,window=b,select=select,merge=merge)
+                dump(f'i{i}r{rep}',full=pred,both=both)
+                crop=a+b
+                if rep>=0:trials.append([crop[4]/f[4],crop[2]/f[2],sum(crop[1:4])/sum(f[1:4]),(sum(crop[:4])+select+merge)/sum(f[:4])])
+            table.append([i,w/h,np.median(trials[::2],0),np.median(trials[1::2],0)])
+        return table
     for i in [-1,*range(16)]:
         r=dev()[max(i,0)][0]
         im=Image.open(Path(plan['inputs']['images'])/r['file_name']).convert('RGB')
@@ -166,4 +203,4 @@ def N14():
 
 
 if __name__=='__main__':
-    run(N17 if mode.startswith('N17') else globals()[mode])
+    run(N18 if mode=='N39' else N17 if mode.startswith('N17') else globals()[mode])

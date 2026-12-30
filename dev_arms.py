@@ -8,8 +8,26 @@ def load(i):
  r=rows[i];a=[x for x in gt.imgToAnns[r['id']] if not x['iscrowd'] and x['area']>0]
  y=torch.tensor([x['category_id'] for x in a],dtype=torch.long)
  g=cx((box_convert(torch.tensor([x['bbox'] for x in a]).float().reshape(-1,4),'xywh','xyxy')/torch.tensor([r['width'],r['height']]*2)).clamp(0,1))
+ if cfg['protocol']=='N40':
+  if i<32:return None
+  im=Image.open(P['pics']/r['file_name']).convert('RGB')
+  assert im.size==(r['width'],r['height'])
+  result=network([prep(im)])
+  a,b=result['pred_logits'],result['pred_boxes']
+  x=states[-1][-1,0]
+  pack('image'+str(i),a=a,b=b,h=x)
+  emit('feature',step=i,image=r['id'],shape=list(x.shape))
+  return a,b,g,y,x
  t=np.load(P['features']/f'{i}.npz')
  return torch.tensor(t['a']),torch.tensor(t['b']),g,y
+if cfg['protocol']=='N40':
+ import signal
+ signal.alarm(900)
+ torch.set_num_threads(4)
+ network=model()
+ states=[None]
+ def record(mod,args,res):states[0]=args[0]
+ network.class_embed.register_forward_hook(record)
 data=[load(i) for i in range(256)]
 def match(l,b,g,y):
  cost=5*torch.cdist(b,g,p=1)-2*giou(xy(b),xy(g))-l.softmax(1)[:,y]
@@ -56,9 +74,14 @@ def interval(x):
 def alt():
     base=[]
     second=[]
-    for i,(a,b,g,y) in enumerate(data):
+    for i,row in enumerate(data):
+        if row is None:
+            base.append(None)
+            second.append(None)
+            continue
+        a,b,g,y=row[:4]
         k,c=match(a[-1],b[-1],g,y)
-        x=torch.tensor(cache(i)['h'][-1])
+        x=row[4] if key=='N40' else torch.tensor(cache(i)['h'][-1])
         def gradient(t):
             lab=torch.full((100,),91)
             lab[t]=y
@@ -83,7 +106,14 @@ def alt():
     for i in range(32,128,4):
         a,b=[torch.stack(r[i:i+4]).sum(0) for r in (base,second)]
         if torch.equal(a,b):continue
-        delta.append(float(F.cosine_similarity(b,target,dim=0)-F.cosine_similarity(a,target,dim=0)))
+        if key=='N40':
+            diff=[float(F.cosine_similarity(b[s],target[s],dim=0)-F.cosine_similarity(a[s],target[s],dim=0)) for s in (slice(None),slice(256,None,257))]
+            emit('batch',step=i,delta=diff)
+            delta.append(diff)
+        else:
+            delta.append(float(F.cosine_similarity(b,target,dim=0)-F.cosine_similarity(a,target,dim=0)))
+    if key=='N40':
+        return dict(active=len(delta),mean=np.mean(delta,axis=0).tolist(),interval=interval(delta))
     return dict(active=len(delta),mean=float(np.mean(delta)),interval=interval(delta))
 
 
@@ -232,9 +262,18 @@ def features():
                 if mode=='shift':y=y.roll(len(y)//2,0)
                 if mode=='same':y=x
                 g=torch.full_like(x[:,:,:1],.5)
-                if mode in ('local','context','weakContext'):
+                if mode in ('local','context','weakContext','hood','permuted'):
                     a,b=[u.square().mean(2,keepdim=True).sqrt() for u in [x,y]]
-                    if mode!='local':
+                    if mode in ('hood','permuted'):
+                        width=int((p[:,0,:128]==p[0,0,:128]).all(1).sum())
+                        assert len(p)%width==0 and width>=3
+                        perm=torch.randperm(len(p),generator=torch.Generator().manual_seed(42+int(i)))
+                        def context(u):
+                            part=F.avg_pool2d(u.reshape(1,1,-1,width),3,1,1,count_include_pad=False).reshape_as(u)
+                            return u+(part[perm] if mode=='permuted' else part)
+                        a,b=context(a),context(b)
+                        emit('grid',image=int(i),width=width,permutation=perm)
+                    elif mode!='local':
                         a=a+a.mean()
                         b=b+b.mean()
                     g=(v[256]+v[257]*a+v[258]*b).sigmoid()
@@ -295,4 +334,4 @@ def features():
 
 
 if __name__=='__main__':
-    save(dict(N21=alt,N22=teach,N23=control,N24=control,N25=features,N26=features)[key[:3]]())
+    save(dict(N40=alt,N21=alt,N22=teach,N23=control,N24=control,N25=features,N26=features)[key[:3]]())

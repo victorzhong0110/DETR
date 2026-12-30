@@ -266,5 +266,37 @@ def N33():
     return dict(probe=total(a),dev=total(b),raw_adjustFirst_adjustLast=delta[0],interval=np.quantile(delta[1:],[.025,.975],axis=0))
 
 
+def N41():
+    freq=Counter(a['category_id'] for a in source('train')['annotations'] if not a['iscrowd'] and a['area']>0)
+    cut=np.median([freq[c] for c in sorted({a['category_id'] for _,ann in dev() for a in ann})])
+    labels=json.load(open(plan['inputs']['subset']))
+    images=labels['images'][:128]+labels['images'][512:]
+    assert [e['image'] for e in events(95,'rt') if e['group']=='train']==[r['id'] for r in images]
+    assert not {r['id'] for r in images}&{r['id'] for r,_ in dev()}
+    zs=np.concatenate([unpack(95,'train'+str(i)) for i in range(8)])
+    assert zs.shape==(256,300,6)
+    rows=[]
+    for i,(r,z) in enumerate(zip(images,zs)):
+        ann=[a for a in labels['annotations'] if a['image_id']==r['id'] and not a['iscrowd'] and a['area']>0]
+        y=np.array([a['category_id'] for a in ann])
+        b=np.array([a['bbox'] for a in ann],float).reshape(-1,4)
+        b[:,2:]+=b[:,:2]
+        def hit(v):
+            io=ious(v[:,2:],b)
+            ok=(io>=.5)&(v[:,1,None]==y)
+            k,j=linear_sum_assignment(-((101+io)*ok))
+            return set(j[ok[k,j]].tolist())
+        first=list(np.unique(z[:,1],return_index=True)[1])
+        idx=sorted((first+[k for k in range(len(z)) if k not in first])[:100])
+        full,base,new=map(hit,[z,z[:100],z[idx]])
+        tail={k for k,c in enumerate(y) if freq[c]<=cut}
+        lost=full-base
+        rows.append([len(full),len(full&tail),len(lost),len(lost&tail),len(base),len(new),len(new&tail)-len(base&tail),int(bool(lost))])
+        emit('allocation',step=i,image=r['id'],full=sorted(full),base=sorted(base),new=sorted(new),indices=idx,tail=sorted(tail),counts=rows[-1])
+    b=boot(rows)
+    b=b[b[:,2]>0]
+    return dict(cut=cut,T=total(rows[:128]),P=total(rows[128:]),all=total(rows),share=ci(b[:,3]/b[:,2]-b[:,1]/b[:,0]),net=ci(b[:,5]-b[:,4]),tailNet=ci(b[:,6]))
+
+
 if __name__=='__main__':
     run(globals()[mode.rstrip('R')])
