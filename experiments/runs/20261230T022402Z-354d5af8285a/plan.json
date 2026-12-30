@@ -1,0 +1,28 @@
+{
+  "protocol": "N12",
+  "kind": "research",
+  "seed": 42,
+  "question": "F24B 条件干预",
+  "hypotheses": "F24B",
+  "split": "D32",
+  "dataset": "COCO 2017 dev only, no V4000",
+  "baseline": "R50 e632da11 原图原权重核验。末层最大绝对误差<.002且100槽类别一致。",
+  "change": "后三层30%投影掩码，原42及137、2027、313、701",
+  "metric": "后三层30%投影掩码，原42及137、2027、313、701 同类最大匹配、普通标注APnc及重复",
+  "decision_rule": "若至少两颗新种子高分原TP仍匹配不足95%或APnc降超1点，支持掩码敏感。全过稳定门槛且低分重复占增量多数削弱偶然版本。",
+  "stop_rule": "4 CPU线程，180秒，基线断言失败即停。只判D32方向。",
+  "sources": {
+    "r4": "20261228T193550Z-e19f136dcbcf",
+    "r9": "20261228T193721Z-5d73740b9e10",
+    "r10": "20261228T193744Z-57cdbf28ebe3",
+    "r234": "20261229T232835Z-19c96a3878cf"
+  },
+  "inputs": {
+    "r4": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs",
+    "r9": "experiments/runs/20261228T193721Z-5d73740b9e10/outputs",
+    "r10": "experiments/runs/20261228T193744Z-57cdbf28ebe3/outputs",
+    "r234": "experiments/runs/20261229T232835Z-19c96a3878cf/outputs",
+    "images": "../data/images",
+    "weights": "../data/model.pth"
+  }
+}
