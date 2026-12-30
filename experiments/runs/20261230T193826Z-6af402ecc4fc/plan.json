@@ -1,0 +1,23 @@
+{
+  "protocol": "P22",
+  "parent": "20261230T193450Z-111e4c639d5d",
+  "hypotheses": "F23B F30A F30B",
+  "question": "F23B F30A F30B P07后观察到双换与单换不同，按原重抽编号计算二阶差；P10按顺序汇总原定时比。",
+  "baseline": "原 R50 e632da11 FP32 或原 RT-R50vd，冻结COCO标注及原顺序。",
+  "change": "P07后观察到双换与单换不同，按原重抽编号计算二阶差；P10按顺序汇总原定时比。",
+  "metric": "双换−仅方向−仅幅度+完整；两顺序耗时中位比和排序图数。",
+  "decision_rule": "AP交互区间不含零只记非加性，不据此改写F23B；按P10原10/12及10%门槛，仅限首层。",
+  "inputs": {
+    "direction": "experiments/runs/20261230T193450Z-111e4c639d5d/outputs",
+    "time": "experiments/runs/20261230T193535Z-5fc4f9d86a39/outputs"
+  },
+  "parameters": {
+    "arm": "test"
+  },
+  "seed": 42,
+  "split": "E前64及前12，复用重抽，事后交互",
+  "dataset": "COCO2017 仅开发，V4000禁止推理、选择和评价。",
+  "external_weights": true,
+  "stop_rule": "CPU≤4线程，预算90秒。名单、散列或数值异常停止。按图配对重抽2000次中央95%区间；事件图不足20不判群体方向。探索性，未校正多重比较。",
+  "kind": "research"
+}
