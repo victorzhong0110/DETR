@@ -1,0 +1,25 @@
+{
+  "protocol": "P04",
+  "parent": "20261230T074149Z-04fef2c1cbde",
+  "hypotheses": "F37A",
+  "question": "F37A 新T32沿用N40 800/1333、每改配代价≤.13517与原P128隐藏态。逐4图，新增合格批与原N40的17批按原定义合并，新增另列。",
+  "baseline": "原 R50 e632da11 FP32 或原 RT-R50vd，冻结COCO标注及原顺序。",
+  "change": "新T32沿用N40 800/1333、每改配代价≤.13517与原P128隐藏态。逐4图，新增合格批与原N40的17批按原定义合并，新增另列。",
+  "metric": "整头、偏置相对探针余弦差，按改配批重抽。",
+  "decision_rule": "合计至少20批，整头区间全正支持、全负削弱，新增方向冲突不判，不并入原选阈值批。",
+  "inputs": {
+    "weights": "../data/model.pth",
+    "subset": "experiments/runs/20261228T201819Z-c535523b0ec1/outputs/subset.json",
+    "pics": "../data/ptrain",
+    "prev": "experiments/runs/20261230T074149Z-04fef2c1cbde/outputs"
+  },
+  "parameters": {
+    "arm": "test"
+  },
+  "seed": 42,
+  "split": "train子集[128,160)及旧N40 T96/P128，训练图仅作局部探针",
+  "dataset": "COCO2017 仅开发，V4000禁止推理、选择和评价。",
+  "external_weights": true,
+  "stop_rule": "CPU≤4线程，预算600秒。名单、散列或数值异常停止。按图配对重抽2000次中央95%区间；事件图不足20不判群体方向。探索性，未校正多重比较。",
+  "kind": "research"
+}
