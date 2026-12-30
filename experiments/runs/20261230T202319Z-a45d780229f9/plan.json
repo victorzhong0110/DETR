@@ -1,0 +1,25 @@
+{
+  "protocol": "P15s2027both",
+  "parent": "20261230T201546Z-5c5a8514f35a",
+  "hypotheses": "Q10A Q10B",
+  "question": "Q10A Q10B 在N26原冻结适配器上改训练排列，单位置辅助范数仍匹配同状态双处。both",
+  "baseline": "原 R50 e632da11 FP32 或原 RT-R50vd，冻结COCO标注及原顺序。",
+  "change": "在N26原冻结适配器上改训练排列，单位置辅助范数仍匹配同状态双处。both",
+  "metric": "T128顺序，P128 AP，跨序比较。",
+  "decision_rule": "三种排列双处均超两单处0.1 AP才削弱局部纯范数版本。不涉及原生教师接入和容量归因。",
+  "inputs": {
+    "subset": "experiments/runs/20261228T201819Z-c535523b0ec1/outputs/subset.json",
+    "features": "../data/20261230T024213Z-de1daf4d6a9b",
+    "weights": "../data/model.pth",
+    "dc": "../data/20261230T023853Z-295f182cf4ed"
+  },
+  "parameters": {
+    "arm": "both"
+  },
+  "seed": 2027,
+  "split": "T128训练、P128回放",
+  "dataset": "COCO2017 仅开发，V4000禁止推理、选择和评价。",
+  "external_weights": true,
+  "stop_rule": "CPU≤4线程，预算300秒。名单、散列或数值异常停止。按图配对重抽2000次中央95%区间；事件图不足20不判群体方向。探索性，未校正多重比较。",
+  "kind": "research"
+}
