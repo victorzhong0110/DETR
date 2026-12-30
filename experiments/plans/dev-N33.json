@@ -1,0 +1,40 @@
+{
+  "kind": "research",
+  "protocol": "N33",
+  "question": "F15A F15B 原标注与条件控制",
+  "hypotheses": "F15A F15B",
+  "seed": 42,
+  "split": "P128 D256",
+  "dataset": "COCO 2017，仅读取训练频次或按原开发集图号白名单评价。禁止V4000评价或选择。",
+  "baseline": "原冻结预测或R50 e632da11；压缩包 https://images.cocodataset.org/annotations/annotations_trainval2017.zip 。完整标注使用原ann2.json指纹。",
+  "change": "冻结原P128误报阈值，在D256按原标签逻辑排除crowd，按0–3、4–9、10+双向标准化并独立按图重抽2000次。",
+  "metric": "冻结原P128误报阈值，在D256按原标签逻辑排除crowd，按0–3、4–9、10+双向标准化并独立按图重抽2000次。",
+  "decision_rule": "两个标准化差区间全正支持组内尾部；均比原始差收缩过半且同方向支持构成。开发域不能外推留出。",
+  "stop_rule": "单线程CPU 180秒。指纹、类别、计数或原始AP校验不符即停，少于20事件图只报告局部。",
+  "sources": {
+    "r4": "20261228T193550Z-e19f136dcbcf",
+    "r234": "20261229T232835Z-19c96a3878cf",
+    "r9": "20261228T193721Z-5d73740b9e10",
+    "r10": "20261228T193744Z-57cdbf28ebe3",
+    "r11": "20261228T194007Z-f4f8a64bcb89",
+    "r12": "20261228T194208Z-88fe558f5db5",
+    "r14": "20261228T194419Z-9d13bcd6c50f",
+    "r48": "20261228T201819Z-c535523b0ec1",
+    "r69": "20261228T205035Z-74ff372f55c4",
+    "r76": "20261228T205111Z-f6f6ac5248ec"
+  },
+  "inputs": {
+    "r4": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs",
+    "r234": "experiments/runs/20261229T232835Z-19c96a3878cf/outputs",
+    "r9": "experiments/runs/20261228T193721Z-5d73740b9e10/outputs",
+    "r10": "experiments/runs/20261228T193744Z-57cdbf28ebe3/outputs",
+    "r11": "experiments/runs/20261228T194007Z-f4f8a64bcb89/outputs",
+    "r12": "experiments/runs/20261228T194208Z-88fe558f5db5/outputs",
+    "r14": "experiments/runs/20261228T194419Z-9d13bcd6c50f/outputs",
+    "r48": "experiments/runs/20261228T201819Z-c535523b0ec1/outputs",
+    "r69": "experiments/runs/20261228T205035Z-74ff372f55c4/outputs",
+    "r76": "experiments/runs/20261228T205111Z-f6f6ac5248ec/outputs",
+    "annotations": "experiments/runs/20261230T024548Z-5d588cad1295/outputs/development.json"
+  },
+  "external_weights": false
+}
