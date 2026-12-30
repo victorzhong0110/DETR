@@ -131,7 +131,7 @@ def N30():
 
 def weighted(ev,weights):
     # Per-threshold ignores vary with crowd overlap. Group identical resampled detections.
-    order={i:j for j,(r,a) in enumerate(dev())}
+    order={r['id']:j for j,(r,a) in enumerate(dev())}
     values=np.zeros(len(weights))
     den=np.zeros(len(weights))
     for cat in ev.params.catIds:
@@ -264,4 +264,4 @@ def N33():
 
 
 if __name__=='__main__':
-    run(globals()[mode])
+    run(N31 if mode=='N31R' else globals()[mode])
