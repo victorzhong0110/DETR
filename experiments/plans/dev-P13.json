@@ -1,0 +1,25 @@
+{
+  "protocol": "P13",
+  "parent": "20261230T192836Z-36afca3671d1",
+  "hypotheses": "Q04A Q04B",
+  "question": "Q04A Q04B 同一E256上对R50和RT均先按分数留50/100，再同类NMS关/.7/.5，真值密度10分层。",
+  "baseline": "原 R50 e632da11 FP32 或原 RT-R50vd，冻结COCO标注及原顺序。",
+  "change": "同一E256上对R50和RT均先按分数留50/100，再同类NMS关/.7/.5，真值密度10分层。",
+  "metric": "官方AP、密度分层.5/.75最大匹配净差。",
+  "decision_rule": "局部两模型变化符号随阈值或上限交叉且AP差绝对值≥.1才支持设置敏感。训练监督未交换，不能判原文配方。",
+  "inputs": {
+    "ann": "../data/pann.json",
+    "cache": "experiments/runs/20261230T191045Z-24595d6abc30/outputs",
+    "rtcache": "experiments/runs/20261230T192836Z-36afca3671d1/outputs"
+  },
+  "parameters": {
+    "arm": "test"
+  },
+  "seed": 42,
+  "split": "E256 = COCO val2017 固定序 [256,512)",
+  "dataset": "COCO2017 仅开发，V4000禁止推理、选择和评价。",
+  "external_weights": true,
+  "stop_rule": "CPU≤4线程，预算600秒。名单、散列或数值异常停止。按图配对重抽2000次中央95%区间；事件图不足20不判群体方向。探索性，未校正多重比较。",
+  "kind": "research",
+  "seconds": 600
+}
