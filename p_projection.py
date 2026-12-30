@@ -41,7 +41,8 @@ with torch.no_grad():
         mem=tr.encoder(torch.cat(inputs,1),src_key_padding_mask=mask,pos=pos)
         query=q.repeat(1,batch,1)
         h=tr.decoder(torch.zeros_like(query),mem,memory_key_padding_mask=mask,pos=pos,query_pos=query)[-1]
-        for (arm,v),hs in zip(params.items(),h,strict=True):
+        assert h.shape==(100,batch,256)
+        for (arm,v),hs in zip(params.items(),h.transpose(0,1),strict=True):
             l=net.class_embed(hs)+v[-96:-4]
             b=(torch.logit(net.bbox_embed(hs).sigmoid().clamp(1.e-7,1-1.e-7))+v[-4:]).sigmoid()
             z=decode(l,b,torch.tensor([r['width'],r['height']]*2)).numpy()
