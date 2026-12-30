@@ -8,6 +8,11 @@ dec=tr.decoder
 q=net.query_embed.weight[:,None]
 key=cfg['protocol']
 n=128 if key.startswith('P08') else 64
+offset=64 if key=='P23' else 0
+if offset:
+    rows[:]=rows[offset:offset+n]
+    expected=[e['image'] for f in sorted(P['cache'].glob('events-*.jsonl')) for e in map(json.loads,f.open()) if e['phase']=='forward']
+    assert expected[offset:offset+n]==[r['id'] for r in rows]
 groups=defaultdict(list)
 def pred(u,r):
     x=dec.norm(u)[:,0]
@@ -109,12 +114,12 @@ def schedule(state):
 with torch.no_grad():
     if key.startswith('P08'):masked=masks()
     for i,r in enumerate(rows[:n]):
-        state=unpack(P['cache']/('state'+str(i)))
+        state=unpack(P['cache']/('state'+str(i+offset)))
         p,prefix,mem=[torch.from_numpy(state[k]) for k in ('p','u','mem')]
         mask=torch.zeros(1,len(p),dtype=torch.bool)
-        base=full(i,r)[-1]
+        base=full(i+offset,r)[-1]
         record('full',base)
-        if key=='P07':direction()
+        if key in ('P07','P23'):direction()
         elif key.startswith('P08'):damage()
         elif key=='P09':schedule(state)
         else:raise ValueError(key)
@@ -142,8 +147,10 @@ def compare(name,x):
     contrasts[name]=[x[0],ci(x[1:])]
 for arm,v in data.items():
     if arm!='full':compare(arm,v-data['full'])
-if key=='P07':
+if key in ('P07','P23'):
     for j in '456':
+        if key=='P23':
+            compare('interaction'+j,data['both'+j]-data['direction'+j]-data['norm'+j]+data['full'])
         compare('directionMinusNorm'+j,data['direction'+j]-data['norm'+j])
 if key=='P09':
     for a in range(2):
