@@ -79,7 +79,16 @@ def N18():
         z=dec(torch.cat([net.class_embed(u),net.bbox_embed(u).sigmoid()],-1).numpy(),dict(width=im.width,height=im.height))
         return np.array([a-t,b-a,c-b,clock()-c,len(p)**2]),z
     rows=[]
-    if mode=='N39':
+    if mode in ('N39','N39R'):
+        previous={}
+        if mode=='N39R':
+            import signal
+            signal.alarm(360)
+            path=Path(plan['inputs']['prior'])
+            for file in sorted(path.glob('events-*.jsonl')):
+                for e in map(json.loads,file.open()):
+                    if e['phase']=='trial' and e['step']>=0:
+                        previous[e['image'],e['step']]=e
         ids=sorted(range(32),key=lambda j:dev()[j][0]['width']/dev()[j][0]['height'])
         table=[]
         for i in [ids[j] for j in [0,15,31]]:
@@ -91,7 +100,18 @@ def N18():
             iw,ih=round(5*w/9),round(5*h/9)
             ref=dec(layers(i)[-1],r)[:,1]
             trials=[]
+            missing=any((r['id'],j) not in previous for j in range(10))
             for rep in range(-1,10):
+                if rep<0 and not missing:continue
+                if (r['id'],rep) in previous:
+                    old=previous[r['id'],rep]
+                    with np.load(io.BytesIO(base64.b64decode((path/f'i{i}r{rep}.b64').read_bytes()))) as saved:
+                        assert np.array_equal(saved['full'][:,1],ref) and saved['both'].shape==(200,6)
+                    f=np.array(old['full'])
+                    crop=np.add(old['low'],old['window'])
+                    emit('retained',image=r['id'],step=rep)
+                    trials.append([crop[4]/f[4],crop[2]/f[2],sum(crop[1:4])/sum(f[1:4]),(sum(crop[:4])+old['select']+old['merge'])/sum(f[:4])])
+                    continue
                 for arm in (['full','crop'] if rep%2 else ['crop','full']):
                     if arm=='full':
                         f,pred=measure(im,800,1333)
@@ -203,4 +223,4 @@ def N14():
 
 
 if __name__=='__main__':
-    run(N18 if mode=='N39' else N17 if mode.startswith('N17') else globals()[mode])
+    run(N18 if mode.startswith('N39') else N17 if mode.startswith('N17') else globals()[mode])
