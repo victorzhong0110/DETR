@@ -1,0 +1,322 @@
+{"at": "2026-12-30T02:20:16.208380+00:00", "phase": "start_test", "rank": 0, "epoch": null, "protocol": "N07", "seed": 42, "sources": {"r234": "20261229T232835Z-19c96a3878cf", "r4": "20261228T193550Z-e19f136dcbcf", "r92": "20261229T030711Z-5e1760fcaa7a", "r93": "20261229T030734Z-5f2aca95a3ba", "r129": "20261229T031541Z-b38961913806", "r130": "20261229T031548Z-8f4bc52caa33", "r131": "20261229T031555Z-ed6e305f1b9a", "r132": "20261229T031602Z-ea37f48bdfcc", "r133": "20261229T031609Z-57ff57d1a30c"}}
+{"at": "2026-12-30T02:20:16.242445+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 0, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.247967+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 1, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.250230+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 2, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.252814+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 3, "loss": {"4": "absent"}, "new": []}
+{"at": "2026-12-30T02:20:16.255115+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 4, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.259177+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 5, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.263354+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 6, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.266910+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 7, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.273836+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 8, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.283869+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 9, "loss": {"10": "absent"}, "new": []}
+{"at": "2026-12-30T02:20:16.294376+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 10, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.302964+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 11, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.315087+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 12, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.320717+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 13, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.325626+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 14, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.332473+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 15, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.339606+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 16, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.343780+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 17, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.349422+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 18, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.353118+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 19, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.359945+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 20, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.364388+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 21, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.367686+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 22, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.375201+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 23, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.380389+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 24, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.384853+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 25, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.391686+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 26, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.396121+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 27, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.400788+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 28, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.405303+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 29, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.407930+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 30, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.411485+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 31, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.414489+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 32, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.417561+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 33, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.420616+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 34, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.424464+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 35, "loss": {"4": "nms"}, "new": []}
+{"at": "2026-12-30T02:20:16.427618+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 36, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.429506+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 37, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.435106+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 38, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.437051+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 39, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.439312+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 40, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.442318+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 41, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.450350+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 42, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.453175+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 43, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.456918+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 44, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.460821+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 45, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.464881+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 46, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.467266+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 47, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.469151+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 48, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.471161+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 49, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.473694+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 50, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.476463+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 51, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.479386+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 52, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.482434+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 53, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.486537+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 54, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.491465+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 55, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.494405+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 56, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.496963+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 57, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.501021+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 58, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.505008+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 59, "loss": {"7": "nms"}, "new": []}
+{"at": "2026-12-30T02:20:16.509097+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 60, "loss": {"2": "absent"}, "new": []}
+{"at": "2026-12-30T02:20:16.513175+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 61, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.516578+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 62, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.522085+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 129, "step": 63, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.534564+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 0, "loss": {}, "new": [15]}
+{"at": "2026-12-30T02:20:16.541157+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 1, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.548710+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 2, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.556267+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 3, "loss": {"4": "absent"}, "new": []}
+{"at": "2026-12-30T02:20:16.563537+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 4, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.572701+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 5, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.579032+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 6, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.585436+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 7, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.589658+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 8, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.596531+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 9, "loss": {"10": "absent"}, "new": []}
+{"at": "2026-12-30T02:20:16.603326+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 10, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.609302+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 11, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.619985+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 12, "loss": {}, "new": [4]}
+{"at": "2026-12-30T02:20:16.624882+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 13, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.636871+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 14, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.645214+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 15, "loss": {}, "new": [0, 1, 2]}
+{"at": "2026-12-30T02:20:16.653869+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 16, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.660871+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 17, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.669667+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 18, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.680805+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 19, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.690495+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 20, "loss": {}, "new": [6]}
+{"at": "2026-12-30T02:20:16.699686+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 21, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.707055+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 22, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.716329+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 23, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.725037+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 24, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.743520+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 25, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.749452+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 26, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.757575+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 27, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.763824+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 28, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.770451+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 29, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.778599+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 30, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.785472+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 31, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.793836+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 32, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.800263+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 33, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.805796+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 34, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.813375+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 35, "loss": {"4": "nms"}, "new": []}
+{"at": "2026-12-30T02:20:16.821395+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 36, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.828311+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 37, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.835182+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 38, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.840761+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 39, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.849851+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 40, "loss": {}, "new": [4]}
+{"at": "2026-12-30T02:20:16.858946+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 41, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.867489+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 42, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.879146+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 43, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.887219+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 44, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.894372+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 45, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.901781+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 46, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.908977+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 47, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.917185+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 48, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.924808+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 49, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.931168+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 50, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.940017+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 51, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.946048+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 52, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.957053+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 53, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.964547+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 54, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.972921+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 55, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.982267+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 56, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.990807+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 57, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:16.999311+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 58, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.008676+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 59, "loss": {"7": "nms"}, "new": []}
+{"at": "2026-12-30T02:20:17.014452+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 60, "loss": {"2": "absent"}, "new": []}
+{"at": "2026-12-30T02:20:17.027560+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 61, "loss": {}, "new": [5, 26, 27]}
+{"at": "2026-12-30T02:20:17.039485+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 62, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.048923+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 130, "step": 63, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.060319+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 0, "loss": {}, "new": [22]}
+{"at": "2026-12-30T02:20:17.073885+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 1, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.084866+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 2, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.095862+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 3, "loss": {"4": "absent"}, "new": []}
+{"at": "2026-12-30T02:20:17.103639+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 4, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.110526+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 5, "loss": {}, "new": [3]}
+{"at": "2026-12-30T02:20:17.114532+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 6, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.123722+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 7, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.127704+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 8, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.132931+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 9, "loss": {"10": "absent"}, "new": []}
+{"at": "2026-12-30T02:20:17.141645+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 10, "loss": {}, "new": [7, 17]}
+{"at": "2026-12-30T02:20:17.149409+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 11, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.155598+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 12, "loss": {}, "new": [0, 11, 15, 18]}
+{"at": "2026-12-30T02:20:17.163718+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 13, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.169456+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 14, "loss": {}, "new": [13]}
+{"at": "2026-12-30T02:20:17.175615+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 15, "loss": {}, "new": [0, 11]}
+{"at": "2026-12-30T02:20:17.182161+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 16, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.189541+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 17, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.195882+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 18, "loss": {}, "new": [0]}
+{"at": "2026-12-30T02:20:17.200323+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 19, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.207710+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 20, "loss": {}, "new": [6]}
+{"at": "2026-12-30T02:20:17.215414+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 21, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.220867+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 22, "loss": {}, "new": [3, 4]}
+{"at": "2026-12-30T02:20:17.228084+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 23, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.233283+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 24, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.240687+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 25, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.244861+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 26, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.252546+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 27, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.259468+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 28, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.264030+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 29, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.270008+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 30, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.274622+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 31, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.281481+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 32, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.285540+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 33, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.289563+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 34, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.294141+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 35, "loss": {"4": "nms"}, "new": []}
+{"at": "2026-12-30T02:20:17.298231+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 36, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.302922+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 37, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.308203+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 38, "loss": {"0": "cap"}, "new": []}
+{"at": "2026-12-30T02:20:17.313583+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 39, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.321985+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 40, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.328921+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 41, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.334710+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 42, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.342651+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 43, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.348622+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 44, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.355887+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 45, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.361202+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 46, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.369318+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 47, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.374054+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 48, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.381144+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 49, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.386555+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 50, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.392294+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 51, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.399150+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 52, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.409192+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 53, "loss": {}, "new": [10, 13, 17]}
+{"at": "2026-12-30T02:20:17.415860+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 54, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.426160+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 55, "loss": {}, "new": [3]}
+{"at": "2026-12-30T02:20:17.435320+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 56, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.443264+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 57, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.451246+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 58, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.461402+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 59, "loss": {"7": "nms"}, "new": []}
+{"at": "2026-12-30T02:20:17.471274+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 60, "loss": {"2": "absent"}, "new": []}
+{"at": "2026-12-30T02:20:17.481286+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 61, "loss": {}, "new": [29]}
+{"at": "2026-12-30T02:20:17.488498+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 62, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.496618+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 131, "step": 63, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.510249+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 0, "loss": {}, "new": [22]}
+{"at": "2026-12-30T02:20:17.518618+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 1, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.527356+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 2, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.536334+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 3, "loss": {"4": "absent"}, "new": []}
+{"at": "2026-12-30T02:20:17.543612+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 4, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.550893+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 5, "loss": {}, "new": [10]}
+{"at": "2026-12-30T02:20:17.559473+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 6, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.570987+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 7, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.579719+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 8, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.588765+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 9, "loss": {"10": "absent"}, "new": []}
+{"at": "2026-12-30T02:20:17.614059+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 10, "loss": {}, "new": [18, 20]}
+{"at": "2026-12-30T02:20:17.658201+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 11, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.666160+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 12, "loss": {}, "new": [0, 11, 15, 18]}
+{"at": "2026-12-30T02:20:17.672298+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 13, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.682004+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 14, "loss": {}, "new": [9, 20]}
+{"at": "2026-12-30T02:20:17.690908+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 15, "loss": {}, "new": [0, 11]}
+{"at": "2026-12-30T02:20:17.696574+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 16, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.703011+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 17, "loss": {"0": "nms"}, "new": []}
+{"at": "2026-12-30T02:20:17.709648+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 18, "loss": {}, "new": [0]}
+{"at": "2026-12-30T02:20:17.715314+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 19, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.721879+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 20, "loss": {}, "new": [6]}
+{"at": "2026-12-30T02:20:17.728546+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 21, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.735541+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 22, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.742202+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 23, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.747612+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 24, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.754778+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 25, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.760576+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 26, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.765966+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 27, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.771536+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 28, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.778068+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 29, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.789900+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 30, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.795388+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 31, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.801229+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 32, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.813303+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 33, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.818688+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 34, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.823828+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 35, "loss": {"4": "nms"}, "new": []}
+{"at": "2026-12-30T02:20:17.829088+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 36, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.834063+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 37, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.842996+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 38, "loss": {"0": "cap"}, "new": []}
+{"at": "2026-12-30T02:20:17.848203+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 39, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.854035+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 40, "loss": {}, "new": [4]}
+{"at": "2026-12-30T02:20:17.861406+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 41, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.867881+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 42, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.883069+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 43, "loss": {}, "new": [2]}
+{"at": "2026-12-30T02:20:17.893013+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 44, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.905101+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 45, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.910425+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 46, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.917549+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 47, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.923240+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 48, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.932273+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 49, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.938201+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 50, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.944567+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 51, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.950399+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 52, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.957481+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 53, "loss": {}, "new": [10, 13, 17]}
+{"at": "2026-12-30T02:20:17.964455+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 54, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.974532+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 55, "loss": {}, "new": [3]}
+{"at": "2026-12-30T02:20:17.980913+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 56, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.988395+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 57, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:17.996854+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 58, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:18.002786+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 59, "loss": {"7": "nms"}, "new": []}
+{"at": "2026-12-30T02:20:18.007904+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 60, "loss": {"2": "absent"}, "new": []}
+{"at": "2026-12-30T02:20:18.014877+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 61, "loss": {}, "new": [5, 26, 27]}
+{"at": "2026-12-30T02:20:18.021464+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 62, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:18.031020+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 132, "step": 63, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:18.076122+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 0, "loss": {}, "new": [15, 22]}
+{"at": "2026-12-30T02:20:18.102674+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 1, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:18.130763+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 2, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:18.159761+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 3, "loss": {"4": "absent"}, "new": [4]}
+{"at": "2026-12-30T02:20:18.196589+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 4, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:18.232081+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 5, "loss": {}, "new": [3, 10]}
+{"at": "2026-12-30T02:20:18.256877+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 6, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:18.288293+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 7, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:18.318457+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 8, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:18.353575+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 9, "loss": {"10": "absent"}, "new": []}
+{"at": "2026-12-30T02:20:18.401162+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 10, "loss": {}, "new": [7, 17, 18, 20]}
+{"at": "2026-12-30T02:20:18.432962+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 11, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:18.488301+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 12, "loss": {}, "new": [0, 4, 8, 11, 15, 18, 20, 25]}
+{"at": "2026-12-30T02:20:18.519471+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 13, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:18.558705+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 14, "loss": {}, "new": [9, 13, 20]}
+{"at": "2026-12-30T02:20:18.595516+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 15, "loss": {}, "new": [0, 1, 2, 11]}
+{"at": "2026-12-30T02:20:18.624845+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 16, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:18.658801+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 17, "loss": {"0": "nms"}, "new": []}
+{"at": "2026-12-30T02:20:18.700243+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 18, "loss": {}, "new": [0]}
+{"at": "2026-12-30T02:20:18.730400+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 19, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:18.764962+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 20, "loss": {}, "new": [6]}
+{"at": "2026-12-30T02:20:18.799791+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 21, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:18.831648+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 22, "loss": {}, "new": [3, 4]}
+{"at": "2026-12-30T02:20:18.870558+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 23, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:18.927792+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 24, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:18.987264+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 25, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:19.019215+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 26, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:19.070985+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 27, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:19.101845+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 28, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:19.131512+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 29, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:19.157712+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 30, "loss": {"0": "cap"}, "new": []}
+{"at": "2026-12-30T02:20:19.190075+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 31, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:19.226357+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 32, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:19.274952+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 33, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:19.311572+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 34, "loss": {"1": "cap"}, "new": []}
+{"at": "2026-12-30T02:20:19.359347+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 35, "loss": {"4": "nms"}, "new": []}
+{"at": "2026-12-30T02:20:19.391195+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 36, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:19.420318+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 37, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:19.449167+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 38, "loss": {"0": "cap"}, "new": []}
+{"at": "2026-12-30T02:20:19.493031+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 39, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:19.563348+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 40, "loss": {}, "new": [4]}
+{"at": "2026-12-30T02:20:19.609597+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 41, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:19.705780+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 42, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:19.787165+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 43, "loss": {}, "new": [2]}
+{"at": "2026-12-30T02:20:19.832319+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 44, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:19.869991+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 45, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:19.908675+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 46, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:19.945375+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 47, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:19.976882+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 48, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:20.006618+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 49, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:20.041634+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 50, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:20.073599+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 51, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:20.104293+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 52, "loss": {"2": "cap"}, "new": []}
+{"at": "2026-12-30T02:20:20.134432+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 53, "loss": {}, "new": [10, 13, 17, 21]}
+{"at": "2026-12-30T02:20:20.160102+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 54, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:20.198204+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 55, "loss": {}, "new": [3, 5, 7, 10]}
+{"at": "2026-12-30T02:20:20.235998+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 56, "loss": {}, "new": [7]}
+{"at": "2026-12-30T02:20:20.275605+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 57, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:20.316492+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 58, "loss": {}, "new": [1, 2, 8]}
+{"at": "2026-12-30T02:20:20.353408+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 59, "loss": {"7": "nms"}, "new": []}
+{"at": "2026-12-30T02:20:20.390594+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 60, "loss": {"2": "absent"}, "new": [2]}
+{"at": "2026-12-30T02:20:20.424388+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 61, "loss": {}, "new": [5, 14, 23, 26, 27, 29]}
+{"at": "2026-12-30T02:20:20.452709+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 62, "loss": {}, "new": []}
+{"at": "2026-12-30T02:20:20.497909+00:00", "phase": "path", "rank": 0, "epoch": null, "arm": 133, "step": 63, "loss": {}, "new": [1, 3, 8]}
+{"at": "2026-12-30T02:20:20.499504+00:00", "phase": "finish_test", "rank": 0, "epoch": null, "protocol": "N07"}
