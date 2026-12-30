@@ -1,0 +1,26 @@
+{
+  "protocol": "P21",
+  "parent": "20261230T201618Z-3a086613478d",
+  "hypotheses": "Q24A Q24B",
+  "question": "Q24A Q24B 同一P128对齐k1/3/5/8的目标增减和冗余，核对正负总权与真实倍率上限。",
+  "baseline": "原 R50 e632da11 FP32 或原 RT-R50vd，冻结COCO标注及原顺序。",
+  "change": "同一P128对齐k1/3/5/8的目标增减和冗余，核对正负总权与真实倍率上限。",
+  "metric": "同类0.5覆盖、重复量及相邻两档图重抽差。",
+  "decision_rule": "1→3覆盖区间全正，之后覆盖净增为零且重复仍增才支持局部平台。否则保留未决。",
+  "inputs": {
+    "subset": "experiments/runs/20261228T201819Z-c535523b0ec1/outputs/subset.json",
+    "k1": "experiments/runs/20261229T052448Z-cac3c7406742/outputs",
+    "k3": "experiments/runs/20261230T201601Z-35357d226e7b/outputs",
+    "k5": "experiments/runs/20261229T052459Z-e153794f2c9c/outputs",
+    "k8": "experiments/runs/20261230T201618Z-3a086613478d/outputs"
+  },
+  "parameters": {
+    "arm": "test"
+  },
+  "seed": 42,
+  "split": "原训练T128、探针P128",
+  "dataset": "COCO2017 仅开发，V4000禁止推理、选择和评价。",
+  "external_weights": true,
+  "stop_rule": "CPU≤4线程，预算180秒。名单、散列或数值异常停止。按图配对重抽2000次中央95%区间；事件图不足20不判群体方向。探索性，未校正多重比较。",
+  "kind": "research"
+}
