@@ -8,7 +8,7 @@ signal.alarm(cfg.get('seconds',1200))
 torch.set_num_threads(1)
 rng=np.random.default_rng(cfg['seed'])
 gt=COCO(str(P['ann']))
-rows=gt.dataset['images'][256:512]
+rows=gt.dataset['images'] if cfg['protocol'] in ('P19','P20') else gt.dataset['images'][256:512]
 def objects(r):
     ann=[a for a in gt.imgToAnns[r['id']] if not a['iscrowd'] and a['area']>0]
     y=np.array([a['category_id'] for a in ann],int)

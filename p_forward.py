@@ -4,8 +4,11 @@ import signal
 
 torch.set_num_threads(4)
 signal.alarm(1800)
-rows=json.load(open(P['ann']))['images'][256:512]
-assert len(rows)==256 and [r['id'] for r in rows]==json.load(open(P['split']))[256:512]
+extra=cfg['protocol']=='P18'
+window=slice(512,1000) if extra else slice(256,512)
+rows=json.load(open(P['ann']))['images']
+if not extra:rows=rows[window]
+assert len(rows)==(488 if extra else 256) and [r['id'] for r in rows]==json.load(open(P['split']))[window]
 net=model()
 tr=net.transformer
 dec=tr.decoder
@@ -33,7 +36,7 @@ def run(i,r):
         if j==2: prefix=h
     a=torch.stack(a)
     assert torch.isfinite(a).all()
-    if i<128:
+    if not extra and i<128:
         pack('state'+str(i),shape=np.array(shape),mem=mem,p=p,u=prefix,**({'m':m} if i<64 else {}))
     pack('layers'+str(i),a=a)
     s,c=a[2,:,:92].softmax(-1)[:,:91].max(1)

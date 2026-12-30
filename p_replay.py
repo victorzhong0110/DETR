@@ -102,7 +102,7 @@ for k in ['25','50','75']:
     else:ans['K'+k]=dict(median=cut,n=[len(hi),len(lo)])
 order=np.argsort(-np.array(controls['density']),kind='stable')
 budget=np.full(len(rows),25)
-budget[order[:128]]=75
+budget[order[:len(rows)//2]]=75
 for arm in ['top','distinct']:
     arms[arm+'D']=[arms[arm+str(k)][i] for i,k in enumerate(budget)]
 case=[]
@@ -141,4 +141,35 @@ d=samples['distinctD']-samples['distinct50']-samples['topD']+samples['top50']
 by=cat[3]-cat[2]-cat[1]+cat[0]
 loo=[np.nanmean(np.delete(by,i)) for i in range(len(by))]
 ans['quota']=dict(metrics=metrics,apInteraction=d[0],ci=ci(d[1:]),leaveOne=[min(loo),max(loo)])
+if 'early' in P:
+    joined=defaultdict(list)
+    for f in sorted(P['early'].glob('events-*.jsonl')):
+        for e in map(json.loads,f.open()):
+            if e['phase']=='audit':
+                lost=e['lost']
+                joined['drop'].append([len(lost),sum(v[4] for v in lost),sum(v[3] for v in lost),sum(v[5] for v in lost)])
+                joined['size'].append([len(e['ratio']),sum(np.array(e['ratio'])>1),np.subtract(*e['iou']).sum()])
+                if e['paired']:joined['near'].append(np.mean(e['paired']))
+            if e['phase']=='redundancy':
+                joined[str(e['k'])].append(e['data'])
+    assert len(joined['drop'])==len(joined['25'])==256
+    joint={}
+    for name in ['drop','size','near']:
+        x=np.array(joined[name]+controls[name])
+        v=draw(len(x),'joint'+name)@x
+        if name=='near':
+            joint[name]=dict(n=len(x),events=np.count_nonzero(x),mean=x.mean(),ci=ci(v[1:]/len(x)))
+        else:
+            keep=v[v[:,0]>0]
+            joint[name]=dict(total=v[0],images=np.count_nonzero(x[:,0]),ci=ci(keep[1:,1:]/keep[1:,:1]))
+    for k in ['25','50','75']:
+        hi=[]
+        lo=[]
+        for part in (joined[k],controls[k]):
+            red,_,_,d=np.array(part).T
+            hi.extend(d[red>np.median(red)])
+            lo.extend(d[red<np.median(red)])
+        v=draw(len(hi),'jh'+k)@np.array(hi)/len(hi)-draw(len(lo),'jl'+k)@np.array(lo)/len(lo)
+        joint['K'+k]=dict(n=[len(hi),len(lo)],events=[np.count_nonzero(hi),np.count_nonzero(lo)],diff=v[0],ci=ci(v[1:]))
+    ans['pooled']=joint
 report(ans)
