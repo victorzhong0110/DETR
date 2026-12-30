@@ -1,0 +1,32 @@
+{
+  "protocol": "N05",
+  "kind": "research",
+  "seed": 42,
+  "question": "F08B 开发集条件预测",
+  "hypotheses": "F08B",
+  "split": "D256",
+  "dataset": "COCO 2017 dev only, no V4000",
+  "baseline": "e62e346 M系列归档。沿用各自原图和名单。",
+  "change": "同图同目标，截边重配与内区锁配扩缩差，统计十阈值覆盖",
+  "metric": "同图同目标，截边重配与内区锁配扩缩差，统计十阈值覆盖",
+  "decision_rule": "锁配每目标平均差缩半且差中差区间为正支持混杂，反方向显著削弱",
+  "stop_rule": "单线程180秒，断言失败停止，图重抽2000次95%区间跨零不判方向。事件图少于20仅限个案。探索性，无多重校正。",
+  "sources": {
+    "r234": "20261229T232835Z-19c96a3878cf",
+    "r4": "20261228T193550Z-e19f136dcbcf",
+    "r9": "20261228T193721Z-5d73740b9e10",
+    "r10": "20261228T193744Z-57cdbf28ebe3",
+    "r11": "20261228T194007Z-f4f8a64bcb89",
+    "r12": "20261228T194208Z-88fe558f5db5",
+    "r14": "20261228T194419Z-9d13bcd6c50f"
+  },
+  "inputs": {
+    "r234": "experiments/runs/20261229T232835Z-19c96a3878cf/outputs",
+    "r4": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs",
+    "r9": "experiments/runs/20261228T193721Z-5d73740b9e10/outputs",
+    "r10": "experiments/runs/20261228T193744Z-57cdbf28ebe3/outputs",
+    "r11": "experiments/runs/20261228T194007Z-f4f8a64bcb89/outputs",
+    "r12": "experiments/runs/20261228T194208Z-88fe558f5db5/outputs",
+    "r14": "experiments/runs/20261228T194419Z-9d13bcd6c50f/outputs"
+  }
+}

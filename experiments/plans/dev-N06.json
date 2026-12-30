@@ -1,0 +1,22 @@
+{
+  "protocol": "N06",
+  "kind": "research",
+  "seed": 42,
+  "question": "F17B 开发集条件预测",
+  "hypotheses": "F17B",
+  "split": "D256 T640",
+  "dataset": "COCO 2017 dev only, no V4000",
+  "baseline": "e62e346 M系列归档。沿用各自原图和名单。",
+  "change": "同图同类同尺寸比较全匹配入选目标掉出前50风险，按图等权",
+  "metric": "同图同类同尺寸比较全匹配入选目标掉出前50风险，按图等权",
+  "decision_rule": "两集风险差区间全正支持，两集全负削弱",
+  "stop_rule": "单线程180秒，断言失败停止，图重抽2000次95%区间跨零不判方向。事件图少于20仅限个案。探索性，无多重校正。",
+  "sources": {
+    "r239": "20261229T233037Z-cfd94edf97c5",
+    "r227": "20261229T232750Z-c1030ef573ad"
+  },
+  "inputs": {
+    "r239": "experiments/runs/20261229T233037Z-cfd94edf97c5/outputs",
+    "r227": "experiments/runs/20261229T232750Z-c1030ef573ad/outputs"
+  }
+}
