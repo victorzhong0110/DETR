@@ -43,7 +43,7 @@ for j,batch in enumerate(np.random.default_rng(42).permutation(128).reshape(32,4
  for i in batch:
   l,b,g,y,small,k,c=assign(i,v,mode=='logCost')
   base=assign(i,v)[5];flip+=int((k!=base).sum());total+=len(k)
-  count=len(y);mult=min(5,99//max(count,1))
+  count=len(y);mult=min(int(mode[-1]) if mode in ('massK3','massK8') else 5,99//max(count,1))
   assert count<100
   if mode=='massK1':mult=1
   inds,slots=linear_sum_assignment(c.repeat_interleave(mult,dim=1).T.numpy())

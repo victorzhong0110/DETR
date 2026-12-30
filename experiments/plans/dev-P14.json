@@ -1,0 +1,23 @@
+{
+  "protocol": "P14",
+  "parent": "20261230T024213Z-de1daf4d6a9b",
+  "hypotheses": "Q10A Q10B Q24A Q24B",
+  "question": "Q10A Q10B Q24A Q24B 按N19R与N20原存事件逐图解码，核对散列，禁止以失败的单线程版本代替。",
+  "baseline": "原 R50 e632da11 FP32 或原 RT-R50vd，冻结COCO标注及原顺序。",
+  "change": "按N19R与N20原存事件逐图解码，核对散列，禁止以失败的单线程版本代替。",
+  "metric": "SHA及恢复数",
+  "decision_rule": "256+128均通过才启用。",
+  "inputs": {
+    "features": "experiments/runs/20261230T024213Z-de1daf4d6a9b/outputs",
+    "dc": "experiments/runs/20261230T023853Z-295f182cf4ed/outputs"
+  },
+  "parameters": {
+    "arm": "test"
+  },
+  "seed": 42,
+  "split": "T128、P128，教师仅T128",
+  "dataset": "COCO2017 仅开发，V4000禁止推理、选择和评价。",
+  "external_weights": true,
+  "stop_rule": "CPU≤4线程，预算120秒。名单、散列或数值异常停止。按图配对重抽2000次中央95%区间；事件图不足20不判群体方向。探索性，未校正多重比较。",
+  "kind": "engineering"
+}

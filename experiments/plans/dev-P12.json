@@ -1,0 +1,26 @@
+{
+  "protocol": "P12",
+  "parent": "20261230T191045Z-24595d6abc30",
+  "hypotheses": "Q14A",
+  "question": "Q14A E前64图，取5/9四角完整普通目标最多窗。整图/真实裁窗 × 原像素及5/9像素。整图高档复用P03，均还原原图。",
+  "baseline": "原 R50 e632da11 FP32 或原 RT-R50vd，冻结COCO标注及原顺序。",
+  "change": "E前64图，取5/9四角完整普通目标最多窗。整图/真实裁窗 × 原像素及5/9像素。整图高档复用P03，均还原原图。",
+  "metric": "锁定同一窗内完整目标，.5/.75最大匹配。",
+  "decision_rule": "两视野提高像素时两档命中区间均正，且高像素整图不低于同像素窗才支持局部像素替代；反向削弱。每个主比较≥20事件图；特权选窗且未换训练尺度。",
+  "inputs": {
+    "weights": "../data/model.pth",
+    "ann": "../data/pann.json",
+    "cache": "experiments/runs/20261230T191045Z-24595d6abc30/outputs",
+    "images": "../data/pval"
+  },
+  "parameters": {
+    "arm": "test"
+  },
+  "seed": 42,
+  "split": "E前64图",
+  "dataset": "COCO2017 仅开发，V4000禁止推理、选择和评价。",
+  "external_weights": true,
+  "stop_rule": "CPU≤4线程，预算900秒。名单、散列或数值异常停止。按图配对重抽2000次中央95%区间；事件图不足20不判群体方向。探索性，未校正多重比较。",
+  "kind": "research",
+  "seconds": 900
+}
