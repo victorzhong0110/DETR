@@ -1,0 +1,29 @@
+{
+  "protocol": "N18",
+  "kind": "research",
+  "seed": 42,
+  "question": "F30A F30B 追加控制",
+  "hypotheses": "F30A F30B",
+  "split": "D16",
+  "dataset": "COCO 2017 dev only, no V4000",
+  "baseline": "e632da11 DETR R50 公开权重，原图核对全模型类别一致，4线程180秒",
+  "change": "预解码，交替AB/BA，计变换、骨干含投影、编码器、解码器含头。固定密度窗与整图。",
+  "metric": "预解码，交替AB/BA，计变换、骨干含投影、编码器、解码器含头。固定密度窗与整图。",
+  "decision_rule": "两顺序编码时间比与平方和比秩相关均>0.3且编码中位比低于1支持趋势。无重复只作线索。",
+  "stop_rule": "3线程，180秒，任一整图类别不符即停，首图预热排除，计时只含模块。",
+  "sources": {
+    "r4": "20261228T193550Z-e19f136dcbcf",
+    "r9": "20261228T193721Z-5d73740b9e10",
+    "r10": "20261228T193744Z-57cdbf28ebe3",
+    "r234": "20261229T232835Z-19c96a3878cf"
+  },
+  "inputs": {
+    "r4": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs",
+    "r9": "experiments/runs/20261228T193721Z-5d73740b9e10/outputs",
+    "r10": "experiments/runs/20261228T193744Z-57cdbf28ebe3/outputs",
+    "r234": "experiments/runs/20261229T232835Z-19c96a3878cf/outputs",
+    "images": "../data/images",
+    "weights": "../data/model.pth"
+  },
+  "external_weights": true
+}

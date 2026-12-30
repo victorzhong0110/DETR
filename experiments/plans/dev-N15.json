@@ -1,0 +1,32 @@
+{
+  "kind": "research",
+  "protocol": "N15",
+  "question": "F43A F43B 追加控制",
+  "hypotheses": "F43A F43B",
+  "baseline": "56ef8ca 既有分组与归档对照。固定同一图、输出或状态，单独检验指定差异。",
+  "change": "M32R同图同分母，将删掉的正例质量均摊到该图所有正例，分类与回归同步降权，保留背景。",
+  "dataset": "COCO 2017 归档预测与标注。只用开发数据，不使用 V4000。",
+  "split": "T128→P128 800冻结输出，固定原顺序和初始指派。",
+  "seed": 42,
+  "metric": "M32R同图同分母，将删掉的正例质量均摊到该图所有正例，分类与回归同步降权，保留背景。",
+  "decision_rule": "若AP与AP小均复现三名单的方向且总体超0.5或小目标超1点才支持实用增益，否则不判。",
+  "stop_rule": "单线程 CPU，每个协议最多 180 秒。原件、对齐或基线校验失败立即停止并保留，不填补。稀少事件（分母不足100或事件图不足20）只报告局部读数。探索性，不作总体显著性结论。",
+  "falsification": "反向结果削弱该预测。代理不能直接裁决原协议，强度不足或跨零保留未决。",
+  "sources": {
+    "r212": "20261229T161445Z-b9438978fee2",
+    "r99": "20261229T031121Z-5b8a046bb949",
+    "r48": "20261228T201819Z-c535523b0ec1",
+    "r51": "20261228T201916Z-b4c578b29898",
+    "r55": "20261228T202216Z-cc1e1d4806a3",
+    "r68": "20261228T204411Z-ce94cd15215d"
+  },
+  "inputs": {
+    "r212": "experiments/runs/20261229T161445Z-b9438978fee2/outputs",
+    "r99": "experiments/runs/20261229T031121Z-5b8a046bb949/outputs",
+    "r48": "experiments/runs/20261228T201819Z-c535523b0ec1/outputs",
+    "r51": "experiments/runs/20261228T201916Z-b4c578b29898/outputs",
+    "r55": "experiments/runs/20261228T202216Z-cc1e1d4806a3/outputs",
+    "r68": "experiments/runs/20261228T204411Z-ce94cd15215d/outputs"
+  },
+  "arm": "soft"
+}
