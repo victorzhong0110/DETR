@@ -1,0 +1,27 @@
+loading annotations into memory...
+Done (t=0.01s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.01s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=1.25s).
+Accumulating evaluation results...
+DONE (t=0.39s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.410
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.644
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.446
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.095
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.400
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.690
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.311
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.497
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.527
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.137
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.508
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.807
+[0. 0. 0. 0. 0. 0.] {'AP': np.float64(41.01890507335735), 'AP75': np.float64(44.609224898206), 'APS': np.float64(9.520560155538536), 'APL': np.float64(69.01701801456002), 'AR': np.float64(52.66819692187339), 'hits': 608, 'n': 829, 'dup': 1938}
+{'metrics': {'AP': np.float64(41.01890507335735), 'AP75': np.float64(44.609224898206), 'APS': np.float64(9.520560155538536), 'APL': np.float64(69.01701801456002), 'AR': np.float64(52.66819692187339), 'hits': 608, 'n': 829, 'dup': 1938}, 'maxError': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'cache': '../data/20261230T024213Z-de1daf4d6a9b'}
