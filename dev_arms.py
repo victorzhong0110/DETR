@@ -3,7 +3,7 @@ from util.box_ops import generalized_box_iou as giou,box_cxcywh_to_xyxy as xy,bo
 import torch.nn.functional as F
 torch.set_num_threads(1)
 gt=COCO(str(P['subset']));rows=gt.dataset['images'][:128]+gt.dataset['images'][512:]
-rng=np.random.default_rng(42);order=rng.permutation(128);hider=np.random.default_rng(42)
+rng=np.random.default_rng(cfg['seed']);order=rng.permutation(128);hider=np.random.default_rng(42)
 def load(i):
  r=rows[i];a=[x for x in gt.imgToAnns[r['id']] if not x['iscrowd'] and x['area']>0]
  y=torch.tensor([x['category_id'] for x in a],dtype=torch.long)
