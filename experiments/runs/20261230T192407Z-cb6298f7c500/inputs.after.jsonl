@@ -1,0 +1,3 @@
+{"bytes": 252907541, "file": "../data/annotations_trainval2017.zip", "role": "archive", "sha256": "113a836d90195ee1f884e704da6304dfaaecff1f023f49b6ca93c4aaae470268"}
+{"bytes": 160148, "file": "experiments/runs/20261230T191007Z-6b450b338d30/outputs/events-0000-000000.jsonl", "role": "old", "sha256": "418ba5b500d5e87dd68b4055176d453d1b20b55b16ed220f0deb5a0843535daa"}
+{"bytes": 39038, "file": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs/split.json", "role": "split", "sha256": "764bebc9d93fffbe0254abe369b3afaaf346c494f22eb5e04876fa17561d865c"}
