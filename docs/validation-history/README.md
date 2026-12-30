@@ -1,5 +1,33 @@
 # 低成本验证的证据与恢复方法
 
+## M 与 N 的恢复边界
+
+从研究分支快照 `e62e3465c95b7ca6567ee589cbbf4a22f6340100` 读入 274 次登记。L 阶段及以下旧说明按当时快照保留。以[续核](../DETR-followup.md)、[登记索引](../DETR-run-index.md)和[逐次批注](../DETR-validation-runs.md)为当前入口。
+
+- M01–40 共49次登记，40次正常退出。M12 和 M12R 均失败，M12S 成功。M20 名单校验失败，M20R 恢复原坐标偏移。M32–37 六次因局部变量遮蔽模块而失败，M32R–37R 各自关联首试。原产物和 stderr 全部保留，失败不提供有效端点。每次的上级、方案、启动、源树和文件散列以登记本身为准。
+- M 的源码由原工作树分批送入分支，`start.json` 的本地提交不保证是远端可达对象。例如 M01 的 936ef0e991f376d9232e3886ae3bbe3ba84188e8 在 GitHub 的 commit API 返回 404。能确认各入口文件在 e62e346 中可读，未能证明每个旧执行树与该快照完全相同。未重跑旧 M，也未补造旧 Git 对象。N 的源提交和树可从分支历史直接核验。
+- N01–18 按离线流程先本地提交与登记、分批推送，N03、N04 初版误把多指标合取区间，保留正常退出状态和 invalid 批注。只纳入逐列计算并关联首试的 N03R、N04R。N19 起按在线流程登记。早期部分新分析未设 parent，依据 plan 内 sources、inputs 和原清单追踪，不改历史。
+- N11–13 的原图来自 images.json 中 D32 的 coco_url（HTTPS），使用 [R50 权重](https://dl.fbaipublicfiles.com/detr/detr-r50-e632da11.pth)。早期计划通过 weights 和 SHA 登记，未单列 external_weights 标志。N19–20 另用原 [subset.json](../../experiments/runs/20261228T201819Z-c535523b0ec1/outputs/subset.json) 中 0–127 及 512–639 图像，教师使用 [DC5 权重](https://dl.fbaipublicfiles.com/detr/detr-r50-dc5-f0fb7ef5.pth)。原图片与外部权重不随库分发。重建缓存按运行 ID 留存，*.npz.b64 是原始 NPZ 的 zlib 压缩后再 base64 编码。N19 单线程坐标最大误差0.425像素，失败。N19R 恢复原双线程，分数、类别、坐标全等。DC5 校验尺寸与名单，并以双处基准检查端点。
+- M09 的 [CSV](https://github.com/katyazavr/sam2-interactive-segmentation/blob/57a97f9da9c4473729c96e138043ec625f792051/data/processed/objects.csv) 在 ../round2/objects.csv，SHA-256 cdb3657762417b743217b4f3d1cc50d69a536f07d21317354df2a74b9129d098，Git blob 58031abdcfe3a4ac22e6385c59aed74e006e3f3d，复取双重校验一致。N27–28 的[官方压缩包](https://images.cocodataset.org/annotations/annotations_trainval2017.zip) 在 ../data/annotations_trainval2017.zip，SHA-256 113a836d90195ee1f884e704da6304dfaaecff1f023f49b6ca93c4aaae470268。原 ann2.json 的 SHA-256 与包中 instances_val2017.json 一致。完整文件用于指纹校验与开发图 ID 白名单提取。不对其他图做统计、推理或选取。
+- 环境包以每条 start.json 为准。N 前向使用 CPU PyTorch 2.7.1、torchvision 0.22.1，原计划中 180 秒是单个方案预算。多臂配对脚本在同一登记内共享输入，逐臂事件与输出可分开核查。重抽和等范数参照仅用于诊断。APnc、COCO AP、同类最大匹配命中及按分数贪心匹配口径不同。
+
+在仓库根目录执行。首个缓存命令只读归档，传入 `--write` 才解码至 ../data/运行ID 并核对散列，已有文件不会覆盖。外部输入缺失在输入检查里单报，不能用缺失计数代替验证成功。复现实验使用原计划复制件、原启动 argv 和新的登记，cache 生成器会写入新的 ID。恢复时直接读已归档文件即可。
+
+```bash
+python3 ledger.py verify
+python3 ledger.py index
+python3 ledger.py query "SELECT status, count(*) FROM runs GROUP BY status"
+python3 docs/validation-history/check_caches.py
+python3 docs/validation-history/check_inputs.py
+python3 docs/validation-history/check_report.py
+```
+
+### 中断续接
+
+远端 b6a4019 的 N35 只有登记文件。本地确有 inputs.jsonl、八组原始事件、summary.json 与空 order.jsonl，缺少输入后清单、结束事件和退出码。用 ledger.py recover 按 incomplete 原样封存，未重跑。关联 N36 只核验 36 项输入的当前散列和 1024 项已保存 AP 的成对差，所有极值与计数同摘要一致，不推定原进程成功。N26both 在远端确认时出现 HTTP 503，子进程没有启动。N31 图号索引错误、N32 超时，均另立关联重试。
+
+## 历史说明（截至 L43）
+
 [验证清单](../DETR-validation.md) · [运行和判据](../DETR-validation-runs.md) · [原记录规范](../../experiments/README.md)
 
 本轮从 `studies/detr-recovery` 的 `ac2f2b8` 接续。先取回初始 180 条登记的 2722 个文件及本轮所需源码，核对指纹，再运行记录器的完整性检查。网络环境不支持直接从本地 Git 推送，使用项目的离线登记方式。执行树是由上述文件构成的局部快照，独立于 GitHub 完整仓库。批量传输只改变发布方式。每次执行前的代码提交、独立登记、封存、批注和失败重试均可由本目录复原。

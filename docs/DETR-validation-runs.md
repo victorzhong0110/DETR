@@ -1,4 +1,4 @@
-# L01–43　逐次运行与证据
+# L、M、N 系列　逐次运行与证据
 
 [判定总表](DETR-validation.md) · [全部登记](DETR-run-index.md) · [恢复说明](validation-history/README.md)
 
@@ -543,3 +543,1363 @@
 **批注**　仅开发域。P128原阈值0.93751085下误报0.5次/图，前512图为0.5332。目标数构成贡献0.0216至0.0273次/图。按图重抽阈值的95%分位范围0.9175至0.9543。前512图非独立留出，不判V4000。
 
 [计划](../experiments/runs/20261229T225105Z-8fd4e82c5e12/plan.json) · [启动](../experiments/runs/20261229T225105Z-8fd4e82c5e12/start.json) · [输入](../experiments/runs/20261229T225105Z-8fd4e82c5e12/inputs.jsonl) · [原始流](../experiments/runs/20261229T225105Z-8fd4e82c5e12/streams/) · [过程事件](../experiments/runs/20261229T225105Z-8fd4e82c5e12/outputs/) · [控制台](validation-history/console/L43-retry.log) · [摘要](../experiments/runs/20261229T225105Z-8fd4e82c5e12/outputs/summary.json)
+
+# M 与 N 追加检验
+
+M 登记源码号来自原离线工作树，入口链接指公开到本分支的文件。N 登记号可沿当前分支回查。N03 和 N04 虽正常退出，区间无效，只采纳 R 版。
+
+## M01　F09B
+
+[20261229T232742Z-3b8a89faa096](../experiments/runs/20261229T232742Z-3b8a89faa096/) · [completed](../experiments/runs/20261229T232742Z-3b8a89faa096/end.json) · [计划](../experiments/runs/20261229T232742Z-3b8a89faa096/plan.json) · [输入](../experiments/runs/20261229T232742Z-3b8a89faa096/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T232742Z-3b8a89faa096/start.json) · [原始流](../experiments/runs/20261229T232742Z-3b8a89faa096/streams/) · [输出](../experiments/runs/20261229T232742Z-3b8a89faa096/outputs/) · [汇总](../experiments/runs/20261229T232742Z-3b8a89faa096/outputs/summary.json) · [批注](../experiments/runs/20261229T232742Z-3b8a89faa096/notes/20261229T232854Z-e7570ec64bef.json)
+
+上级 `20261228T201819Z-c535523b0ec1`。登记源码 `936ef0e991f376d9232e3886ae3bbe3ba84188e8`，仓库入口 [resolve_fixed.py](../resolve_fixed.py)。
+
+T640 800。逐个目标删除并重解，记录同类归一化距离≤1的邻居、旧槽接收者及按图重抽2000次的再利用率差。
+
+**判据**　若只有近邻图才重用且差区间为正，支持强预测。孤立目标也重用则削弱排他版本。
+
+**记录**　T640 逐目标删除。近邻再利用58/2580，孤立3/1807，图重抽率差区间+1.42至+2.78个百分点。61例中54例转给同类近邻。支持竞争富集，削弱仅拥挤时发生，另查D256原名单。
+
+## M02　F17A F17B
+
+[20261229T232750Z-c1030ef573ad](../experiments/runs/20261229T232750Z-c1030ef573ad/) · [completed](../experiments/runs/20261229T232750Z-c1030ef573ad/end.json) · [计划](../experiments/runs/20261229T232750Z-c1030ef573ad/plan.json) · [输入](../experiments/runs/20261229T232750Z-c1030ef573ad/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T232750Z-c1030ef573ad/start.json) · [原始流](../experiments/runs/20261229T232750Z-c1030ef573ad/streams/) · [输出](../experiments/runs/20261229T232750Z-c1030ef573ad/outputs/) · [汇总](../experiments/runs/20261229T232750Z-c1030ef573ad/outputs/summary.json) · [批注](../experiments/runs/20261229T232750Z-c1030ef573ad/notes/20261229T232854Z-058283125b61.json)
+
+上级 `20261228T201819Z-c535523b0ec1`。登记源码 `1219b14318ca6225966d61ca9365e77d3e4d7c23`，仓库入口 [resolve_fixed.py](../resolve_fixed.py)。
+
+T640 800。按 GT 数、类别、面积档精确配平，比较原全槽代表掉出前50率。总预算32000固定，按≥0.1候选数排序，前半75后半25，比较近邻双中。
+
+**判据**　图重抽2000次后近邻掉出率差或配额净增双中区间全正支持相应预测，跨零不判，负向削弱。
+
+**记录**　固定32000总量，近邻双中1379→1417，增42丢4。图重抽净差22至56。配平后三条件掉出率差区间−3.99至+2.33个百分点。支持配额的局部预测，低分独立效应未决。转核原D256。
+
+## M03　F13B
+
+[20261229T232754Z-cc52cd2324aa](../experiments/runs/20261229T232754Z-cc52cd2324aa/) · [completed](../experiments/runs/20261229T232754Z-cc52cd2324aa/end.json) · [计划](../experiments/runs/20261229T232754Z-cc52cd2324aa/plan.json) · [输入](../experiments/runs/20261229T232754Z-cc52cd2324aa/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T232754Z-cc52cd2324aa/start.json) · [原始流](../experiments/runs/20261229T232754Z-cc52cd2324aa/streams/) · [输出](../experiments/runs/20261229T232754Z-cc52cd2324aa/outputs/) · [汇总](../experiments/runs/20261229T232754Z-cc52cd2324aa/outputs/summary.json) · [批注](../experiments/runs/20261229T232754Z-cc52cd2324aa/notes/20261229T232855Z-6637bfe0de39.json)
+
+上级 `20261228T201819Z-c535523b0ec1`。登记源码 `db95d2232d46a10405636e2c134edf27edd133b6`，仓库入口 [resolve_fixed.py](../resolve_fixed.py)。
+
+T512 拟合 P128 评价。仅改变权重，分别均衡预测类别、预测尺寸、负项减半。相同求根器与斜率，测截距、原分布探针BCE差。
+
+**判据**　若自然构成重权使截距跨0.3且BCE增益缩水过半，支持构成主导。两者均未达线削弱强版本。人工改负项只作阳性对照。
+
+**记录**　偏置−2.406，均类−2.310，均尺寸−2.409，探针BCE降幅均约0.063。负项减半移至−1.741。真实构成重权未过预设线，削弱构成主导。不可替代换域复评。
+
+## M04　F36A
+
+[20261229T232756Z-40ca2a426249](../experiments/runs/20261229T232756Z-40ca2a426249/) · [completed](../experiments/runs/20261229T232756Z-40ca2a426249/end.json) · [计划](../experiments/runs/20261229T232756Z-40ca2a426249/plan.json) · [输入](../experiments/runs/20261229T232756Z-40ca2a426249/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T232756Z-40ca2a426249/start.json) · [原始流](../experiments/runs/20261229T232756Z-40ca2a426249/streams/) · [输出](../experiments/runs/20261229T232756Z-40ca2a426249/outputs/) · [汇总](../experiments/runs/20261229T232756Z-40ca2a426249/outputs/summary.json) · [批注](../experiments/runs/20261229T232756Z-40ca2a426249/notes/20261229T232855Z-4a2603f9cd20.json)
+
+上级 `20261229T161014Z-f2f41b41bc66`。登记源码 `cc595efd08cf5e64079292ba33aa6587721edc7a`，仓库入口 [resolve_fixed.py](../resolve_fixed.py)。
+
+T128 固定输出 L23。同批同状态，以目标数超过批均值图的回归合梯度作参照。比较两种分母与该方向余弦，重抽32批。
+
+**判据**　向密集图偏转的批次过半且均差区间全正支持即时方向，负向削弱，不解释AP。
+
+**记录**　同一冻结状态32批有31批转向高于批均数的图，平均余弦差区间0.272至0.562。支持即时方向。未分解完整网络或320的性能变化。
+
+## M05　F37A
+
+[20261229T232758Z-f47b416997e5](../experiments/runs/20261229T232758Z-f47b416997e5/) · [completed](../experiments/runs/20261229T232758Z-f47b416997e5/end.json) · [计划](../experiments/runs/20261229T232758Z-f47b416997e5/plan.json) · [输入](../experiments/runs/20261229T232758Z-f47b416997e5/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T232758Z-f47b416997e5/start.json) · [原始流](../experiments/runs/20261229T232758Z-f47b416997e5/streams/) · [输出](../experiments/runs/20261229T232758Z-f47b416997e5/outputs/) · [汇总](../experiments/runs/20261229T232758Z-f47b416997e5/outputs/summary.json) · [批注](../experiments/runs/20261229T232758Z-f47b416997e5/notes/20261229T232855Z-50c0651a5645.json)
+
+上级 `20261228T205126Z-c00fdf74cd62`。登记源码 `f1e2a32bf2ae78abeae98b748017a5f232d6ad14`，仓库入口 [resolve_fixed.py](../resolve_fixed.py)。
+
+T32 × P128。读取已保存的实际分类梯度，按独立探针标注和初始指派重算分类头梯度，比较两梯度余弦。
+
+**判据**　5批全探针同向且每批超过4块支持局部方向。混合则不判，反向削弱。每块不算独立训练。
+
+**记录**　全探针梯度余弦差5批三正两负，分块为6、6、7、2、2块为正。均值+0.0532不满足判据。原5批不足，后续需新近似平局样本。
+
+## M06　F42A Q24A
+
+[20261229T232800Z-a4f9e07132c7](../experiments/runs/20261229T232800Z-a4f9e07132c7/) · [completed](../experiments/runs/20261229T232800Z-a4f9e07132c7/end.json) · [计划](../experiments/runs/20261229T232800Z-a4f9e07132c7/plan.json) · [输入](../experiments/runs/20261229T232800Z-a4f9e07132c7/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T232800Z-a4f9e07132c7/start.json) · [原始流](../experiments/runs/20261229T232800Z-a4f9e07132c7/streams/) · [输出](../experiments/runs/20261229T232800Z-a4f9e07132c7/outputs/) · [汇总](../experiments/runs/20261229T232800Z-a4f9e07132c7/outputs/summary.json) · [批注](../experiments/runs/20261229T232800Z-a4f9e07132c7/notes/20261229T232856Z-0e02c7a025e9.json)
+
+上级 `20261229T052448Z-cac3c7406742`。登记源码 `6f6305cede8e470624dd1add39c0cf400c4fcf4f`，仓库入口 [resolve_fixed.py](../resolve_fixed.py)。
+
+P128 320。解除一对一，检查k1无合格框的GT在守恒k5能否得到框，数新增候选是否集中于原有覆盖。
+
+**判据**　新增集中原有覆盖达九成支持冗余部分。无框变有框削弱完全无救回版本。
+
+**记录**　P128 613对613。48个候选变多的目标有43个原已覆盖，略低于九成。216个原无框目标救回5个。完全无救回被削弱，冗余主导未达线。只统计终点，需逐个新分配核查。
+
+## M07　F47A F47B Q10A
+
+[20261229T232802Z-83e8302a912e](../experiments/runs/20261229T232802Z-83e8302a912e/) · [completed](../experiments/runs/20261229T232802Z-83e8302a912e/end.json) · [计划](../experiments/runs/20261229T232802Z-83e8302a912e/plan.json) · [输入](../experiments/runs/20261229T232802Z-83e8302a912e/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T232802Z-83e8302a912e/start.json) · [原始流](../experiments/runs/20261229T232802Z-83e8302a912e/streams/) · [输出](../experiments/runs/20261229T232802Z-83e8302a912e/outputs/) · [汇总](../experiments/runs/20261229T232802Z-83e8302a912e/outputs/summary.json) · [批注](../experiments/runs/20261229T232802Z-83e8302a912e/notes/20261229T232856Z-1b8083c9b4da.json)
+
+上级 `20261229T032650Z-8954f76b3954`。登记源码 `ce49395e11146d5da69bd47371c706ced3874f19`，仓库入口 [resolve_fixed.py](../resolve_fixed.py)。
+
+P128 320 与32步轨迹。四格逐图删除重算交互，在首批后读取同图颈部单开相对基线的两处对齐损失。
+
+**判据**　编码器和颈部损失平均同降支持兼容性线索。删图反号削弱交互稳健性。无等范数臂不作因果结论。
+
+**记录**　四格AP重放通过。删一图交互区间−0.002至+0.244，127/128为正。仅颈部监督使后124图两损失平均变化−0.000922、−0.000008。弱兼容性线索，缺等范数臂，不能裁决主因。
+
+## M08　F46B Q27A
+
+[20261229T232818Z-dc0883ddfea4](../experiments/runs/20261229T232818Z-dc0883ddfea4/) · [completed](../experiments/runs/20261229T232818Z-dc0883ddfea4/end.json) · [计划](../experiments/runs/20261229T232818Z-dc0883ddfea4/plan.json) · [输入](../experiments/runs/20261229T232818Z-dc0883ddfea4/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T232818Z-dc0883ddfea4/start.json) · [原始流](../experiments/runs/20261229T232818Z-dc0883ddfea4/streams/) · [输出](../experiments/runs/20261229T232818Z-dc0883ddfea4/outputs/) · [汇总](../experiments/runs/20261229T232818Z-dc0883ddfea4/outputs/summary.json) · [批注](../experiments/runs/20261229T232818Z-dc0883ddfea4/notes/20261229T232856Z-4a611f36f51f.json)
+
+上级 `20261229T030820Z-886c86a6ac33`。登记源码 `49b0026bfa5b32c0b2ee19ac1c75fc0941d908fd`，仓库入口 [resolve_fixed.py](../resolve_fixed.py)。
+
+T128 320 初始两层。同目标双中且末层IoU更优时，比较独立和共享的等范数0.003单次教师方向更新，对真实L1的影响。
+
+**判据**　独立平均改善、共享改善不足其一半支持抵消线索。未使用真实训练教师清单，不能确认优选效果。
+
+**记录**　309对的等长更新，独立移动平均L1降0.000433，共享降0.000197。支持共享抵消分量，未验证优选强于等量随机。需对真实教师名单再检。
+
+## M09　F01A F02A F02B F03A F04A Q12B
+
+[20261229T232835Z-19c96a3878cf](../experiments/runs/20261229T232835Z-19c96a3878cf/) · [completed](../experiments/runs/20261229T232835Z-19c96a3878cf/end.json) · [计划](../experiments/runs/20261229T232835Z-19c96a3878cf/plan.json) · [输入](../experiments/runs/20261229T232835Z-19c96a3878cf/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T232835Z-19c96a3878cf/start.json) · [原始流](../experiments/runs/20261229T232835Z-19c96a3878cf/streams/) · [输出](../experiments/runs/20261229T232835Z-19c96a3878cf/outputs/) · [汇总](../experiments/runs/20261229T232835Z-19c96a3878cf/outputs/summary.json) · [批注](../experiments/runs/20261229T232835Z-19c96a3878cf/notes/20261229T232857Z-e1193656d14a.json)
+
+上级 `20261228T194419Z-9d13bcd6c50f`。登记源码 `bf583e860b1b5c82d6d1d6365d5c61cce573a8e9`，仓库入口 [resolve_join.py](../resolve_join.py)。
+
+D256 仅原始标注 ID。按图片及标注 ID 连接公开框表。逐层按旧代码复核 .3/.5/.75 含同类和无类的槽号与目标映射。
+
+**判据**　1861 个目标必须全相等，9216 个映射全等才能用。无 crowd 时禁止替代官方 AP。
+
+**记录**　公开框表的文件和Git指纹匹配。D256非crowd标注1861个按原ID全部对应，六层共9216个已封存匹配映射零差异。仅用于非crowd检验，不替代原完整标注。外部来源与限制见计划。
+
+## M10　F01A F03A F04A Q12B
+
+[20261229T233019Z-d9f522d4184e](../experiments/runs/20261229T233019Z-d9f522d4184e/) · [completed](../experiments/runs/20261229T233019Z-d9f522d4184e/end.json) · [计划](../experiments/runs/20261229T233019Z-d9f522d4184e/plan.json) · [输入](../experiments/runs/20261229T233019Z-d9f522d4184e/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233019Z-d9f522d4184e/start.json) · [原始流](../experiments/runs/20261229T233019Z-d9f522d4184e/streams/) · [输出](../experiments/runs/20261229T233019Z-d9f522d4184e/outputs/) · [汇总](../experiments/runs/20261229T233019Z-d9f522d4184e/outputs/summary.json) · [批注](../experiments/runs/20261229T233019Z-d9f522d4184e/notes/20261229T233113Z-2c7b48e53488.json)
+
+上级 `20261229T232835Z-19c96a3878cf`。登记源码 `41825dcc850830d0801f3e16a9f885e437f0342f`，仓库入口 [resolution_dev.py](../resolution_dev.py)。
+
+D256 按原 GT 顺序，六层冻结输出。缺 crowd，不报告标准AP。。逐GT算六层所有槽的最大IoU与原槽IoU，不要求配对。区分追回、回退、双漏及换槽救回。
+
+**判据**　过半追回跨过.5支持几何主导，低于半数削弱主导。双漏中全程无框过半支持缺框。原槽先过线丢失、另一槽仍达标才算先后。换槽仍命中是分母差的直接例子。
+
+**记录**　47个追回中15个真跨几何门槛。双漏358中218六层都无框。31个原槽IoU跌破0.5，16个仍有前50替补。12个几何回退中11个首步下降，仅2个原槽掉线时仍有替补。后者只在11图，不能推出通常时序。
+
+## M11　F02A F02B F09B
+
+[20261229T233022Z-4e720eef5d44](../experiments/runs/20261229T233022Z-4e720eef5d44/) · [completed](../experiments/runs/20261229T233022Z-4e720eef5d44/end.json) · [计划](../experiments/runs/20261229T233022Z-4e720eef5d44/plan.json) · [输入](../experiments/runs/20261229T233022Z-4e720eef5d44/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233022Z-4e720eef5d44/start.json) · [原始流](../experiments/runs/20261229T233022Z-4e720eef5d44/streams/) · [输出](../experiments/runs/20261229T233022Z-4e720eef5d44/outputs/) · [汇总](../experiments/runs/20261229T233022Z-4e720eef5d44/outputs/summary.json) · [批注](../experiments/runs/20261229T233022Z-4e720eef5d44/notes/20261229T233113Z-262424b3fb46.json)
+
+上级 `20261229T232835Z-19c96a3878cf`。登记源码 `9f078bf6488735ae6db31058f8f2fdb701976ca6`，仓库入口 [resolution_dev.py](../resolution_dev.py)。
+
+D256 按原 GT 顺序，六层冻结输出。缺 crowd，不报告标准AP。。原第3层命中集按类别、近邻、GT数每5个一档、初始IoU每0.2一档配平。重放四份删除清单，记录真实接收者。
+
+**判据**　小目标率差仍显著为正支持残余尺寸关联，缩小过半且小目标更密集支持近邻线索。删除重用若多为同类近邻支持竞争。分母不足不作总体判断。
+
+**记录**　条件可比权重各198，非小/小回退0.75和6.57，差区间+0.57至+5.56个百分点。控制后仍有尺寸关联，不能证明同像素机制。旧删除名单28个槽获接收，23个转同类近邻，一例来自孤立组。另做像素干预。
+
+## M12　F08A F08B
+
+[20261229T233025Z-e4eae834f528](../experiments/runs/20261229T233025Z-e4eae834f528/) · [failed](../experiments/runs/20261229T233025Z-e4eae834f528/end.json) · [计划](../experiments/runs/20261229T233025Z-e4eae834f528/plan.json) · [输入](../experiments/runs/20261229T233025Z-e4eae834f528/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233025Z-e4eae834f528/start.json) · [原始流](../experiments/runs/20261229T233025Z-e4eae834f528/streams/) · [输出](../experiments/runs/20261229T233025Z-e4eae834f528/outputs/) · 排除 · [批注](../experiments/runs/20261229T233025Z-e4eae834f528/notes/20261229T233114Z-1ebdb1f626ff.json)
+
+上级 `20261229T232835Z-19c96a3878cf`。登记源码 `7c766e61b6b21e68d21f16a51cee509eb3ad9c60`，仓库入口 [resolution_dev.py](../resolution_dev.py)。
+
+D256 按原 GT 顺序，六层冻结输出。缺 crowd，不报告标准AP。。锁定原匹配、排除边界，复原1.05与0.95比例，跟踪IoU与十档通过变化。
+
+**判据**　预测面积偏大过半、增减IoU差按图重抽两个区间均高于零才支持偏大。未达线不归因AP。
+
+**记录**　第一图算面积时两维右下角错减四维框，退出无汇总。保留失败，另立M12R。
+
+## M13　F16B
+
+[20261229T233026Z-968cc62fa264](../experiments/runs/20261229T233026Z-968cc62fa264/) · [completed](../experiments/runs/20261229T233026Z-968cc62fa264/end.json) · [计划](../experiments/runs/20261229T233026Z-968cc62fa264/plan.json) · [输入](../experiments/runs/20261229T233026Z-968cc62fa264/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233026Z-968cc62fa264/start.json) · [原始流](../experiments/runs/20261229T233026Z-968cc62fa264/streams/) · [输出](../experiments/runs/20261229T233026Z-968cc62fa264/outputs/) · [汇总](../experiments/runs/20261229T233026Z-968cc62fa264/outputs/summary.json) · [批注](../experiments/runs/20261229T233026Z-968cc62fa264/notes/20261229T233115Z-1e825fccf6c9.json)
+
+上级 `20261229T232835Z-19c96a3878cf`。登记源码 `ae738ff0cc60c8ff7966127db8d2a2e148f65252`，仓库入口 [resolution_dev.py](../resolution_dev.py)。
+
+D256 按原 GT 顺序，六层冻结输出。缺 crowd，不报告标准AP。。固定原NMS名单，以未抑制时0.5贪心身份拆分只去误报、只去正例与全去。重新匹配，计算普通目标APnc和逐档分数。
+
+**判据**　两种单删AP50nc作用相反且各绝对至少0.2点、合删小于较小者才支持显著抵消。否则削弱大幅抵消。
+
+**记录**　普通GT口径下删去10个TP、10113个其他候选。仅删其他项AP50nc升0.622，仅删TP降0.162，合删升0.506。存在部分相抵，未达双向0.2点及净变化条件，削弱大幅抵消。缺crowd，不推官方AP。
+
+## M14　F17A F17B
+
+[20261229T233037Z-cfd94edf97c5](../experiments/runs/20261229T233037Z-cfd94edf97c5/) · [completed](../experiments/runs/20261229T233037Z-cfd94edf97c5/end.json) · [计划](../experiments/runs/20261229T233037Z-cfd94edf97c5/plan.json) · [输入](../experiments/runs/20261229T233037Z-cfd94edf97c5/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233037Z-cfd94edf97c5/start.json) · [原始流](../experiments/runs/20261229T233037Z-cfd94edf97c5/streams/) · [输出](../experiments/runs/20261229T233037Z-cfd94edf97c5/outputs/) · [汇总](../experiments/runs/20261229T233037Z-cfd94edf97c5/outputs/summary.json) · [批注](../experiments/runs/20261229T233037Z-cfd94edf97c5/notes/20261229T233115Z-107ac8b1669e.json)
+
+上级 `20261229T232835Z-19c96a3878cf`。登记源码 `1f88defe839bb3c3ce3894edffa3430040f8793b`，仓库入口 [resolution_dev.py](../resolution_dev.py)。
+
+D256 按原 GT 顺序，六层冻结输出。缺 crowd，不报告标准AP。。保持12800总槽。按≥0.1候选数前半75、其余25，对比原50名近邻双中。固定图内GT数量、真类及尺度档比较全槽代表掉出率。
+
+**判据**　原始575对及各图受损数先复核。配额净救回或近邻额外风险按图重抽区间全正支持相应解释，跨零未决。
+
+**记录**　原575对近邻，固定50同时覆盖538对。同额重分新增26丢1，净+25，图重抽12至40。配平后近邻额外掉出率差区间−10.88至+2.09个百分点。支持配额效应，未区分得分偏低。分配规则固定。
+
+## M12R　F08A F08B
+
+[20261229T233049Z-1175602d187d](../experiments/runs/20261229T233049Z-1175602d187d/) · [failed](../experiments/runs/20261229T233049Z-1175602d187d/end.json) · [计划](../experiments/runs/20261229T233049Z-1175602d187d/plan.json) · [输入](../experiments/runs/20261229T233049Z-1175602d187d/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233049Z-1175602d187d/start.json) · [原始流](../experiments/runs/20261229T233049Z-1175602d187d/streams/) · [输出](../experiments/runs/20261229T233049Z-1175602d187d/outputs/) · 排除 · [批注](../experiments/runs/20261229T233049Z-1175602d187d/notes/20261229T233114Z-212ad6e030bb.json)
+
+上级 `20261229T233025Z-e4eae834f528`。登记源码 `457d43817704f8d5b49126478546906bcb35f597`，仓库入口 [resolve_scale_retry.py](../resolve_scale_retry.py)。
+
+D256 按原 GT 顺序，六层冻结输出。缺 crowd，不报告标准AP。。锁定原匹配、排除边界，复原1.05与0.95比例，跟踪IoU与十档通过变化。
+
+**判据**　预测面积偏大过半、增减IoU差按图重抽两个区间均高于零才支持偏大。未达线不归因AP。
+
+**记录**　更改面积切片时误改IoU输入，第一图退出，无汇总。保留失败和代码，以M12S修正。
+
+## M12S　F08A F08B
+
+[20261229T233057Z-9fda12d7ebf5](../experiments/runs/20261229T233057Z-9fda12d7ebf5/) · [completed](../experiments/runs/20261229T233057Z-9fda12d7ebf5/end.json) · [计划](../experiments/runs/20261229T233057Z-9fda12d7ebf5/plan.json) · [输入](../experiments/runs/20261229T233057Z-9fda12d7ebf5/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233057Z-9fda12d7ebf5/start.json) · [原始流](../experiments/runs/20261229T233057Z-9fda12d7ebf5/streams/) · [输出](../experiments/runs/20261229T233057Z-9fda12d7ebf5/outputs/) · [汇总](../experiments/runs/20261229T233057Z-9fda12d7ebf5/outputs/summary.json) · [批注](../experiments/runs/20261229T233057Z-9fda12d7ebf5/notes/20261229T233114Z-946a41d86423.json)
+
+上级 `20261229T233049Z-1175602d187d`。登记源码 `cfca0a0758cf431e3c502cb27500f2ef6ef902be`，仓库入口 [resolve_scale_final.py](../resolve_scale_final.py)。
+
+D256 按原 GT 顺序，六层冻结输出。缺 crowd，不报告标准AP。。锁定原匹配、排除边界，复原1.05与0.95比例，跟踪IoU与十档通过变化。
+
+**判据**　预测面积偏大过半、增减IoU差按图重抽两个区间均高于零才支持偏大。未达线不归因AP。
+
+**记录**　1157个内区配对，扩减缩的平均IoU差区间+0.00346至+0.01130，面积偏大比例区间0.487至0.549，未同时过线。差异未随去裁边消失，不能代替AP。与前两次失败分开。
+
+## M15　F18A F18B Q15B
+
+[20261229T233215Z-89637260c25b](../experiments/runs/20261229T233215Z-89637260c25b/) · [completed](../experiments/runs/20261229T233215Z-89637260c25b/end.json) · [计划](../experiments/runs/20261229T233215Z-89637260c25b/plan.json) · [输入](../experiments/runs/20261229T233215Z-89637260c25b/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233215Z-89637260c25b/start.json) · [原始流](../experiments/runs/20261229T233215Z-89637260c25b/streams/) · [输出](../experiments/runs/20261229T233215Z-89637260c25b/outputs/) · [汇总](../experiments/runs/20261229T233215Z-89637260c25b/outputs/summary.json) · [批注](../experiments/runs/20261229T233215Z-89637260c25b/notes/20261229T233318Z-9c4887cc6458.json)
+
+上级 `20261229T232835Z-19c96a3878cf`。登记源码 `6c7b7270a9de32edfab4936e86131cb30ced6607`，仓库入口 [resolve_queries.py](../resolve_queries.py)。
+
+D64 原图。普通目标，APnc仅作无crowd敏感性分析。。固定各自50槽名单，重配第三层同类及无类覆盖。末层共同槽独立重配。
+
+**判据**　第三层两种覆盖都未净增支持补入不足。第三层净增且共同槽损失才支持后续抵消。
+
+**记录**　第3层重配，同类333→336，无类348→350。末层同类342→341，共同保留槽338→336。支持初期有增量而共同槽后退，削弱初期无潜力。样本少，未隔离注意力因果。
+
+## M16　F19A Q15A
+
+[20261229T233217Z-6d22b6cb7856](../experiments/runs/20261229T233217Z-6d22b6cb7856/) · [completed](../experiments/runs/20261229T233217Z-6d22b6cb7856/end.json) · [计划](../experiments/runs/20261229T233217Z-6d22b6cb7856/plan.json) · [输入](../experiments/runs/20261229T233217Z-6d22b6cb7856/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233217Z-6d22b6cb7856/start.json) · [原始流](../experiments/runs/20261229T233217Z-6d22b6cb7856/streams/) · [输出](../experiments/runs/20261229T233217Z-6d22b6cb7856/outputs/) · [汇总](../experiments/runs/20261229T233217Z-6d22b6cb7856/outputs/summary.json) · [批注](../experiments/runs/20261229T233217Z-6d22b6cb7856/notes/20261229T233319Z-a5812adbee35.json)
+
+上级 `20261229T232835Z-19c96a3878cf`。登记源码 `708c4769161aeb44e4c5be2ce4da661051cac731`，仓库入口 [resolve_queries.py](../resolve_queries.py)。
+
+D64 原图。普通目标，APnc仅作无crowd敏感性分析。。按第三层相同K内被同类0.7 NMS删除数分上下各32图，计算末层规则差。
+
+**判据**　K25净收益集中高冗余组且超过低组仅支持样本内预测。高低反向则削弱。事件少不外推。
+
+**记录**　高低冗余组在K25各增2及3，分界均为10，有并列。没有高冗余集中，远不足20图，待更多不同冗余的图。
+
+## M17　F20A F20B F21A F21B
+
+[20261229T233219Z-b11edfc0972d](../experiments/runs/20261229T233219Z-b11edfc0972d/) · [completed](../experiments/runs/20261229T233219Z-b11edfc0972d/end.json) · [计划](../experiments/runs/20261229T233219Z-b11edfc0972d/plan.json) · [输入](../experiments/runs/20261229T233219Z-b11edfc0972d/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233219Z-b11edfc0972d/start.json) · [原始流](../experiments/runs/20261229T233219Z-b11edfc0972d/streams/) · [输出](../experiments/runs/20261229T233219Z-b11edfc0972d/outputs/) · [汇总](../experiments/runs/20261229T233219Z-b11edfc0972d/outputs/summary.json) · [批注](../experiments/runs/20261229T233219Z-b11edfc0972d/notes/20261229T233319Z-f02f36628120.json)
+
+上级 `20261229T232835Z-19c96a3878cf`。登记源码 `0710e52958720708007ccd954fc164c10c970d6e`，仓库入口 [resolve_queries.py](../resolve_queries.py)。
+
+D64 原图。普通目标，APnc仅作无crowd敏感性分析。。四格重算普通目标APnc，记录新增IoU、强误报与重复数。1000次同图权重重抽，保留完整序列。
+
+**判据**　先核对覆盖四格。强误报增且AP50nc下降支持宽松损伤。新增过半低于0.6且AP75nc跌幅更大支持严格损伤。分组查同类覆盖差及APnc交互，跨零不归因。
+
+**记录**　342/350/341/352全复核。按分数分配后强误报310→361，AP50nc降0.126，AP75nc降1.114。新增12个仅5个低于0.6。无crowd交互+1.855，1000次重抽区间0.003至3.592，临近零需扩大重抽及分解类别，不能替代官方AP。
+
+## M18　F24A F24B Q17A Q17B
+
+[20261229T233224Z-59cafae6e55b](../experiments/runs/20261229T233224Z-59cafae6e55b/) · [completed](../experiments/runs/20261229T233224Z-59cafae6e55b/end.json) · [计划](../experiments/runs/20261229T233224Z-59cafae6e55b/plan.json) · [输入](../experiments/runs/20261229T233224Z-59cafae6e55b/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233224Z-59cafae6e55b/start.json) · [原始流](../experiments/runs/20261229T233224Z-59cafae6e55b/streams/) · [输出](../experiments/runs/20261229T233224Z-59cafae6e55b/outputs/) · [汇总](../experiments/runs/20261229T233224Z-59cafae6e55b/outputs/summary.json) · [批注](../experiments/runs/20261229T233224Z-59cafae6e55b/notes/20261229T233319Z-de6062cacce1.json)
+
+上级 `20261229T232835Z-19c96a3878cf`。登记源码 `60625efd131441e4b5786e5fcb48fd51acb7ec6a`，仓库入口 [resolve_queries.py](../resolve_queries.py)。
+
+D32 自注意力干预。仅换已保存的损伤、自槽、置零名单。逐目标审计强命中、真重复和无近邻命中，比较NMS前后APnc。
+
+**判据**　重复净增过半在低分且强TP保留至少95%支持单次预测。NMS使负差缩半支持去重，否则查孤立损失。不外推掩码。
+
+**记录**　原889重复增至1103，其中高分18→49。原166个高分命中全部保住。支持单掩码的低分增量。只看本槽的APnc落差在NMS后仍约7.10，孤立命中77→71。削弱单纯去重，未估计跨掩码。
+
+## M19　F25A F25B Q18A Q18B
+
+[20261229T233228Z-7358c3f9be50](../experiments/runs/20261229T233228Z-7358c3f9be50/) · [completed](../experiments/runs/20261229T233228Z-7358c3f9be50/end.json) · [计划](../experiments/runs/20261229T233228Z-7358c3f9be50/plan.json) · [输入](../experiments/runs/20261229T233228Z-7358c3f9be50/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233228Z-7358c3f9be50/start.json) · [原始流](../experiments/runs/20261229T233228Z-7358c3f9be50/streams/) · [输出](../experiments/runs/20261229T233228Z-7358c3f9be50/outputs/) · [汇总](../experiments/runs/20261229T233228Z-7358c3f9be50/outputs/summary.json) · [批注](../experiments/runs/20261229T233228Z-7358c3f9be50/notes/20261229T233320Z-4a5973cdf386.json)
+
+上级 `20261229T232835Z-19c96a3878cf`。登记源码 `ffef0bfb216ed5d88a3eb8d7b24f9fe95e7191ff`，仓库入口 [resolve_queries.py](../resolve_queries.py)。
+
+D32 编码器干预。重建末网格，逐目标看是否有网格中心、是否选中、能否命中，分开小目标。
+
+**判据**　先核对原覆盖。真值组小目标普遍缺名额支持局部名额线索。缺网格本身和选择错误分开。响应在同预算命中及AP均胜随机才支持局部排序预测。
+
+**记录**　97个小目标中24个无中心。73个有机会者，真值优先覆盖68，响应覆盖72，命中8和13。支持局部响应排序，削弱普遍被大框挤占，仍需同覆盖的上下文对照。
+
+## M20　F26B F27A F27B F29A F29B Q14A Q32A
+
+[20261229T233230Z-550f088ede92](../experiments/runs/20261229T233230Z-550f088ede92/) · [failed](../experiments/runs/20261229T233230Z-550f088ede92/end.json) · [计划](../experiments/runs/20261229T233230Z-550f088ede92/plan.json) · [输入](../experiments/runs/20261229T233230Z-550f088ede92/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233230Z-550f088ede92/start.json) · [原始流](../experiments/runs/20261229T233230Z-550f088ede92/streams/) · [输出](../experiments/runs/20261229T233230Z-550f088ede92/outputs/) · 排除 · [批注](../experiments/runs/20261229T233230Z-550f088ede92/notes/20261229T233320Z-81f848c3c664.json)
+
+上级 `20261229T232835Z-19c96a3878cf`。登记源码 `bdbc48bce8a286506a7f2bb2fc2e8dc880aeacb6`，仓库入口 [resolve_queries.py](../resolve_queries.py)。
+
+D64 原图。普通目标，APnc仅作无crowd敏感性分析。。重放五组窗。分别统计合并前、NMS后、前100的0.5和0.75命中以及相对于原整图的大目标漏项。
+
+**判据**　逐图复核原名单。大目标严格损失分解后，先缺失多支持候选不足，后丢多支持后处理。密度比轮换更多弱新增或高分重复才支持对应解释。
+
+**记录**　第10图的无坐标偏移重算名单与原 lower 的 NMS 名单不符，未取得端点。保存断言和部分过程，另登记M20R复查。
+
+## M21　F30A F30B
+
+[20261229T233231Z-65264de7c423](../experiments/runs/20261229T233231Z-65264de7c423/) · [completed](../experiments/runs/20261229T233231Z-65264de7c423/end.json) · [计划](../experiments/runs/20261229T233231Z-65264de7c423/plan.json) · [输入](../experiments/runs/20261229T233231Z-65264de7c423/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233231Z-65264de7c423/start.json) · [原始流](../experiments/runs/20261229T233231Z-65264de7c423/streams/) · [输出](../experiments/runs/20261229T233231Z-65264de7c423/outputs/) · [汇总](../experiments/runs/20261229T233231Z-65264de7c423/outputs/summary.json) · [批注](../experiments/runs/20261229T233231Z-65264de7c423/notes/20261229T233321Z-04d816abbd20.json)
+
+上级 `20261229T232835Z-19c96a3878cf`。登记源码 `269c57994edc32e0aa056735f1a41de6efce8a82`，仓库入口 [resolve_queries.py](../resolve_queries.py)。
+
+D64 原图。普通目标，APnc仅作无crowd敏感性分析。。按原图和所选窗重算步长32的token数，核对像素，分调用顺序查看耗时比与序列长度平方和比的秩相关。
+
+**判据**　两顺序相关均大于0.3支持变化趋势。两者均非正则削弱简单比例，不能替代算子计时。
+
+**记录**　64对平方和比中位0.535，耗时比中位0.911，分顺序秩相关−0.016、0.058。形状区间很窄，不符合两顺序均正相关大于0.3。缺逐算子用时，两说未决。
+
+## M20R　F26B F27A F27B F29A F29B Q14A Q32A
+
+[20261229T233254Z-062f71b1605b](../experiments/runs/20261229T233254Z-062f71b1605b/) · [completed](../experiments/runs/20261229T233254Z-062f71b1605b/end.json) · [计划](../experiments/runs/20261229T233254Z-062f71b1605b/plan.json) · [输入](../experiments/runs/20261229T233254Z-062f71b1605b/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233254Z-062f71b1605b/start.json) · [原始流](../experiments/runs/20261229T233254Z-062f71b1605b/streams/) · [输出](../experiments/runs/20261229T233254Z-062f71b1605b/outputs/) · [汇总](../experiments/runs/20261229T233254Z-062f71b1605b/outputs/summary.json) · [批注](../experiments/runs/20261229T233254Z-062f71b1605b/notes/20261229T233321Z-0548519c2f1e.json)
+
+上级 `20261229T233230Z-550f088ede92`。登记源码 `67f38c3b1298894ebd2c49cf2446940b57aa2647`，仓库入口 [resolve_merge.py](../resolve_merge.py)。
+
+D64 原图。普通目标，APnc仅作无crowd敏感性分析。。重放五组窗。分别统计合并前、NMS后、前100的0.5和0.75命中以及相对于原整图的大目标漏项。
+
+**判据**　逐图复核原名单。大目标严格损失分解后，先缺失多支持候选不足，后丢多支持后处理。密度比轮换更多弱新增或高分重复才支持对应解释。
+
+**记录**　重现原坐标偏移后5组320份名单全等。相对强整图四窗在0.75下原先无框丢3个大目标，后处理再丢7个，其中NMS 3、截断4。密度对轮换弱新增13对4，强重复90对69。需再分离密度窗抑制来源。
+
+## M22　F02A F02B
+
+[20261229T233435Z-33df540d0176](../experiments/runs/20261229T233435Z-33df540d0176/) · [completed](../experiments/runs/20261229T233435Z-33df540d0176/end.json) · [计划](../experiments/runs/20261229T233435Z-33df540d0176/plan.json) · [输入](../experiments/runs/20261229T233435Z-33df540d0176/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233435Z-33df540d0176/start.json) · [原始流](../experiments/runs/20261229T233435Z-33df540d0176/streams/) · [输出](../experiments/runs/20261229T233435Z-33df540d0176/outputs/) · [汇总](../experiments/runs/20261229T233435Z-33df540d0176/outputs/summary.json) · [批注](../experiments/runs/20261229T233435Z-33df540d0176/notes/20261229T233527Z-926655584338.json)
+
+上级 `20261229T232835Z-19c96a3878cf`。登记源码 `e87ab1377de17046be461a38b6d844773f7efea2`，仓库入口 [resolve_detail.py](../resolve_detail.py)。
+
+D256原前50命中。按输入像素上下左右各挪2像素，保持原槽和类别。按M11共同区间条件重权，比较额外IoU跌幅及掉线。
+
+**判据**　两项差区间均全正支持像素敏感性。不能据此说明原网络移动来源。
+
+**记录**　控制同类、目标数档、初始IoU档、同类近邻后，四向2像素干预小目标多降IoU 0.0126至0.0199，过线损失率差区间+0.40至+2.77个百分点。支持尺寸敏感。实际掉线稀少，非原始回退的因果比例。
+
+## M23　F21A F21B
+
+[20261229T233438Z-290c766a1e0e](../experiments/runs/20261229T233438Z-290c766a1e0e/) · [completed](../experiments/runs/20261229T233438Z-290c766a1e0e/end.json) · [计划](../experiments/runs/20261229T233438Z-290c766a1e0e/plan.json) · [输入](../experiments/runs/20261229T233438Z-290c766a1e0e/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233438Z-290c766a1e0e/start.json) · [原始流](../experiments/runs/20261229T233438Z-290c766a1e0e/streams/) · [输出](../experiments/runs/20261229T233438Z-290c766a1e0e/outputs/) · [汇总](../experiments/runs/20261229T233438Z-290c766a1e0e/outputs/summary.json) · [批注](../experiments/runs/20261229T233438Z-290c766a1e0e/notes/20261229T233528Z-73d0549723a2.json)
+
+上级 `20261229T233219Z-b11edfc0972d`。登记源码 `001a6b01bbc9f4127eab6b29bb5866b333428d5e`，仓库入口 [resolve_detail.py](../resolve_detail.py)。
+
+D64 原GT，不计 crowd。APnc 仅作敏感性分析。。M17下限邻近零，独立种子137追加5000次配对重抽，按类和逐图删除复查交互。
+
+**判据**　这是看到结果后追加的敏感性分析。若区间跨零保持未决，删三类后翻转支持少数类驱动。不择优报告。
+
+**记录**　另5000次图重抽交互区间−0.015至3.640，131次非正。去掉贡献最大的三类后−0.0054。单图删除仍全正。事后筛类仅测敏感性，不能解释为证实无效，保留两次重抽。
+
+## M24　F26B
+
+[20261229T233447Z-14a42bae53f4](../experiments/runs/20261229T233447Z-14a42bae53f4/) · [completed](../experiments/runs/20261229T233447Z-14a42bae53f4/end.json) · [计划](../experiments/runs/20261229T233447Z-14a42bae53f4/plan.json) · [输入](../experiments/runs/20261229T233447Z-14a42bae53f4/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233447Z-14a42bae53f4/start.json) · [原始流](../experiments/runs/20261229T233447Z-14a42bae53f4/streams/) · [输出](../experiments/runs/20261229T233447Z-14a42bae53f4/outputs/) · [汇总](../experiments/runs/20261229T233447Z-14a42bae53f4/outputs/summary.json) · [批注](../experiments/runs/20261229T233447Z-14a42bae53f4/notes/20261229T233528Z-6ce46e65e028.json)
+
+上级 `20261229T232835Z-19c96a3878cf`。登记源码 `3c555c257f1256aba80e6796368a439b9c5b24fa`，仓库入口 [resolve_detail.py](../resolve_detail.py)。
+
+D64 原GT，不计 crowd。APnc 仅作敏感性分析。。密度窗相对原低分辨率整图NMS终点，在0.75下逐个检查大目标、跨边界及是否有更高分窗口框压制原代表。
+
+**判据**　出现未截断且被高分窗框压制的真实损失支持局部机制。无此案例削弱该具体预测。
+
+**记录**　从低分辨率整图NMS终点到密度窗丢失的两个严格大目标均部分截断，均有更高分窗框压制。没有未截断实例。仅2个案例，不能判总体贡献。
+
+## M25　F48A F48B Q31B
+
+[20261229T233449Z-ecd753875fd7](../experiments/runs/20261229T233449Z-ecd753875fd7/) · [completed](../experiments/runs/20261229T233449Z-ecd753875fd7/end.json) · [计划](../experiments/runs/20261229T233449Z-ecd753875fd7/plan.json) · [输入](../experiments/runs/20261229T233449Z-ecd753875fd7/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233449Z-ecd753875fd7/start.json) · [原始流](../experiments/runs/20261229T233449Z-ecd753875fd7/streams/) · [输出](../experiments/runs/20261229T233449Z-ecd753875fd7/outputs/) · [汇总](../experiments/runs/20261229T233449Z-ecd753875fd7/outputs/summary.json) · [批注](../experiments/runs/20261229T233449Z-ecd753875fd7/notes/20261229T233528Z-71c3b0e3fd03.json)
+
+上级 `20261229T232835Z-19c96a3878cf`。登记源码 `0073c20a41be16ad0f494f3cf43cbe05bd800179`，仓库入口 [resolve_detail.py](../resolve_detail.py)。
+
+D64 原GT，不计 crowd。APnc 仅作敏感性分析。。核对原两模型低代价配对。统计同类且均不达标数。用预测面积和GT数量两档四组分别重拟合EM，每图每类等名额重排。
+
+**判据**　原名单须完全复原。共同错误超过同类保留一半支持可靠性风险。分层追回与分数规则缺口过半支持拟合解释。仅作特权诊断。
+
+**记录**　3806个保留配对里2280个同类，其中1435个双方均无合格同类目标。高分同类中55/295。按尺度和密度分组再拟合仍374，置信排序同额382。支持共同错误，削弱本分组能修复的预测。
+
+## M26　F49A
+
+[20261229T233451Z-d615a44e7274](../experiments/runs/20261229T233451Z-d615a44e7274/) · [completed](../experiments/runs/20261229T233451Z-d615a44e7274/end.json) · [计划](../experiments/runs/20261229T233451Z-d615a44e7274/plan.json) · [输入](../experiments/runs/20261229T233451Z-d615a44e7274/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233451Z-d615a44e7274/start.json) · [原始流](../experiments/runs/20261229T233451Z-d615a44e7274/streams/) · [输出](../experiments/runs/20261229T233451Z-d615a44e7274/outputs/) · [汇总](../experiments/runs/20261229T233451Z-d615a44e7274/outputs/summary.json) · [批注](../experiments/runs/20261229T233451Z-d615a44e7274/notes/20261229T233529Z-c2e51e36b07f.json)
+
+上级 `20261229T232835Z-19c96a3878cf`。登记源码 `fe3d721c39ffc8f08e1cbaefb7163d5bc6e518ac`，仓库入口 [resolve_detail.py](../resolve_detail.py)。
+
+D64 原GT，不计 crowd。APnc 仅作敏感性分析。。以T640中类别频次不高于D256出现类的频次中位作低频代理，追踪有效淘汰项的类内名次。
+
+**判据**　先验证397和389。过半来自低频且比原命中低频占比高支持长尾线索，反向削弱长尾主导。不是完整训练频次。
+
+**记录**　D64真实丢8得0，4个低频，2个类内第1名仍被全局淘汰。支持确有挤出，不足以判长尾主导。T640仅为频率代理。
+
+## M27　Q04A Q04B
+
+[20261229T233453Z-803099eeb378](../experiments/runs/20261229T233453Z-803099eeb378/) · [completed](../experiments/runs/20261229T233453Z-803099eeb378/end.json) · [计划](../experiments/runs/20261229T233453Z-803099eeb378/plan.json) · [输入](../experiments/runs/20261229T233453Z-803099eeb378/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233453Z-803099eeb378/start.json) · [原始流](../experiments/runs/20261229T233453Z-803099eeb378/streams/) · [输出](../experiments/runs/20261229T233453Z-803099eeb378/outputs/) · [汇总](../experiments/runs/20261229T233453Z-803099eeb378/outputs/summary.json) · [批注](../experiments/runs/20261229T233453Z-803099eeb378/notes/20261229T233529Z-3b21da4f74d9.json)
+
+上级 `20261229T232835Z-19c96a3878cf`。登记源码 `bd0ec3f59eb53ee4c5fa9652a4ed53e66da8be56`，仓库入口 [resolve_detail.py](../resolve_detail.py)。
+
+D64 原GT，不计 crowd。APnc 仅作敏感性分析。。相同图、相同前100、同类NMS0.7。比较强重复、命中与APnc。
+
+**判据**　同预算仍异号削弱单纯预算说。未同训练或分数标度，不归因监督。
+
+**记录**　同等100名额下强重复47和4，APnc变化−0.058与−0.370，均未异号。这里贪心命中361和388，另一个协议用最大匹配，勿混用。未分离训练差异。
+
+## M28　Q23B
+
+[20261229T233457Z-12d319f3a8cc](../experiments/runs/20261229T233457Z-12d319f3a8cc/) · [completed](../experiments/runs/20261229T233457Z-12d319f3a8cc/end.json) · [计划](../experiments/runs/20261229T233457Z-12d319f3a8cc/plan.json) · [输入](../experiments/runs/20261229T233457Z-12d319f3a8cc/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233457Z-12d319f3a8cc/start.json) · [原始流](../experiments/runs/20261229T233457Z-12d319f3a8cc/streams/) · [输出](../experiments/runs/20261229T233457Z-12d319f3a8cc/outputs/) · [汇总](../experiments/runs/20261229T233457Z-12d319f3a8cc/outputs/summary.json) · [批注](../experiments/runs/20261229T233457Z-12d319f3a8cc/notes/20261229T233530Z-b82d7ba41215.json)
+
+上级 `20261229T232835Z-19c96a3878cf`。登记源码 `38542428f252dbb79a136d785667dc4de3ad2265`，仓库入口 [resolve_detail.py](../resolve_detail.py)。
+
+D256，普通GT。温度1.5。以原分/变换分与原前50/新前50交叉，比较名单和APnc。
+
+**判据**　固定分数只换名单有非零影响支持截断可改变读数。单独报告排序效应，非原论文复现。
+
+**记录**　温度1.5后89图前50共换入123项，固定原分换名单APnc−0.0030，固定原名单换分−0.0761。支持名单改变可贡献差异，本例量小。
+
+## M29　Q02A Q02B Q35A Q35B
+
+[20261229T233504Z-8cd1fffc99cd](../experiments/runs/20261229T233504Z-8cd1fffc99cd/) · [completed](../experiments/runs/20261229T233504Z-8cd1fffc99cd/end.json) · [计划](../experiments/runs/20261229T233504Z-8cd1fffc99cd/plan.json) · [输入](../experiments/runs/20261229T233504Z-8cd1fffc99cd/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233504Z-8cd1fffc99cd/start.json) · [原始流](../experiments/runs/20261229T233504Z-8cd1fffc99cd/streams/) · [输出](../experiments/runs/20261229T233504Z-8cd1fffc99cd/outputs/) · [汇总](../experiments/runs/20261229T233504Z-8cd1fffc99cd/outputs/summary.json) · [批注](../experiments/runs/20261229T233504Z-8cd1fffc99cd/notes/20261229T233530Z-1fe90003d902.json)
+
+上级 `20261228T201819Z-c535523b0ec1`。登记源码 `9b388e46a667351c7737a20165310eda858ad29e`，仓库入口 [resolve_detail.py](../resolve_detail.py)。
+
+RT冻结 T128/P128。重放原四格置信指数及三种损失的P128 AP50、AP75及绝对目标偏差。
+
+**判据**　锁定IoU仍出现目标变化只支持局部反馈。若固定框出现相反AP变化说明无须移动框也可能发生，不代替跨架构。
+
+**记录**　IoU指数1时置信项使目标对IoU绝对偏差由0变0.07954。四格AP约70.173，Focal与VFL严格指标差不足0.001。冻结框且没有原生分配，不能归因论文分歧。
+
+## M30　Q26A Q26B
+
+[20261229T233510Z-9b05754c65b8](../experiments/runs/20261229T233510Z-9b05754c65b8/) · [completed](../experiments/runs/20261229T233510Z-9b05754c65b8/end.json) · [计划](../experiments/runs/20261229T233510Z-9b05754c65b8/plan.json) · [输入](../experiments/runs/20261229T233510Z-9b05754c65b8/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233510Z-9b05754c65b8/start.json) · [原始流](../experiments/runs/20261229T233510Z-9b05754c65b8/streams/) · [输出](../experiments/runs/20261229T233510Z-9b05754c65b8/outputs/) · [汇总](../experiments/runs/20261229T233510Z-9b05754c65b8/outputs/summary.json) · [批注](../experiments/runs/20261229T233510Z-9b05754c65b8/notes/20261229T233531Z-89348e277e7f.json)
+
+上级 `20261228T201819Z-c535523b0ec1`。登记源码 `d7d5cfe8f277d412e15e8fc5d927ae71920fadc4`，仓库入口 [resolve_detail.py](../resolve_detail.py)。
+
+T640 800。固定输出只切换 −p 和 −log p，记录小目标正槽达IoU0.5的增减和重抽区间。
+
+**判据**　区间不跨零说明仅匹配即可改变监督质量，不能裁决原生可学习分配。
+
+**记录**　固定表示只改代价，小目标1654个改配129，47个正槽丢失0.5资格，0个新获。按图重抽净差−64至−32。支持匹配本身改变有效监督的局部预测，未检验N07原生模块。
+
+## M31　F35A F35B F43A F43B
+
+[20261229T233629Z-8b1f1a70b2fe](../experiments/runs/20261229T233629Z-8b1f1a70b2fe/) · [completed](../experiments/runs/20261229T233629Z-8b1f1a70b2fe/end.json) · [计划](../experiments/runs/20261229T233629Z-8b1f1a70b2fe/plan.json) · [输入](../experiments/runs/20261229T233629Z-8b1f1a70b2fe/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233629Z-8b1f1a70b2fe/start.json) · [原始流](../experiments/runs/20261229T233629Z-8b1f1a70b2fe/streams/) · [输出](../experiments/runs/20261229T233629Z-8b1f1a70b2fe/outputs/) · [汇总](../experiments/runs/20261229T233629Z-8b1f1a70b2fe/outputs/summary.json) · [批注](../experiments/runs/20261229T233629Z-8b1f1a70b2fe/notes/20261229T233846Z-99a0ab960c17.json)
+
+上级 `20261229T051710Z-b76181e3d13e`。登记源码 `a7f6d7bb8b38e27cb169aea84d6dd1f4aea2600b`，仓库入口 [resolve_updates.py](../resolve_updates.py)。
+
+P128 原320终点。逐槽交换原已训终点的框与分类分数，按顺序重放四格 AP与AP小。
+
+**判据**　各基准误差超过0.001停止。框或分类哪项单换重现大部分差异只说明端点贡献，不能代替梯度来源。
+
+**记录**　五个端点重放通过。拒配的AP小下降0.06288中，单换框即降0.06232。缺标只换框降0.05099，原删改背景与忽略的两端只换框差不到0.001。端点贡献无法识别训练损失来源，接着换名单。
+
+## M32　F43A F43B F35A F35B
+
+[20261229T233639Z-666ab70aafa7](../experiments/runs/20261229T233639Z-666ab70aafa7/) · [failed](../experiments/runs/20261229T233639Z-666ab70aafa7/end.json) · [计划](../experiments/runs/20261229T233639Z-666ab70aafa7/plan.json) · [输入](../experiments/runs/20261229T233639Z-666ab70aafa7/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233639Z-666ab70aafa7/start.json) · [原始流](../experiments/runs/20261229T233639Z-666ab70aafa7/streams/) · [输出](../experiments/runs/20261229T233639Z-666ab70aafa7/outputs/) · 排除 · [批注](../experiments/runs/20261229T233639Z-666ab70aafa7/notes/20261229T233846Z-53ce253904ef.json)
+
+上级 `20261229T161445Z-b9438978fee2`。登记源码 `2dd83d3e8548db7846c71987abd8e88b74ee7209`，仓库入口 [resolve_updates.py](../resolve_updates.py)。
+
+T128→P128 800冻结输出，固定原顺序和初始指派。。同原88项逐图删除名额，固定两项分母，ignore。仅96维偏置，32步AdamW，学习率.003，裁剪0.1。种子只改名单。
+
+**判据**　L32参考先复核，种子42名单须重合。三名单同向且总体过0.5或小目标过1点才判实用效果，符号反复仅提示名单敏感。不能外推原320。
+
+**记录**　42忽略。完成32步和预测，读取基准时局部数组io遮蔽模块，未得到可采纳端点。保留产物，另立M32R。
+
+## M33　F43A F43B F35A F35B
+
+[20261229T233641Z-ee8656cdd39a](../experiments/runs/20261229T233641Z-ee8656cdd39a/) · [failed](../experiments/runs/20261229T233641Z-ee8656cdd39a/end.json) · [计划](../experiments/runs/20261229T233641Z-ee8656cdd39a/plan.json) · [输入](../experiments/runs/20261229T233641Z-ee8656cdd39a/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233641Z-ee8656cdd39a/start.json) · [原始流](../experiments/runs/20261229T233641Z-ee8656cdd39a/streams/) · [输出](../experiments/runs/20261229T233641Z-ee8656cdd39a/outputs/) · 排除 · [批注](../experiments/runs/20261229T233641Z-ee8656cdd39a/notes/20261229T233847Z-6195d2349ed3.json)
+
+上级 `20261229T161445Z-b9438978fee2`。登记源码 `c549822c6f0c6e83c9a21303f6bd99aa01eff3f8`，仓库入口 [resolve_updates.py](../resolve_updates.py)。
+
+T128→P128 800冻结输出，固定原顺序和初始指派。。同原88项逐图删除名额，固定两项分母，background。仅96维偏置，32步AdamW，学习率.003，裁剪0.1。种子只改名单。
+
+**判据**　L32参考先复核，种子42名单须重合。三名单同向且总体过0.5或小目标过1点才判实用效果，符号反复仅提示名单敏感。不能外推原320。
+
+**记录**　42背景。同一io遮蔽错误，完成32步后无有效汇总，另立M33R。
+
+## M34　F43A F43B F35A F35B
+
+[20261229T233644Z-e7b1fc23a5a8](../experiments/runs/20261229T233644Z-e7b1fc23a5a8/) · [failed](../experiments/runs/20261229T233644Z-e7b1fc23a5a8/end.json) · [计划](../experiments/runs/20261229T233644Z-e7b1fc23a5a8/plan.json) · [输入](../experiments/runs/20261229T233644Z-e7b1fc23a5a8/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233644Z-e7b1fc23a5a8/start.json) · [原始流](../experiments/runs/20261229T233644Z-e7b1fc23a5a8/streams/) · [输出](../experiments/runs/20261229T233644Z-e7b1fc23a5a8/outputs/) · 排除 · [批注](../experiments/runs/20261229T233644Z-e7b1fc23a5a8/notes/20261229T233847Z-07993688e2e9.json)
+
+上级 `20261229T161445Z-b9438978fee2`。登记源码 `943539084e7e3270cf24a5b620bc0cdc7d6c17ce`，仓库入口 [resolve_updates.py](../resolve_updates.py)。
+
+T128→P128 800冻结输出，固定原顺序和初始指派。。同原88项逐图删除名额，固定两项分母，ignore。仅96维偏置，32步AdamW，学习率.003，裁剪0.1。种子只改名单。
+
+**判据**　L32参考先复核，种子42名单须重合。三名单同向且总体过0.5或小目标过1点才判实用效果，符号反复仅提示名单敏感。不能外推原320。
+
+**记录**　137忽略。同一io遮蔽错误，完成32步后无有效汇总，另立M34R。
+
+## M35　F43A F43B F35A F35B
+
+[20261229T233646Z-86d02d8f1b69](../experiments/runs/20261229T233646Z-86d02d8f1b69/) · [failed](../experiments/runs/20261229T233646Z-86d02d8f1b69/end.json) · [计划](../experiments/runs/20261229T233646Z-86d02d8f1b69/plan.json) · [输入](../experiments/runs/20261229T233646Z-86d02d8f1b69/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233646Z-86d02d8f1b69/start.json) · [原始流](../experiments/runs/20261229T233646Z-86d02d8f1b69/streams/) · [输出](../experiments/runs/20261229T233646Z-86d02d8f1b69/outputs/) · 排除 · [批注](../experiments/runs/20261229T233646Z-86d02d8f1b69/notes/20261229T233847Z-26bd0a74406d.json)
+
+上级 `20261229T161445Z-b9438978fee2`。登记源码 `2203e24166799f8958022b27f9386ce7903c0eed`，仓库入口 [resolve_updates.py](../resolve_updates.py)。
+
+T128→P128 800冻结输出，固定原顺序和初始指派。。同原88项逐图删除名额，固定两项分母，background。仅96维偏置，32步AdamW，学习率.003，裁剪0.1。种子只改名单。
+
+**判据**　L32参考先复核，种子42名单须重合。三名单同向且总体过0.5或小目标过1点才判实用效果，符号反复仅提示名单敏感。不能外推原320。
+
+**记录**　137背景。同一io遮蔽错误，完成32步后无有效汇总，另立M35R。
+
+## M36　F43A F43B F35A F35B
+
+[20261229T233648Z-8600f8ec306b](../experiments/runs/20261229T233648Z-8600f8ec306b/) · [failed](../experiments/runs/20261229T233648Z-8600f8ec306b/end.json) · [计划](../experiments/runs/20261229T233648Z-8600f8ec306b/plan.json) · [输入](../experiments/runs/20261229T233648Z-8600f8ec306b/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233648Z-8600f8ec306b/start.json) · [原始流](../experiments/runs/20261229T233648Z-8600f8ec306b/streams/) · [输出](../experiments/runs/20261229T233648Z-8600f8ec306b/outputs/) · 排除 · [批注](../experiments/runs/20261229T233648Z-8600f8ec306b/notes/20261229T233848Z-b22db3d33b69.json)
+
+上级 `20261229T161445Z-b9438978fee2`。登记源码 `c4a8383c2291c8053667e6a5ac60d22b8513014a`，仓库入口 [resolve_updates.py](../resolve_updates.py)。
+
+T128→P128 800冻结输出，固定原顺序和初始指派。。同原88项逐图删除名额，固定两项分母，ignore。仅96维偏置，32步AdamW，学习率.003，裁剪0.1。种子只改名单。
+
+**判据**　L32参考先复核，种子42名单须重合。三名单同向且总体过0.5或小目标过1点才判实用效果，符号反复仅提示名单敏感。不能外推原320。
+
+**记录**　2027忽略。同一io遮蔽错误，完成32步后无有效汇总，另立M36R。
+
+## M37　F43A F43B F35A F35B
+
+[20261229T233650Z-390cac1faadc](../experiments/runs/20261229T233650Z-390cac1faadc/) · [failed](../experiments/runs/20261229T233650Z-390cac1faadc/end.json) · [计划](../experiments/runs/20261229T233650Z-390cac1faadc/plan.json) · [输入](../experiments/runs/20261229T233650Z-390cac1faadc/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233650Z-390cac1faadc/start.json) · [原始流](../experiments/runs/20261229T233650Z-390cac1faadc/streams/) · [输出](../experiments/runs/20261229T233650Z-390cac1faadc/outputs/) · 排除 · [批注](../experiments/runs/20261229T233650Z-390cac1faadc/notes/20261229T233848Z-e7c6e2eaa587.json)
+
+上级 `20261229T161445Z-b9438978fee2`。登记源码 `57ad6406f5915e929a3f36e99383f5533e3a3132`，仓库入口 [resolve_updates.py](../resolve_updates.py)。
+
+T128→P128 800冻结输出，固定原顺序和初始指派。。同原88项逐图删除名额，固定两项分母，background。仅96维偏置，32步AdamW，学习率.003，裁剪0.1。种子只改名单。
+
+**判据**　L32参考先复核，种子42名单须重合。三名单同向且总体过0.5或小目标过1点才判实用效果，符号反复仅提示名单敏感。不能外推原320。
+
+**记录**　2027背景。同一io遮蔽错误，完成32步后无有效汇总，另立M37R。
+
+## M38　F46B Q27A
+
+[20261229T233653Z-98d24b2406f8](../experiments/runs/20261229T233653Z-98d24b2406f8/) · [completed](../experiments/runs/20261229T233653Z-98d24b2406f8/end.json) · [计划](../experiments/runs/20261229T233653Z-98d24b2406f8/plan.json) · [输入](../experiments/runs/20261229T233653Z-98d24b2406f8/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233653Z-98d24b2406f8/start.json) · [原始流](../experiments/runs/20261229T233653Z-98d24b2406f8/streams/) · [输出](../experiments/runs/20261229T233653Z-98d24b2406f8/outputs/) · [汇总](../experiments/runs/20261229T233653Z-98d24b2406f8/outputs/summary.json) · [批注](../experiments/runs/20261229T233653Z-98d24b2406f8/notes/20261229T233848Z-011a4bce6da9.json)
+
+上级 `20261229T031241Z-b6a0330d4bc9`。登记源码 `a62fd44071db5885dbb70b563b2da082bb28f2d6`，仓库入口 [resolve_updates.py](../resolve_updates.py)。
+
+T128 320 记录的四条教师轨迹。读取优选与三条严格配额名单和末层实际槽。早层以已命中同类匹配近似，作等范数0.003独立/共享位移。
+
+**判据**　仅参考名单逐批必等量。可比较子集数随早层能否配对变化，不能据此直接裁决。
+
+**记录**　四臂各478个，能配早层的338/338/335/334。优选独立变化−0.000374，共享−0.000079。各子集不同且第三层槽近似，需同图同尺度配平再看。
+
+## M39　F46B Q27A
+
+[20261229T233654Z-66996f27a598](../experiments/runs/20261229T233654Z-66996f27a598/) · [completed](../experiments/runs/20261229T233654Z-66996f27a598/end.json) · [计划](../experiments/runs/20261229T233654Z-66996f27a598/plan.json) · [输入](../experiments/runs/20261229T233654Z-66996f27a598/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233654Z-66996f27a598/start.json) · [原始流](../experiments/runs/20261229T233654Z-66996f27a598/streams/) · [输出](../experiments/runs/20261229T233654Z-66996f27a598/outputs/) · [汇总](../experiments/runs/20261229T233654Z-66996f27a598/outputs/summary.json) · [批注](../experiments/runs/20261229T233654Z-66996f27a598/notes/20261229T233849Z-30271f5cb2fb.json)
+
+上级 `20261229T030820Z-886c86a6ac33`。登记源码 `c508a0b943ff1ca6a3b90192842a054b785a79c6`，仓库入口 [resolve_updates.py](../resolve_updates.py)。
+
+T128 同图同面积档共同可比对。同一批双层命中中，限确有选择机会的格。优选与相同名额均匀抽取200次对照，比较0.003单次等长独立和组内合方向更新。
+
+**判据**　优选相对随机在独立时损失差区间负，共享时跨零，才支持抵消线索。无共同支持或代理不外推。
+
+**记录**　同图面积分层67图195名额。独立与共享的优选减随机总L1差重抽区间均负，共享未消失。削弱完全抵消，仍缺真实早层指派及跨步方向。
+
+## M40　F37A
+
+[20261229T233657Z-06a3bac68522](../experiments/runs/20261229T233657Z-06a3bac68522/) · [completed](../experiments/runs/20261229T233657Z-06a3bac68522/end.json) · [计划](../experiments/runs/20261229T233657Z-06a3bac68522/plan.json) · [输入](../experiments/runs/20261229T233657Z-06a3bac68522/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233657Z-06a3bac68522/start.json) · [原始流](../experiments/runs/20261229T233657Z-06a3bac68522/streams/) · [输出](../experiments/runs/20261229T233657Z-06a3bac68522/outputs/) · [汇总](../experiments/runs/20261229T233657Z-06a3bac68522/outputs/summary.json) · [批注](../experiments/runs/20261229T233657Z-06a3bac68522/notes/20261229T233849Z-ebe0701e8a26.json)
+
+上级 `20261228T201819Z-c535523b0ec1`。登记源码 `b8ca19eac7811b742c62ba15b25f6fee30493d05`，仓库入口 [resolve_updates.py](../resolve_updates.py)。
+
+T512 除最早32图，P128。对新480图取归档最近替代，固定差额每变更目标不超过0.13517，四图一批重算相对P128的偏置梯度余弦。
+
+**判据**　剔除无干预批次。按批重抽区间全正才支持偏置层方向。原整头另列。
+
+**记录**　排除首32图，84个有效批次中35批改善，均值−0.025，区间−0.082到+0.035。偏置层不能支持持续改善，原整头需新批次。
+
+## M32R　F43A F43B F35A F35B
+
+[20261229T233807Z-6d222cd3041c](../experiments/runs/20261229T233807Z-6d222cd3041c/) · [completed](../experiments/runs/20261229T233807Z-6d222cd3041c/end.json) · [计划](../experiments/runs/20261229T233807Z-6d222cd3041c/plan.json) · [输入](../experiments/runs/20261229T233807Z-6d222cd3041c/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233807Z-6d222cd3041c/start.json) · [原始流](../experiments/runs/20261229T233807Z-6d222cd3041c/streams/) · [输出](../experiments/runs/20261229T233807Z-6d222cd3041c/outputs/) · [汇总](../experiments/runs/20261229T233807Z-6d222cd3041c/outputs/summary.json) · [批注](../experiments/runs/20261229T233807Z-6d222cd3041c/notes/20261229T233849Z-e6321085c930.json)
+
+上级 `20261229T233639Z-666ab70aafa7`。登记源码 `eb99875f74350811a03e27792b4d8de8c27e7346`，仓库入口 [resolve_updates_retry.py](../resolve_updates_retry.py)。
+
+T128→P128 800冻结输出，固定原顺序和初始指派。。同原88项逐图删除名额，固定两项分母，ignore。仅96维偏置，32步AdamW，学习率.003，裁剪0.1。种子只改名单。
+
+**判据**　L32参考先复核，种子42名单须重合。三名单同向且总体过0.5或小目标过1点才判实用效果，符号反复仅提示名单敏感。不能外推原320。
+
+**记录**　42忽略。名单复核一致，AP65.714，AP小35.682。与基准差均为负，未过实用阈值。比较同名单背景和其他名单。
+
+## M33R　F43A F43B F35A F35B
+
+[20261229T233810Z-d4a9b87826af](../experiments/runs/20261229T233810Z-d4a9b87826af/) · [completed](../experiments/runs/20261229T233810Z-d4a9b87826af/end.json) · [计划](../experiments/runs/20261229T233810Z-d4a9b87826af/plan.json) · [输入](../experiments/runs/20261229T233810Z-d4a9b87826af/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233810Z-d4a9b87826af/start.json) · [原始流](../experiments/runs/20261229T233810Z-d4a9b87826af/streams/) · [输出](../experiments/runs/20261229T233810Z-d4a9b87826af/outputs/) · [汇总](../experiments/runs/20261229T233810Z-d4a9b87826af/outputs/summary.json) · [批注](../experiments/runs/20261229T233810Z-d4a9b87826af/notes/20261229T233850Z-5576a5c43542.json)
+
+上级 `20261229T233641Z-ee8656cdd39a`。登记源码 `5b169b49646e55685afe4b9645f240c8a0bce5bf`，仓库入口 [resolve_updates_retry.py](../resolve_updates_retry.py)。
+
+T128→P128 800冻结输出，固定原顺序和初始指派。。同原88项逐图删除名额，固定两项分母，background。仅96维偏置，32步AdamW，学习率.003，裁剪0.1。种子只改名单。
+
+**判据**　L32参考先复核，种子42名单须重合。三名单同向且总体过0.5或小目标过1点才判实用效果，符号反复仅提示名单敏感。不能外推原320。
+
+**记录**　42背景。AP65.718，AP小35.685。与忽略近似，不能外推320原头。比较另两名单。
+
+## M34R　F43A F43B F35A F35B
+
+[20261229T233814Z-6e6fe2ffba61](../experiments/runs/20261229T233814Z-6e6fe2ffba61/) · [completed](../experiments/runs/20261229T233814Z-6e6fe2ffba61/end.json) · [计划](../experiments/runs/20261229T233814Z-6e6fe2ffba61/plan.json) · [输入](../experiments/runs/20261229T233814Z-6e6fe2ffba61/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233814Z-6e6fe2ffba61/start.json) · [原始流](../experiments/runs/20261229T233814Z-6e6fe2ffba61/streams/) · [输出](../experiments/runs/20261229T233814Z-6e6fe2ffba61/outputs/) · [汇总](../experiments/runs/20261229T233814Z-6e6fe2ffba61/outputs/summary.json) · [批注](../experiments/runs/20261229T233814Z-6e6fe2ffba61/notes/20261229T233850Z-438109c6534b.json)
+
+上级 `20261229T233644Z-e7b1fc23a5a8`。登记源码 `9458e877c9568a82da515e049d7fd9895226fd08`，仓库入口 [resolve_updates_retry.py](../resolve_updates_retry.py)。
+
+T128→P128 800冻结输出，固定原顺序和初始指派。。同原88项逐图删除名额，固定两项分母，ignore。仅96维偏置，32步AdamW，学习率.003，裁剪0.1。种子只改名单。
+
+**判据**　L32参考先复核，种子42名单须重合。三名单同向且总体过0.5或小目标过1点才判实用效果，符号反复仅提示名单敏感。不能外推原320。
+
+**记录**　137忽略。AP65.946，AP小36.072。相对基准转正，提示名单敏感，幅度未过线。比较同名单背景。
+
+## M35R　F43A F43B F35A F35B
+
+[20261229T233817Z-682283207b3b](../experiments/runs/20261229T233817Z-682283207b3b/) · [completed](../experiments/runs/20261229T233817Z-682283207b3b/end.json) · [计划](../experiments/runs/20261229T233817Z-682283207b3b/plan.json) · [输入](../experiments/runs/20261229T233817Z-682283207b3b/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233817Z-682283207b3b/start.json) · [原始流](../experiments/runs/20261229T233817Z-682283207b3b/streams/) · [输出](../experiments/runs/20261229T233817Z-682283207b3b/outputs/) · [汇总](../experiments/runs/20261229T233817Z-682283207b3b/outputs/summary.json) · [批注](../experiments/runs/20261229T233817Z-682283207b3b/notes/20261229T233850Z-993748e53e53.json)
+
+上级 `20261229T233646Z-86d02d8f1b69`。登记源码 `f1fb56570242721ecd033854a152b45a6e4b0ef2`，仓库入口 [resolve_updates_retry.py](../resolve_updates_retry.py)。
+
+T128→P128 800冻结输出，固定原顺序和初始指派。。同原88项逐图删除名额，固定两项分母，background。仅96维偏置，32步AdamW，学习率.003，裁剪0.1。种子只改名单。
+
+**判据**　L32参考先复核，种子42名单须重合。三名单同向且总体过0.5或小目标过1点才判实用效果，符号反复仅提示名单敏感。不能外推原320。
+
+**记录**　137背景。AP65.946，AP小36.072。方向与忽略相同，固定偏置不能判别原头。
+
+## M36R　F43A F43B F35A F35B
+
+[20261229T233820Z-133a4efcca90](../experiments/runs/20261229T233820Z-133a4efcca90/) · [completed](../experiments/runs/20261229T233820Z-133a4efcca90/end.json) · [计划](../experiments/runs/20261229T233820Z-133a4efcca90/plan.json) · [输入](../experiments/runs/20261229T233820Z-133a4efcca90/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233820Z-133a4efcca90/start.json) · [原始流](../experiments/runs/20261229T233820Z-133a4efcca90/streams/) · [输出](../experiments/runs/20261229T233820Z-133a4efcca90/outputs/) · [汇总](../experiments/runs/20261229T233820Z-133a4efcca90/outputs/summary.json) · [批注](../experiments/runs/20261229T233820Z-133a4efcca90/notes/20261229T233851Z-6fe47acf77e2.json)
+
+上级 `20261229T233648Z-8600f8ec306b`。登记源码 `f60a1bb331816d3912df5cce63a06bdbaf896b82`，仓库入口 [resolve_updates_retry.py](../resolve_updates_retry.py)。
+
+T128→P128 800冻结输出，固定原顺序和初始指派。。同原88项逐图删除名额，固定两项分母，ignore。仅96维偏置，32步AdamW，学习率.003，裁剪0.1。种子只改名单。
+
+**判据**　L32参考先复核，种子42名单须重合。三名单同向且总体过0.5或小目标过1点才判实用效果，符号反复仅提示名单敏感。不能外推原320。
+
+**记录**　2027忽略。AP65.863，AP小35.869。相对基准略负。需原头同种子再检。
+
+## M37R　F43A F43B F35A F35B
+
+[20261229T233824Z-0dec59b13554](../experiments/runs/20261229T233824Z-0dec59b13554/) · [completed](../experiments/runs/20261229T233824Z-0dec59b13554/end.json) · [计划](../experiments/runs/20261229T233824Z-0dec59b13554/plan.json) · [输入](../experiments/runs/20261229T233824Z-0dec59b13554/inputs.jsonl) · [启动与环境](../experiments/runs/20261229T233824Z-0dec59b13554/start.json) · [原始流](../experiments/runs/20261229T233824Z-0dec59b13554/streams/) · [输出](../experiments/runs/20261229T233824Z-0dec59b13554/outputs/) · [汇总](../experiments/runs/20261229T233824Z-0dec59b13554/outputs/summary.json) · [批注](../experiments/runs/20261229T233824Z-0dec59b13554/notes/20261229T233851Z-09f9fdfc452e.json)
+
+上级 `20261229T233650Z-390cac1faadc`。登记源码 `5608f4af60be4cdd341dc918682a8378c3a229cb`，仓库入口 [resolve_updates_retry.py](../resolve_updates_retry.py)。
+
+T128→P128 800冻结输出，固定原顺序和初始指派。。同原88项逐图删除名额，固定两项分母，background。仅96维偏置，32步AdamW，学习率.003，裁剪0.1。种子只改名单。
+
+**判据**　L32参考先复核，种子42名单须重合。三名单同向且总体过0.5或小目标过1点才判实用效果，符号反复仅提示名单敏感。不能外推原320。
+
+**记录**　2027背景。AP65.866，AP小35.871。三名单两负一正，均未过实用阈值，原320需单独复核。
+
+## N01　F42A Q24A
+
+[20261230T022002Z-70035593c6d8](../experiments/runs/20261230T022002Z-70035593c6d8/) · [completed](../experiments/runs/20261230T022002Z-70035593c6d8/end.json) · [计划](../experiments/runs/20261230T022002Z-70035593c6d8/plan.json) · [输入](../experiments/runs/20261230T022002Z-70035593c6d8/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T022002Z-70035593c6d8/start.json) · [原始流](../experiments/runs/20261230T022002Z-70035593c6d8/streams/) · [输出](../experiments/runs/20261230T022002Z-70035593c6d8/outputs/) · [汇总](../experiments/runs/20261230T022002Z-70035593c6d8/outputs/summary.json) · [批注](../experiments/runs/20261230T022002Z-70035593c6d8/notes/20261230T024204Z-c93d473a15d1.json)
+
+上级 `—`。登记源码 `6c92410b53d41d70392cb94889ce2f9fa4a2bda4`，仓库入口 [dev_replay.py](../dev_replay.py)。
+
+P128。换入出目标按候选数过零分类
+
+**判据**　若全部换入均由无到有则削弱纯重复，否则只报告
+
+**记录**　换入5项全部从0变有候选，换出5项全部降到0。仅9图，削弱绝无救回，不能估计额外监督冗余比例。
+
+## N02　F19A Q15A
+
+[20261230T022004Z-5dd07be1bc5d](../experiments/runs/20261230T022004Z-5dd07be1bc5d/) · [completed](../experiments/runs/20261230T022004Z-5dd07be1bc5d/end.json) · [计划](../experiments/runs/20261230T022004Z-5dd07be1bc5d/plan.json) · [输入](../experiments/runs/20261230T022004Z-5dd07be1bc5d/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T022004Z-5dd07be1bc5d/start.json) · [原始流](../experiments/runs/20261230T022004Z-5dd07be1bc5d/streams/) · [输出](../experiments/runs/20261230T022004Z-5dd07be1bc5d/outputs/) · [汇总](../experiments/runs/20261230T022004Z-5dd07be1bc5d/outputs/summary.json) · [批注](../experiments/runs/20261230T022004Z-5dd07be1bc5d/notes/20261230T024204Z-4887cc17da59.json)
+
+上级 `—`。登记源码 `2906ec886b40849b1b82a755c9c279bd62dbaae1`，仓库入口 [dev_replay.py](../dev_replay.py)。
+
+D64。去掉中位并列，K25/50/75高减低每图收益
+
+**判据**　K25区间全正支持冗余富集，全负削弱
+
+**记录**　K25剔除中位并列后，高冗余28图净增1，低冗余31图净增3，组间每图差区间−0.269至0.146。K50、75亦跨零。
+
+## N03　F21A F21B F20B
+
+[20261230T022005Z-06098f37680d](../experiments/runs/20261230T022005Z-06098f37680d/) · [completed](../experiments/runs/20261230T022005Z-06098f37680d/end.json) · [计划](../experiments/runs/20261230T022005Z-06098f37680d/plan.json) · [输入](../experiments/runs/20261230T022005Z-06098f37680d/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T022005Z-06098f37680d/start.json) · [原始流](../experiments/runs/20261230T022005Z-06098f37680d/streams/) · [输出](../experiments/runs/20261230T022005Z-06098f37680d/outputs/) · 排除 · [批注](../experiments/runs/20261230T022005Z-06098f37680d/notes/20261230T022126Z-8f840b1130ec.json)
+
+上级 `—`。登记源码 `85a69808be5a27023df0fbb1709e7dd8fef2dbf8`，仓库入口 [dev_replay.py](../dev_replay.py)。
+
+D64。四格严格覆盖、强重复、强非重复误报交互及分数调配严格净差
+
+**判据**　严格覆盖交互正且强重复负支持释放，严格净损失只支持定位分量
+
+**记录**　原重抽区间误合并多列。沿用原抽样逐列取分位数，原执行排除。
+
+## N04　F25B Q18A Q18B
+
+[20261230T022007Z-0e17178d5091](../experiments/runs/20261230T022007Z-0e17178d5091/) · [completed](../experiments/runs/20261230T022007Z-0e17178d5091/end.json) · [计划](../experiments/runs/20261230T022007Z-0e17178d5091/plan.json) · [输入](../experiments/runs/20261230T022007Z-0e17178d5091/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T022007Z-0e17178d5091/start.json) · [原始流](../experiments/runs/20261230T022007Z-0e17178d5091/streams/) · [输出](../experiments/runs/20261230T022007Z-0e17178d5091/outputs/) · 排除 · [批注](../experiments/runs/20261230T022007Z-0e17178d5091/notes/20261230T022126Z-a7d1e5dd6441.json)
+
+上级 `—`。登记源码 `b44c9772a7997ba21da8a89d907157912b4e15f3`，仓库入口 [dev_replay.py](../dev_replay.py)。
+
+D32。同图同覆盖目标、响应与随机及真值优先比较，复评APnc
+
+**判据**　响应总体命中及APnc均胜随机支持局部排序，同覆盖只作关联
+
+**记录**　原重抽区间误合并多列。沿用原抽样逐列取分位数，原执行排除。
+
+## N05　F08B
+
+[20261230T022010Z-a606cd7cb905](../experiments/runs/20261230T022010Z-a606cd7cb905/) · [completed](../experiments/runs/20261230T022010Z-a606cd7cb905/end.json) · [计划](../experiments/runs/20261230T022010Z-a606cd7cb905/plan.json) · [输入](../experiments/runs/20261230T022010Z-a606cd7cb905/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T022010Z-a606cd7cb905/start.json) · [原始流](../experiments/runs/20261230T022010Z-a606cd7cb905/streams/) · [输出](../experiments/runs/20261230T022010Z-a606cd7cb905/outputs/) · [汇总](../experiments/runs/20261230T022010Z-a606cd7cb905/outputs/summary.json) · [批注](../experiments/runs/20261230T022010Z-a606cd7cb905/notes/20261230T024204Z-dfaf3552728a.json)
+
+上级 `—`。登记源码 `02793bfc4898e7a1ff98d8c63115df3fc309c0cc`，仓库入口 [dev_replay.py](../dev_replay.py)。
+
+D256。同图同目标，截边重配与内区锁配扩缩差，统计十阈值覆盖
+
+**判据**　锁配每目标平均差缩半且差中差区间为正支持混杂，反方向显著削弱
+
+**记录**　十阈值扩减缩归一差，重配381/18610，内区锁配177/11570。半数重配差减锁配差区间−0.01135至0.00058，不能确认缩半。该量非AP。
+
+## N06　F17B
+
+[20261230T022013Z-a234f78bf31f](../experiments/runs/20261230T022013Z-a234f78bf31f/) · [completed](../experiments/runs/20261230T022013Z-a234f78bf31f/end.json) · [计划](../experiments/runs/20261230T022013Z-a234f78bf31f/plan.json) · [输入](../experiments/runs/20261230T022013Z-a234f78bf31f/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T022013Z-a234f78bf31f/start.json) · [原始流](../experiments/runs/20261230T022013Z-a234f78bf31f/streams/) · [输出](../experiments/runs/20261230T022013Z-a234f78bf31f/outputs/) · [汇总](../experiments/runs/20261230T022013Z-a234f78bf31f/outputs/summary.json) · [批注](../experiments/runs/20261230T022013Z-a234f78bf31f/notes/20261230T024205Z-b4a305e70299.json)
+
+上级 `—`。登记源码 `b7ad6435c50e6148078f281c5000fd89f9ca534c`，仓库入口 [dev_replay.py](../dev_replay.py)。
+
+D256 T640。同图同类同尺寸比较全匹配入选目标掉出前50风险，按图等权
+
+**判据**　两集风险差区间全正支持，两集全负削弱
+
+**记录**　同图同类同尺寸近邻减孤立截断风险，D256可配40图，区间−20.57至2.50个百分点，T640可配96图，−8.78至4.71个百分点。两者均跨零。
+
+## N07　F29A F29B Q14A Q32A Q32B
+
+[20261230T022015Z-386b4cb51a15](../experiments/runs/20261230T022015Z-386b4cb51a15/) · [completed](../experiments/runs/20261230T022015Z-386b4cb51a15/end.json) · [计划](../experiments/runs/20261230T022015Z-386b4cb51a15/plan.json) · [输入](../experiments/runs/20261230T022015Z-386b4cb51a15/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T022015Z-386b4cb51a15/start.json) · [原始流](../experiments/runs/20261230T022015Z-386b4cb51a15/streams/) · [输出](../experiments/runs/20261230T022015Z-386b4cb51a15/outputs/) · [汇总](../experiments/runs/20261230T022015Z-386b4cb51a15/outputs/summary.json) · [批注](../experiments/runs/20261230T022015Z-386b4cb51a15/notes/20261230T024205Z-926a2d4715a1.json)
+
+上级 `—`。登记源码 `13c7636a4e9f18ff7c036f0cb33740990c5a6525`，仓库入口 [dev_replay.py](../dev_replay.py)。
+
+D64。只追踪强整图严格大目标真正终点丢失，逐目标查原始池和NMS，比较密度与最高分窗独有新增
+
+**判据**　缺框或合并过半支持相应局部路径，最高分不能替代学习器
+
+**记录**　四窗严格大目标终点丢10，其中原池无匹配3、NMS丢3、截断丢4。最高分与密度相对低分整图新增分别独有7、10，共13。最高分规则不能代表学习选窗器。
+
+## N08　Q38A Q38B F20B
+
+[20261230T022020Z-1a198715e05d](../experiments/runs/20261230T022020Z-1a198715e05d/) · [completed](../experiments/runs/20261230T022020Z-1a198715e05d/end.json) · [计划](../experiments/runs/20261230T022020Z-1a198715e05d/plan.json) · [输入](../experiments/runs/20261230T022020Z-1a198715e05d/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T022020Z-1a198715e05d/start.json) · [原始流](../experiments/runs/20261230T022020Z-1a198715e05d/streams/) · [输出](../experiments/runs/20261230T022020Z-1a198715e05d/outputs/) · [汇总](../experiments/runs/20261230T022020Z-1a198715e05d/outputs/summary.json) · [批注](../experiments/runs/20261230T022020Z-1a198715e05d/notes/20261230T024205Z-e54c6af9abc7.json)
+
+上级 `—`。登记源码 `7029548b980470e9898af6cca93ba00c41d9ed78`，仓库入口 [dev_replay.py](../dev_replay.py)。
+
+D64。固定类权后分尺寸统计分数配额相对固定的宽严召回
+
+**判据**　类别宏均值反号仅支持构成敏感性，不推原论文
+
+**记录**　小目标严格召回差按实例+0.60个百分点，31类等权−5.53个百分点。宽松差仍为+4.82和+4.66个百分点。仅提示类别构成敏感，不能解释Pix2seq。
+
+## N09　F03A F04A Q12B
+
+[20261230T022022Z-e5e7e9f99b51](../experiments/runs/20261230T022022Z-e5e7e9f99b51/) · [completed](../experiments/runs/20261230T022022Z-e5e7e9f99b51/end.json) · [计划](../experiments/runs/20261230T022022Z-e5e7e9f99b51/plan.json) · [输入](../experiments/runs/20261230T022022Z-e5e7e9f99b51/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T022022Z-e5e7e9f99b51/start.json) · [原始流](../experiments/runs/20261230T022022Z-e5e7e9f99b51/streams/) · [输出](../experiments/runs/20261230T022022Z-e5e7e9f99b51/outputs/) · [汇总](../experiments/runs/20261230T022022Z-e5e7e9f99b51/outputs/summary.json) · [批注](../experiments/runs/20261230T022022Z-e5e7e9f99b51/notes/20261230T024206Z-cc69c4efc807.json)
+
+上级 `—`。登记源码 `c66ab126e8ebe7aea16f871b3fb458dfafab979b`，仓库入口 [dev_replay.py](../dev_replay.py)。
+
+D256。中间层原槽首次过线丢失时区分全槽有框、同类合格与前50匹配，并扫双漏最佳IoU
+
+**判据**　先丢原槽且同类仍有替补过半支持先后，几何回退少于20图不判
+
+**记录**　12次几何回退中原槽首次失格时仍有框、同类框、前50替补各2次。358个双漏中111个六层最佳IoU低于0.3，151个低于0.4。仅11图发生几何回退。
+
+## N10　F02B
+
+[20261230T022024Z-239ffc9ca967](../experiments/runs/20261230T022024Z-239ffc9ca967/) · [completed](../experiments/runs/20261230T022024Z-239ffc9ca967/end.json) · [计划](../experiments/runs/20261230T022024Z-239ffc9ca967/plan.json) · [输入](../experiments/runs/20261230T022024Z-239ffc9ca967/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T022024Z-239ffc9ca967/start.json) · [原始流](../experiments/runs/20261230T022024Z-239ffc9ca967/streams/) · [输出](../experiments/runs/20261230T022024Z-239ffc9ca967/outputs/) · [汇总](../experiments/runs/20261230T022024Z-239ffc9ca967/outputs/summary.json) · [批注](../experiments/runs/20261230T022024Z-239ffc9ca967/notes/20261230T024206Z-495d467e753a.json)
+
+上级 `—`。登记源码 `891589eb30d54618e526971cca5eb160d17a44a9`，仓库入口 [dev_replay.py](../dev_replay.py)。
+
+D256。逐图重抽比较原始和同密度近邻分层回退率差
+
+**判据**　缩小过半且近邻更多支持，缩小不足一半的区间上界也未达线削弱强版本
+
+**记录**　密度档和同类近邻直接标准化后，小减非小回退差区间+1.84至+6.25个百分点，原差一半减调整差为−3.40至−0.92个百分点。削弱缩半预测。按原28次回退计。
+
+## N03R　F21A F21B F20B
+
+[20261230T022127Z-e699ec5695e2](../experiments/runs/20261230T022127Z-e699ec5695e2/) · [completed](../experiments/runs/20261230T022127Z-e699ec5695e2/end.json) · [计划](../experiments/runs/20261230T022127Z-e699ec5695e2/plan.json) · [输入](../experiments/runs/20261230T022127Z-e699ec5695e2/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T022127Z-e699ec5695e2/start.json) · [原始流](../experiments/runs/20261230T022127Z-e699ec5695e2/streams/) · [输出](../experiments/runs/20261230T022127Z-e699ec5695e2/outputs/) · [汇总](../experiments/runs/20261230T022127Z-e699ec5695e2/outputs/summary.json) · [批注](../experiments/runs/20261230T022127Z-e699ec5695e2/notes/20261230T024206Z-ff51d8524e69.json)
+
+上级 `20261230T022005Z-06098f37680d`。登记源码 `c886fac3e4055cf004624ea2b04b7d1bdd754b17`，仓库入口 [dev_replay.py](../dev_replay.py)。
+
+D64。四格严格覆盖、强重复、强非重复误报交互及分数调配严格净差
+
+**判据**　严格覆盖交互正且强重复负支持释放，严格净损失只支持定位分量
+
+**记录**　严格覆盖交互+1，区间−6至8，强重复交互+4，区间−3至12。分数调配强非重复误报+48，区间22至78，严格覆盖+3，区间−4至10。只用普通标注。
+
+## N04R　F25B Q18A Q18B
+
+[20261230T022128Z-6cb90b393a20](../experiments/runs/20261230T022128Z-6cb90b393a20/) · [completed](../experiments/runs/20261230T022128Z-6cb90b393a20/end.json) · [计划](../experiments/runs/20261230T022128Z-6cb90b393a20/plan.json) · [输入](../experiments/runs/20261230T022128Z-6cb90b393a20/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T022128Z-6cb90b393a20/start.json) · [原始流](../experiments/runs/20261230T022128Z-6cb90b393a20/streams/) · [输出](../experiments/runs/20261230T022128Z-6cb90b393a20/outputs/) · [汇总](../experiments/runs/20261230T022128Z-6cb90b393a20/outputs/summary.json) · [批注](../experiments/runs/20261230T022128Z-6cb90b393a20/notes/20261230T024207Z-b42f814ab276.json)
+
+上级 `20261230T022007Z-0e17178d5091`。登记源码 `bc023990f71c6ade908bde29f5a7f87c1cda4524`，仓库入口 [dev_replay.py](../dev_replay.py)。
+
+D32。同图同覆盖目标、响应与随机及真值优先比较，复评APnc
+
+**判据**　响应总体命中及APnc均胜随机支持局部排序，同覆盖只作关联
+
+**记录**　响应、随机、真值优先命中97、69、84，APnc为16.34、14.76、16.56。响应与随机共同覆盖164个目标，净多中23，图重抽约10至39。小目标净多3，区间−4至10。同覆盖仍有选择偏差。
+
+## N11　F23A F23B Q17B
+
+[20261230T022237Z-5bd554f1a88c](../experiments/runs/20261230T022237Z-5bd554f1a88c/) · [completed](../experiments/runs/20261230T022237Z-5bd554f1a88c/end.json) · [计划](../experiments/runs/20261230T022237Z-5bd554f1a88c/plan.json) · [输入](../experiments/runs/20261230T022237Z-5bd554f1a88c/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T022237Z-5bd554f1a88c/start.json) · [原始流](../experiments/runs/20261230T022237Z-5bd554f1a88c/streams/) · [输出](../experiments/runs/20261230T022237Z-5bd554f1a88c/outputs/) · [汇总](../experiments/runs/20261230T022237Z-5bd554f1a88c/outputs/summary.json) · [批注](../experiments/runs/20261230T022237Z-5bd554f1a88c/notes/20261230T024207Z-96fad326ba87.json)
+
+上级 `—`。登记源码 `bef575ec30a194bfa7112866bbeede88f265c012`，仓库入口 [dev_forward.py](../dev_forward.py)。
+
+D32。后三层同槽、同槽按当前全注意力逐槽等范数、等范数随机方向
+
+**判据**　匹配范数恢复至少半数APnc差支持幅度。恢复不足一半且换方向再差至少1点支持方向。
+
+**记录**　D32同槽APnc 49.80，逐槽等幅54.63，全模型57.04，等幅随机54.77。幅度恢复约67%损伤，两种等幅都只命中180，全模型190。支持幅度，方向差未达线。
+
+## N12　F24B
+
+[20261230T022402Z-354d5af8285a](../experiments/runs/20261230T022402Z-354d5af8285a/) · [completed](../experiments/runs/20261230T022402Z-354d5af8285a/end.json) · [计划](../experiments/runs/20261230T022402Z-354d5af8285a/plan.json) · [输入](../experiments/runs/20261230T022402Z-354d5af8285a/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T022402Z-354d5af8285a/start.json) · [原始流](../experiments/runs/20261230T022402Z-354d5af8285a/streams/) · [输出](../experiments/runs/20261230T022402Z-354d5af8285a/outputs/) · [汇总](../experiments/runs/20261230T022402Z-354d5af8285a/outputs/summary.json) · [批注](../experiments/runs/20261230T022402Z-354d5af8285a/notes/20261230T024207Z-03d46a0bcfc5.json)
+
+上级 `—`。登记源码 `4d0c12c82f827256d55172daddfc396d7b69f605`，仓库入口 [dev_forward.py](../dev_forward.py)。
+
+D32。后三层30%投影掩码，原42及137、2027、313、701
+
+**判据**　若至少两颗新种子高分原TP仍匹配不足95%或APnc降超1点，支持掩码敏感。全过稳定门槛且低分重复占增量多数削弱偶然版本。
+
+**记录**　五种掩码保留原强命中163–166/166。四个新种子仅2027下降超过1点APnc，另三颗未超过。既不到两颗又非全部稳定，掩码偶然性未决。
+
+## N13　F25B Q18A
+
+[20261230T022603Z-8901c057a7d1](../experiments/runs/20261230T022603Z-8901c057a7d1/) · [completed](../experiments/runs/20261230T022603Z-8901c057a7d1/end.json) · [计划](../experiments/runs/20261230T022603Z-8901c057a7d1/plan.json) · [输入](../experiments/runs/20261230T022603Z-8901c057a7d1/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T022603Z-8901c057a7d1/start.json) · [原始流](../experiments/runs/20261230T022603Z-8901c057a7d1/streams/) · [输出](../experiments/runs/20261230T022603Z-8901c057a7d1/outputs/) · [汇总](../experiments/runs/20261230T022603Z-8901c057a7d1/outputs/summary.json) · [批注](../experiments/runs/20261230T022603Z-8901c057a7d1/notes/20261230T024207Z-192d7d8f7e75.json)
+
+上级 `—`。登记源码 `d0fe353b6a3d9b34814e64b34f314ec944d31fed`，仓库入口 [dev_forward.py](../dev_forward.py)。
+
+D32。第2–6编码层固定30%，所有有格点目标保底，同额按距最近GT中心近、随机、远补充
+
+**判据**　近距组命中及APnc均高于另外两组支持局部上下文线索，反向削弱。特权诊断。
+
+**记录**　同样保底和30%预算，近、随机、远补位分别命中96、78、40，APnc 13.94、14.17、8.85。近距未同时胜随机，不能归因上下文。
+
+## N15　F43A F43B
+
+[20261230T022823Z-a8a80ddc6b42](../experiments/runs/20261230T022823Z-a8a80ddc6b42/) · [completed](../experiments/runs/20261230T022823Z-a8a80ddc6b42/end.json) · [计划](../experiments/runs/20261230T022823Z-a8a80ddc6b42/plan.json) · [输入](../experiments/runs/20261230T022823Z-a8a80ddc6b42/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T022823Z-a8a80ddc6b42/start.json) · [原始流](../experiments/runs/20261230T022823Z-a8a80ddc6b42/streams/) · [输出](../experiments/runs/20261230T022823Z-a8a80ddc6b42/outputs/) · [汇总](../experiments/runs/20261230T022823Z-a8a80ddc6b42/outputs/summary.json) · [批注](../experiments/runs/20261230T022823Z-a8a80ddc6b42/notes/20261230T024208Z-ead49bd11dca.json)
+
+上级 `—`。登记源码 `1e419dbcdaa578a004aec0a0517a001dfb394ad8`，仓库入口 [dev_mass.py](../dev_mass.py)。
+
+T128→P128 800冻结输出，固定原顺序和初始指派。。M32R同图同分母，将删掉的正例质量均摊到该图所有正例，分类与回归同步降权，保留背景。
+
+**判据**　若AP与AP小均复现三名单的方向且总体超0.5或小目标超1点才支持实用增益，否则不判。
+
+**记录**　固定分母均摊88项正质量降权，AP 65.900→65.717，AP小35.884→35.819，命中765→764。未达到实用幅度，不能解释原320正增益。
+
+## N16　F49A
+
+[20261230T022828Z-c30cd6183a9e](../experiments/runs/20261230T022828Z-c30cd6183a9e/) · [completed](../experiments/runs/20261230T022828Z-c30cd6183a9e/end.json) · [计划](../experiments/runs/20261230T022828Z-c30cd6183a9e/plan.json) · [输入](../experiments/runs/20261230T022828Z-c30cd6183a9e/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T022828Z-c30cd6183a9e/start.json) · [原始流](../experiments/runs/20261230T022828Z-c30cd6183a9e/streams/) · [输出](../experiments/runs/20261230T022828Z-c30cd6183a9e/outputs/) · [汇总](../experiments/runs/20261230T022828Z-c30cd6183a9e/outputs/summary.json) · [批注](../experiments/runs/20261230T022828Z-c30cd6183a9e/notes/20261230T024208Z-fca48b75d476.json)
+
+上级 `—`。登记源码 `7e7bb5b3937468eb6b0202e57199c36d57bc0b9d`，仓库入口 [dev_more.py](../dev_more.py)。
+
+D64 原GT，不计 crowd。APnc 仅作敏感性分析。。每类先保一个最高分再按全局排名补足100，与直接前100配对，T640类频中位划尾类。
+
+**判据**　尾类净新增区间全正支持局部可恢复，只有个案不判总体。
+
+**记录**　RT同额100先留类内第一，389→391，救回两项均属代理低频，未丢旧命中。图重抽净差0至5，未过全正线。
+
+## N17A　F08B F08A
+
+[20261230T022831Z-b736ca398e9e](../experiments/runs/20261230T022831Z-b736ca398e9e/) · [completed](../experiments/runs/20261230T022831Z-b736ca398e9e/end.json) · [计划](../experiments/runs/20261230T022831Z-b736ca398e9e/plan.json) · [输入](../experiments/runs/20261230T022831Z-b736ca398e9e/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T022831Z-b736ca398e9e/start.json) · [原始流](../experiments/runs/20261230T022831Z-b736ca398e9e/streams/) · [输出](../experiments/runs/20261230T022831Z-b736ca398e9e/outputs/) · [汇总](../experiments/runs/20261230T022831Z-b736ca398e9e/outputs/summary.json) · [批注](../experiments/runs/20261230T022831Z-b736ca398e9e/notes/20261230T024208Z-84e312eed45e.json)
+
+上级 `—`。登记源码 `e0fa4eaf9d1b897074ebdb176306e8ae481a7f3f`，仓库入口 [dev_more.py](../dev_more.py)。
+
+D256。逐图固定中心缩放1.05，裁剪True，重配APnc、AP50nc、AP75nc。
+
+**判据**　若取消裁边或换互逆倍率后APnc差缩半支持对应混杂，面积分组不能由总APnc识别。
+
+**记录**　扩1.05并裁边，APnc 43.486，AP75nc 47.380。与互逆缩放差1.086点。
+
+## N17B　F08B F08A
+
+[20261230T022835Z-51fd35d649a2](../experiments/runs/20261230T022835Z-51fd35d649a2/) · [completed](../experiments/runs/20261230T022835Z-51fd35d649a2/end.json) · [计划](../experiments/runs/20261230T022835Z-51fd35d649a2/plan.json) · [输入](../experiments/runs/20261230T022835Z-51fd35d649a2/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T022835Z-51fd35d649a2/start.json) · [原始流](../experiments/runs/20261230T022835Z-51fd35d649a2/streams/) · [输出](../experiments/runs/20261230T022835Z-51fd35d649a2/outputs/) · [汇总](../experiments/runs/20261230T022835Z-51fd35d649a2/outputs/summary.json) · [批注](../experiments/runs/20261230T022835Z-51fd35d649a2/notes/20261230T024209Z-bc07e17fa349.json)
+
+上级 `—`。登记源码 `19d0d7d9e561aa66e36a818e7d3bcb23d9062a59`，仓库入口 [dev_more.py](../dev_more.py)。
+
+D256。逐图固定中心缩放0.9523809523809523，裁剪True，重配APnc、AP50nc、AP75nc。
+
+**判据**　若取消裁边或换互逆倍率后APnc差缩半支持对应混杂，面积分组不能由总APnc识别。
+
+**记录**　互逆缩放并裁边，APnc 42.400，AP75nc 46.224。
+
+## N17C　F08B F08A
+
+[20261230T022842Z-839db3060598](../experiments/runs/20261230T022842Z-839db3060598/) · [completed](../experiments/runs/20261230T022842Z-839db3060598/end.json) · [计划](../experiments/runs/20261230T022842Z-839db3060598/plan.json) · [输入](../experiments/runs/20261230T022842Z-839db3060598/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T022842Z-839db3060598/start.json) · [原始流](../experiments/runs/20261230T022842Z-839db3060598/streams/) · [输出](../experiments/runs/20261230T022842Z-839db3060598/outputs/) · [汇总](../experiments/runs/20261230T022842Z-839db3060598/outputs/summary.json) · [批注](../experiments/runs/20261230T022842Z-839db3060598/notes/20261230T024209Z-a1b99b2880f8.json)
+
+上级 `—`。登记源码 `5a3a69c761d16e4fc571d627591a812ffd12d514`，仓库入口 [dev_more.py](../dev_more.py)。
+
+D256。逐图固定中心缩放1.05，裁剪False，重配APnc、AP50nc、AP75nc。
+
+**判据**　若取消裁边或换互逆倍率后APnc差缩半支持对应混杂，面积分组不能由总APnc识别。
+
+**记录**　去裁边后扩1.05，APnc 42.868，AP75nc 47.022。扩缩差降至0.469点，缩半，局部支持裁边贡献。
+
+## N17D　F08B F08A
+
+[20261230T022848Z-c31a227a4093](../experiments/runs/20261230T022848Z-c31a227a4093/) · [completed](../experiments/runs/20261230T022848Z-c31a227a4093/end.json) · [计划](../experiments/runs/20261230T022848Z-c31a227a4093/plan.json) · [输入](../experiments/runs/20261230T022848Z-c31a227a4093/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T022848Z-c31a227a4093/start.json) · [原始流](../experiments/runs/20261230T022848Z-c31a227a4093/streams/) · [输出](../experiments/runs/20261230T022848Z-c31a227a4093/outputs/) · [汇总](../experiments/runs/20261230T022848Z-c31a227a4093/outputs/summary.json) · [批注](../experiments/runs/20261230T022848Z-c31a227a4093/notes/20261230T024209Z-c858b76cdd1c.json)
+
+上级 `—`。登记源码 `ac8ec83611640577d72776b19cf07ba721a01010`，仓库入口 [dev_more.py](../dev_more.py)。
+
+D256。逐图固定中心缩放0.9523809523809523，裁剪False，重配APnc、AP50nc、AP75nc。
+
+**判据**　若取消裁边或换互逆倍率后APnc差缩半支持对应混杂，面积分组不能由总APnc识别。
+
+**记录**　互逆缩放无裁边，APnc 42.400，AP75nc 46.224，与裁边相同。
+
+## N17E　F08B F08A
+
+[20261230T022853Z-521e6c2290fa](../experiments/runs/20261230T022853Z-521e6c2290fa/) · [completed](../experiments/runs/20261230T022853Z-521e6c2290fa/end.json) · [计划](../experiments/runs/20261230T022853Z-521e6c2290fa/plan.json) · [输入](../experiments/runs/20261230T022853Z-521e6c2290fa/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T022853Z-521e6c2290fa/start.json) · [原始流](../experiments/runs/20261230T022853Z-521e6c2290fa/streams/) · [输出](../experiments/runs/20261230T022853Z-521e6c2290fa/outputs/) · [汇总](../experiments/runs/20261230T022853Z-521e6c2290fa/outputs/summary.json) · [批注](../experiments/runs/20261230T022853Z-521e6c2290fa/notes/20261230T024209Z-063de3fabc75.json)
+
+上级 `—`。登记源码 `2b9391d15bf163e6a98e9b31cd9a68203bc5b5be`，仓库入口 [dev_more.py](../dev_more.py)。
+
+D256。逐图固定中心缩放0.95，裁剪True，重配APnc、AP50nc、AP75nc。
+
+**判据**　若取消裁边或换互逆倍率后APnc差缩半支持对应混杂，面积分组不能由总APnc识别。
+
+**记录**　原0.95并裁边，APnc 42.061，与扩框差1.425点。换互逆倍率未缩半，不能归因倍率不对称。
+
+## N14　F45A F45B F31A
+
+[20261230T022857Z-e5ad44cb56d3](../experiments/runs/20261230T022857Z-e5ad44cb56d3/) · [completed](../experiments/runs/20261230T022857Z-e5ad44cb56d3/end.json) · [计划](../experiments/runs/20261230T022857Z-e5ad44cb56d3/plan.json) · [输入](../experiments/runs/20261230T022857Z-e5ad44cb56d3/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T022857Z-e5ad44cb56d3/start.json) · [原始流](../experiments/runs/20261230T022857Z-e5ad44cb56d3/streams/) · [输出](../experiments/runs/20261230T022857Z-e5ad44cb56d3/outputs/) · [汇总](../experiments/runs/20261230T022857Z-e5ad44cb56d3/outputs/summary.json) · [批注](../experiments/runs/20261230T022857Z-e5ad44cb56d3/notes/20261230T024210Z-37440724352a.json)
+
+上级 `—`。登记源码 `f71858fe72f7435c69c4986680d3c1ff656ddc6e`，仓库入口 [dev_more.py](../dev_more.py)。
+
+D32。前8图拟合逐位置岭映射，后24图比较无编码器、线性、加全图均值、真实/错位C4及C5等范数增量。通道均池至256，C4横跨半序列循环错位。
+
+**判据**　局部映射相对裸接命中差图重抽全正支持可部分挽回。C4严格命中同时胜错位和C5仅提示定位信息，不代替原头。
+
+**记录**　D32前8图拟合、后24图测试。无编码器裸接8，逐点13，加均值10，完整140。逐点差区间−3至13。错位C4比真实C4更多命中，接口未修复，不能推原生融合。
+
+## N18　F30A F30B
+
+[20261230T023135Z-29b056b957db](../experiments/runs/20261230T023135Z-29b056b957db/) · [completed](../experiments/runs/20261230T023135Z-29b056b957db/end.json) · [计划](../experiments/runs/20261230T023135Z-29b056b957db/plan.json) · [输入](../experiments/runs/20261230T023135Z-29b056b957db/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T023135Z-29b056b957db/start.json) · [原始流](../experiments/runs/20261230T023135Z-29b056b957db/streams/) · [输出](../experiments/runs/20261230T023135Z-29b056b957db/outputs/) · [汇总](../experiments/runs/20261230T023135Z-29b056b957db/outputs/summary.json) · [批注](../experiments/runs/20261230T023135Z-29b056b957db/notes/20261230T024210Z-c35e066d9107.json)
+
+上级 `—`。登记源码 `33ebbe8c5faab5b1ddc002631ef0c6066ccdc937`，仓库入口 [dev_more.py](../dev_more.py)。
+
+D16。预解码，交替AB/BA，计变换、骨干含投影、编码器、解码器含头。固定密度窗与整图。
+
+**判据**　两顺序编码时间比与平方和比秩相关均>0.3且编码中位比低于1支持趋势。无重复只作线索。
+
+**记录**　D16预解码，裁窗路线相对整图的编码器耗时比中位0.891，平方和比0.531。两顺序秩相关0.209与0.546，未双过线。解码含头比2.57，不含NMS及选窗耗时，不能归因总延迟。
+
+## N19　F35A F43B F31A F32B F45A F46B
+
+[20261230T023403Z-2f1c06655d1f](../experiments/runs/20261230T023403Z-2f1c06655d1f/) · [failed](../experiments/runs/20261230T023403Z-2f1c06655d1f/end.json) · [计划](../experiments/runs/20261230T023403Z-2f1c06655d1f/plan.json) · [输入](../experiments/runs/20261230T023403Z-2f1c06655d1f/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T023403Z-2f1c06655d1f/start.json) · [原始流](../experiments/runs/20261230T023403Z-2f1c06655d1f/streams/) · [输出](../experiments/runs/20261230T023403Z-2f1c06655d1f/outputs/) · 排除 · [批注](../experiments/runs/20261230T023403Z-2f1c06655d1f/notes/20261230T024211Z-609106ac69e1.json)
+
+上级 `20261229T030820Z-886c86a6ac33`。登记源码 `b6e430afdceffc53b3fac0e88e82d0e90d542e59`，仓库入口 [dev_cache.py](../dev_cache.py)。
+
+T128 / P128。按原R50重建256张开发图缓存。与原逐图ID、逐槽标签、框及分数比对。
+
+**判据**　标签全等、坐标差<0.1像素、分差<.001、P128零步AP误差<.001方能复用。
+
+**记录**　单线程重建。零步P128 AP 41.018905，最大分差0.000039且类别全等，但最大坐标误差0.425像素超过0.1。失败，不采纳为训练输入，另用原双线程N19R。
+
+## N20　F47A F47B Q10A Q10B
+
+[20261230T023853Z-295f182cf4ed](../experiments/runs/20261230T023853Z-295f182cf4ed/) · [completed](../experiments/runs/20261230T023853Z-295f182cf4ed/end.json) · [计划](../experiments/runs/20261230T023853Z-295f182cf4ed/plan.json) · [输入](../experiments/runs/20261230T023853Z-295f182cf4ed/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T023853Z-295f182cf4ed/start.json) · [原始流](../experiments/runs/20261230T023853Z-295f182cf4ed/streams/) · [输出](../experiments/runs/20261230T023853Z-295f182cf4ed/outputs/) · [汇总](../experiments/runs/20261230T023853Z-295f182cf4ed/outputs/summary.json) · [批注](../experiments/runs/20261230T023853Z-295f182cf4ed/notes/20261230T024211Z-ee437f88af62.json)
+
+上级 `20261229T032524Z-445091bfe815`。登记源码 `283e8cc2ab6ef3b79f6e14103db8fccee2d3176d`，仓库入口 [dev_dc.py](../dev_dc.py)。
+
+T128 / P128。按原DC5 f0fb7ef5重建128张开发图教师特征。
+
+**判据**　全体ID和形状一致，另复核基准训练臂。
+
+**记录**　DC5原权重完整指纹匹配，128张训练图的ID、网格尺寸均复核。保留逐图缓存和哈希，尚需核验双处蒸馏端点。
+
+## N19R　F35A F43B F31A F32B F45A F46B
+
+[20261230T024213Z-de1daf4d6a9b](../experiments/runs/20261230T024213Z-de1daf4d6a9b/) · [completed](../experiments/runs/20261230T024213Z-de1daf4d6a9b/end.json) · [计划](../experiments/runs/20261230T024213Z-de1daf4d6a9b/plan.json) · [输入](../experiments/runs/20261230T024213Z-de1daf4d6a9b/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T024213Z-de1daf4d6a9b/start.json) · [原始流](../experiments/runs/20261230T024213Z-de1daf4d6a9b/streams/) · [输出](../experiments/runs/20261230T024213Z-de1daf4d6a9b/outputs/) · [汇总](../experiments/runs/20261230T024213Z-de1daf4d6a9b/outputs/summary.json) · [批注](../experiments/runs/20261230T024213Z-de1daf4d6a9b/notes/20261230T025922Z-e800d84ae66d.json)
+
+上级 `20261230T023403Z-2f1c06655d1f`。登记源码 `355666ef53d6f47244d36bffcee92627f494d41a`，仓库入口 [dev_cache_retry.py](../dev_cache_retry.py)。
+
+T128 / P128。按原R50重建256张开发图缓存。与原逐图ID、逐槽标签、框及分数比对。
+
+**判据**　标签全等、坐标差<0.1像素、分差<.001、P128零步AP误差<.001方能复用。
+
+**记录**　恢复原双线程后，T128与P128共256张末层100槽，分数、类别、四坐标六列的最大绝对差均为零。P128零步AP 41.018905、命中608。后续只接此缓存，不接失败的单线程版本。
+
+## N27　F08B F16B F20A F21A F21B
+
+[20261230T024548Z-5d588cad1295](../experiments/runs/20261230T024548Z-5d588cad1295/) · [completed](../experiments/runs/20261230T024548Z-5d588cad1295/end.json) · [计划](../experiments/runs/20261230T024548Z-5d588cad1295/plan.json) · [输入](../experiments/runs/20261230T024548Z-5d588cad1295/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T024548Z-5d588cad1295/start.json) · [原始流](../experiments/runs/20261230T024548Z-5d588cad1295/streams/) · [输出](../experiments/runs/20261230T024548Z-5d588cad1295/outputs/) · [汇总](../experiments/runs/20261230T024548Z-5d588cad1295/outputs/summary.json) · [批注](../experiments/runs/20261230T024548Z-5d588cad1295/notes/20261230T025923Z-075c600fee46.json)
+
+上级 `20261229T232835Z-19c96a3878cf`。登记源码 `de5cbc8978d8fc15e8765a1792dbabf7d0e68876`，仓库入口 [dev_official.py](../dev_official.py)。
+
+D256。仅提取D256普通与crowd框、面积及评价元数据并比对M09。
+
+**判据**　原完整文件SHA与1861项普通标注逐项对齐才可用。
+
+**记录**　原完整标注指纹全等。D256按白名单提取1861项普通目标与28项crowd，逐项核验普通目标ID、图号、类别和框。仅用于D256及其子集。
+
+## N28　F49A
+
+[20261230T024600Z-fab01b7b4e35](../experiments/runs/20261230T024600Z-fab01b7b4e35/) · [completed](../experiments/runs/20261230T024600Z-fab01b7b4e35/end.json) · [计划](../experiments/runs/20261230T024600Z-fab01b7b4e35/plan.json) · [输入](../experiments/runs/20261230T024600Z-fab01b7b4e35/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T024600Z-fab01b7b4e35/start.json) · [原始流](../experiments/runs/20261230T024600Z-fab01b7b4e35/streams/) · [输出](../experiments/runs/20261230T024600Z-fab01b7b4e35/outputs/) · [汇总](../experiments/runs/20261230T024600Z-fab01b7b4e35/outputs/summary.json) · [批注](../experiments/runs/20261230T024600Z-fab01b7b4e35/notes/20261230T025923Z-2cd0366ce45e.json)
+
+上级 `20261229T232835Z-19c96a3878cf`。登记源码 `007d074cc81c6b6d6462c14bd62787edeffc3f3c`，仓库入口 [dev_official.py](../dev_official.py)。
+
+D64。使用训练全量普通GT频次，按D256类别的中位频次定义低频，复核前100挤出。
+
+**判据**　八项超过半数为低频且相对总体低频超额图重抽区间全正支持局部富集，反向削弱。
+
+**记录**　按训练全量频次，原397命中中68项为低频，丢8项中2项为低频。1999次有损失的重抽，份额差区间−19.83至47.50个百分点，不能判定长尾集中。
+
+## N29　F08A F08B
+
+[20261230T024637Z-4b5060fd0dab](../experiments/runs/20261230T024637Z-4b5060fd0dab/) · [completed](../experiments/runs/20261230T024637Z-4b5060fd0dab/end.json) · [计划](../experiments/runs/20261230T024637Z-4b5060fd0dab/plan.json) · [输入](../experiments/runs/20261230T024637Z-4b5060fd0dab/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T024637Z-4b5060fd0dab/start.json) · [原始流](../experiments/runs/20261230T024637Z-4b5060fd0dab/streams/) · [输出](../experiments/runs/20261230T024637Z-4b5060fd0dab/outputs/) · [汇总](../experiments/runs/20261230T024637Z-4b5060fd0dab/outputs/summary.json) · [批注](../experiments/runs/20261230T024637Z-4b5060fd0dab/notes/20261230T025924Z-937c513e9636.json)
+
+上级 `20261230T024548Z-5d588cad1295`。登记源码 `2a40df394cc5936a8c7ecac4e4a775c8a89295a3`，仓库入口 [dev_official.py](../dev_official.py)。
+
+D256。先核对原扩缩AP。固定面积，用互逆倍率切换裁边，比较COCO AP、AP75、AP小。
+
+**判据**　原AP误差<.001。无裁边的总AP差小于有裁边一半支持局部解释，仅小目标变化不能归因总AP。
+
+**记录**　含crowd原AP复核扩框43.897、缩框42.470。固定面积，互逆倍率下有裁边43.897对42.811，取消裁边43.276对42.811，差从1.085降至0.465点。固定面积还会改变AP小，不能由此认定总体框偏大。
+
+## N30　F16B
+
+[20261230T024714Z-9b1349e29e4a](../experiments/runs/20261230T024714Z-9b1349e29e4a/) · [completed](../experiments/runs/20261230T024714Z-9b1349e29e4a/end.json) · [计划](../experiments/runs/20261230T024714Z-9b1349e29e4a/plan.json) · [输入](../experiments/runs/20261230T024714Z-9b1349e29e4a/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T024714Z-9b1349e29e4a/start.json) · [原始流](../experiments/runs/20261230T024714Z-9b1349e29e4a/streams/) · [输出](../experiments/runs/20261230T024714Z-9b1349e29e4a/outputs/) · [汇总](../experiments/runs/20261230T024714Z-9b1349e29e4a/outputs/summary.json) · [批注](../experiments/runs/20261230T024714Z-9b1349e29e4a/notes/20261230T025924Z-8fb2f9141df5.json)
+
+上级 `20261230T024548Z-5d588cad1295`。登记源码 `bd9e0c1e072c8e0c7b8a3b1ba7dfe8e8b709b4eb`，仓库入口 [dev_official.py](../dev_official.py)。
+
+D256。以COCO含crowd的原AP50贪心匹配为准，分别单删被抑制TP或其他、合删。
+
+**判据**　基准及合删误差<.001，沿用M13双向0.2点且净差小于两种单删绝对值才支持大幅抵消。
+
+**记录**　含crowd AP50基准66.141。单删被抑制TP为65.975，单删其余为66.782，合删为66.663。TP降0.166，合删净增0.521，不符大幅抵消。
+
+## N31　F20A F20B F21A F21B
+
+[20261230T024742Z-383dfccf9bf0](../experiments/runs/20261230T024742Z-383dfccf9bf0/) · [failed](../experiments/runs/20261230T024742Z-383dfccf9bf0/end.json) · [计划](../experiments/runs/20261230T024742Z-383dfccf9bf0/plan.json) · [输入](../experiments/runs/20261230T024742Z-383dfccf9bf0/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T024742Z-383dfccf9bf0/start.json) · [原始流](../experiments/runs/20261230T024742Z-383dfccf9bf0/streams/) · [输出](../experiments/runs/20261230T024742Z-383dfccf9bf0/outputs/) · 排除 · [批注](../experiments/runs/20261230T024742Z-383dfccf9bf0/notes/20261230T025925Z-52996999cf61.json)
+
+上级 `20261230T024548Z-5d588cad1295`。登记源码 `ffe18b80194e9526d828cc09e469360c7ed3ca74`，仓库入口 [dev_official.py](../dev_official.py)。
+
+D64。四格COCO含crowd AP逐图共用5000次重抽，按阈值处理忽略项；相同检测副本并列。
+
+**判据**　单次全权重需复核到1e-6点，跨零未决。与原覆盖同向才支持覆盖机制，不能按三次重抽选区间。
+
+**记录**　首臂完成COCO评估后，重抽索引字典引用未定义变量i，未得到交互。首试排除，N31R改用原图ID。
+
+## N33　F15A F15B
+
+[20261230T024753Z-32eee9fe682e](../experiments/runs/20261230T024753Z-32eee9fe682e/) · [completed](../experiments/runs/20261230T024753Z-32eee9fe682e/end.json) · [计划](../experiments/runs/20261230T024753Z-32eee9fe682e/plan.json) · [输入](../experiments/runs/20261230T024753Z-32eee9fe682e/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T024753Z-32eee9fe682e/start.json) · [原始流](../experiments/runs/20261230T024753Z-32eee9fe682e/streams/) · [输出](../experiments/runs/20261230T024753Z-32eee9fe682e/outputs/) · [汇总](../experiments/runs/20261230T024753Z-32eee9fe682e/outputs/summary.json) · [批注](../experiments/runs/20261230T024753Z-32eee9fe682e/notes/20261230T025925Z-04d078b01fb9.json)
+
+上级 `20261230T024548Z-5d588cad1295`。登记源码 `0411be048c8240d854fe86fa2b4e204c34845dd4`，仓库入口 [dev_official.py](../dev_official.py)。
+
+P128 D256。冻结原P128误报阈值，在D256按原标签逻辑排除crowd，按0–3、4–9、10+双向标准化并独立按图重抽2000次。
+
+**判据**　两个标准化差区间全正支持组内尾部；均比原始差收缩过半且同方向支持构成。开发域不能外推留出。
+
+**记录**　冻结0.937510848门槛。P128误报64，D256误报179。每图差0.199，两种标准化后0.158与0.178，区间−0.013至0.344和−0.007至0.361。既未缩半也未双过零，不能推至留出集。
+
+## N32　Q14A Q14B
+
+[20261230T024804Z-b1268ceb857b](../experiments/runs/20261230T024804Z-b1268ceb857b/) · [interrupted](../experiments/runs/20261230T024804Z-b1268ceb857b/end.json) · [计划](../experiments/runs/20261230T024804Z-b1268ceb857b/plan.json) · [输入](../experiments/runs/20261230T024804Z-b1268ceb857b/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T024804Z-b1268ceb857b/start.json) · [原始流](../experiments/runs/20261230T024804Z-b1268ceb857b/streams/) · [输出](../experiments/runs/20261230T024804Z-b1268ceb857b/outputs/) · 排除 · [批注](../experiments/runs/20261230T024804Z-b1268ceb857b/notes/20261230T025926Z-d546949a9a94.json)
+
+上级 `20261229T232835Z-19c96a3878cf`。登记源码 `910327c04140f5e3c64b2d20be43004f2f1bb7d6`，仓库入口 [dev_official.py](../dev_official.py)。
+
+D32。在原分辨率和同一网格上，用规范化零遮窗外。预选完全包含普通目标最多的5/9角窗，仅计内部目标两档同类覆盖。
+
+**判据**　两个重抽区间全正支持独立收益，均负削弱。特权选择只是上界探针，不能复现真实窗口。
+
+**记录**　单线程整图及遮窗逐图复算，触发180秒上限，信号14。未算完整终点，保留部分输出。关联重试N32R改用已核验整图预测并复查前两图。
+
+## N31R　F20A F20B F21A F21B
+
+[20261230T025117Z-e9d402a047b3](../experiments/runs/20261230T025117Z-e9d402a047b3/) · [completed](../experiments/runs/20261230T025117Z-e9d402a047b3/end.json) · [计划](../experiments/runs/20261230T025117Z-e9d402a047b3/plan.json) · [输入](../experiments/runs/20261230T025117Z-e9d402a047b3/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T025117Z-e9d402a047b3/start.json) · [原始流](../experiments/runs/20261230T025117Z-e9d402a047b3/streams/) · [输出](../experiments/runs/20261230T025117Z-e9d402a047b3/outputs/) · [汇总](../experiments/runs/20261230T025117Z-e9d402a047b3/outputs/summary.json) · [批注](../experiments/runs/20261230T025117Z-e9d402a047b3/notes/20261230T025926Z-7b51c7598b46.json)
+
+上级 `20261230T024742Z-383dfccf9bf0`。登记源码 `f2b4611789dcc2fe9fcc5fbab8c5a9e878506beb`，仓库入口 [dev_official.py](../dev_official.py)。
+
+D64。四格COCO含crowd AP逐图共用5000次重抽，按阈值处理忽略项；相同检测副本并列。
+
+**判据**　单次全权重需复核到1e-6点，跨零未决。与原覆盖同向才支持覆盖机制，不能按三次重抽选区间。
+
+**记录**　含crowd四格AP按分数固定、调配及去重固定、调配顺序为51.146、50.351、51.227、52.262。交互+1.830，5000次按图重抽区间−0.035至3.571，143次非正。分数调配AP50只降0.014，AP75降1.137。不能认为交互稳定。
+
+## N32R　Q14A Q14B
+
+[20261230T025146Z-33c1d0f61bbb](../experiments/runs/20261230T025146Z-33c1d0f61bbb/) · [completed](../experiments/runs/20261230T025146Z-33c1d0f61bbb/end.json) · [计划](../experiments/runs/20261230T025146Z-33c1d0f61bbb/plan.json) · [输入](../experiments/runs/20261230T025146Z-33c1d0f61bbb/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T025146Z-33c1d0f61bbb/start.json) · [原始流](../experiments/runs/20261230T025146Z-33c1d0f61bbb/streams/) · [输出](../experiments/runs/20261230T025146Z-33c1d0f61bbb/outputs/) · [汇总](../experiments/runs/20261230T025146Z-33c1d0f61bbb/outputs/summary.json) · [批注](../experiments/runs/20261230T025146Z-33c1d0f61bbb/notes/20261230T025927Z-dd5c377194ec.json)
+
+上级 `20261230T024804Z-b1268ceb857b`。登记源码 `730c8c9fe50c7352d95983d1a4b1eae6d0e122fd`，仓库入口 [dev_official.py](../dev_official.py)。
+
+D32。在原分辨率和同一网格上，用规范化零遮窗外。预选完全包含普通目标最多的5/9角窗，仅计内部目标两档同类覆盖。
+
+**判据**　两个重抽区间全正支持独立收益，均负削弱。特权选择只是上界探针，不能复现真实窗口。
+
+**记录**　D32原像素角窗内90个目标，遮窗外前后同类命中70→53、严格39→16。图重抽净差−36至−3与−40至−9。遮挡造成边界伪影，不能等同真实裁窗或推断尺度主因。
+
+## N23k142　F43A F43B
+
+[20261230T025353Z-6ecdc7d847e7](../experiments/runs/20261230T025353Z-6ecdc7d847e7/) · [completed](../experiments/runs/20261230T025353Z-6ecdc7d847e7/end.json) · [计划](../experiments/runs/20261230T025353Z-6ecdc7d847e7/plan.json) · [输入](../experiments/runs/20261230T025353Z-6ecdc7d847e7/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T025353Z-6ecdc7d847e7/start.json) · [原始流](../experiments/runs/20261230T025353Z-6ecdc7d847e7/streams/) · [输出](../experiments/runs/20261230T025353Z-6ecdc7d847e7/outputs/) · [汇总](../experiments/runs/20261230T025353Z-6ecdc7d847e7/outputs/summary.json) · [批注](../experiments/runs/20261230T025353Z-6ecdc7d847e7/notes/20261230T025927Z-214ef74e4cd8.json)
+
+上级 `20261230T024213Z-de1daf4d6a9b`。登记源码 `681ab439dede38eb0678d493cd35539c80fedca3`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。原320动态重配，固定每图删除数换随机种子。soft不删框，对同图正项按存留比例降权，保留原分母。
+
+**判据**　基准误差<.001点。三名单出现符号反转只支持名单敏感，平均AP大于0.5或小目标大于1才算实用。
+
+**记录**　原k1基线复现，AP 42.25473，AP小9.79571，613个命中。88为名义对照数，实际未删。
+
+## N24orig　F35A F35B
+
+[20261230T025414Z-3380cc957df0](../experiments/runs/20261230T025414Z-3380cc957df0/) · [completed](../experiments/runs/20261230T025414Z-3380cc957df0/end.json) · [计划](../experiments/runs/20261230T025414Z-3380cc957df0/plan.json) · [输入](../experiments/runs/20261230T025414Z-3380cc957df0/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T025414Z-3380cc957df0/start.json) · [原始流](../experiments/runs/20261230T025414Z-3380cc957df0/streams/) · [输出](../experiments/runs/20261230T025414Z-3380cc957df0/outputs/) · [汇总](../experiments/runs/20261230T025414Z-3380cc957df0/outputs/summary.json) · [批注](../experiments/runs/20261230T025414Z-3380cc957df0/notes/20261230T025928Z-4c403815ecdf.json)
+
+上级 `20261230T024213Z-de1daf4d6a9b`。登记源码 `066a2a5a1bcc43090e172044c1d8a28bdaafac96`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。原320，动态指派后拒绝IoU<.3，base保留，orig原改背景，ignore与background均锁原分母，denom仅在忽略时重算分母。
+
+**判据**　原改背景端点误差<.001点。锁分母忽略与背景AP小差小于0.05且两者均降超0.05支持移除。忽略高出0.05支持额外压制。
+
+**记录**　原拒配131个，AP 42.48327，AP小9.73283，命中612，原端点复核通过，需结合固定分母分解。
+
+## N21　F37A
+
+[20261230T025436Z-7045d3217fc0](../experiments/runs/20261230T025436Z-7045d3217fc0/) · [completed](../experiments/runs/20261230T025436Z-7045d3217fc0/end.json) · [计划](../experiments/runs/20261230T025436Z-7045d3217fc0/plan.json) · [输入](../experiments/runs/20261230T025436Z-7045d3217fc0/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T025436Z-7045d3217fc0/start.json) · [原始流](../experiments/runs/20261230T025436Z-7045d3217fc0/streams/) · [输出](../experiments/runs/20261230T025436Z-7045d3217fc0/outputs/) · [汇总](../experiments/runs/20261230T025436Z-7045d3217fc0/outputs/summary.json) · [批注](../experiments/runs/20261230T025436Z-7045d3217fc0/notes/20261230T025928Z-23584daa8d8b.json)
+
+上级 `20261230T024213Z-de1daf4d6a9b`。登记源码 `59f84bb4d333483e0a5f4e09911421d4be531d2e`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。320整分类头梯度，T128排除前32图，最接近平局改配按每项差≤.13517，P128独立梯度。
+
+**判据**　至少20个有效批次，重抽余弦差全正支持，全负削弱。不同于原800。
+
+**记录**　320整分类头排除前32图，20批有改配。相对探针的余弦差均值−0.00830，重抽区间−0.0283至0.0083。与原800不同，不能确认改善。
+
+## N22　F46B Q27A
+
+[20261230T025453Z-0832a7474fac](../experiments/runs/20261230T025453Z-0832a7474fac/) · [completed](../experiments/runs/20261230T025453Z-0832a7474fac/end.json) · [计划](../experiments/runs/20261230T025453Z-0832a7474fac/plan.json) · [输入](../experiments/runs/20261230T025453Z-0832a7474fac/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T025453Z-0832a7474fac/start.json) · [原始流](../experiments/runs/20261230T025453Z-0832a7474fac/streams/) · [输出](../experiments/runs/20261230T025453Z-0832a7474fac/outputs/) · [汇总](../experiments/runs/20261230T025453Z-0832a7474fac/outputs/summary.json) · [批注](../experiments/runs/20261230T025453Z-0832a7474fac/notes/20261230T025928Z-3d565f348256.json)
+
+上级 `20261230T024213Z-de1daf4d6a9b`。登记源码 `813be90ae2a16e0a5e79d0f468e343ded70ffeef`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。重建优选和三套等额随机的实际第三层指派，逐批同一步长.003测L1独立和共享方向。
+
+**判据**　须逐步核验末层指派及478项。独立差全负且共享差跨零支持单步抵消，均负削弱完全抵消。
+
+**记录**　锁原四条轨迹逐步末层指派，每臂478项。优选减三套等额随机的每批L1变化，独立区间−0.00402至−0.00265，共享−0.00134至−0.00020。存在衰减，但未完全抵消。单步、批内合方向，不能推出多步AP。
+
+## N23ignore137　F43A F43B
+
+[20261230T025513Z-01a0774ccd81](../experiments/runs/20261230T025513Z-01a0774ccd81/) · [completed](../experiments/runs/20261230T025513Z-01a0774ccd81/end.json) · [计划](../experiments/runs/20261230T025513Z-01a0774ccd81/plan.json) · [输入](../experiments/runs/20261230T025513Z-01a0774ccd81/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T025513Z-01a0774ccd81/start.json) · [原始流](../experiments/runs/20261230T025513Z-01a0774ccd81/streams/) · [输出](../experiments/runs/20261230T025513Z-01a0774ccd81/outputs/) · [汇总](../experiments/runs/20261230T025513Z-01a0774ccd81/outputs/summary.json) · [批注](../experiments/runs/20261230T025513Z-01a0774ccd81/notes/20261230T025929Z-4f5623e75764.json)
+
+上级 `20261230T024213Z-de1daf4d6a9b`。登记源码 `d706e6ffa34708f2cfda6f8880d6cdfa581d980c`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。原320动态重配，固定每图删除数换随机种子。soft不删框，对同图正项按存留比例降权，保留原分母。
+
+**判据**　基准误差<.001点。三名单出现符号反转只支持名单敏感，平均AP大于0.5或小目标大于1才算实用。
+
+**记录**　原320忽略，137名单隐88，AP 42.37142，AP小9.71605。比基准略升，未达实用线。
+
+## N23missing137　F43A F43B
+
+[20261230T025535Z-48a32585e76d](../experiments/runs/20261230T025535Z-48a32585e76d/) · [completed](../experiments/runs/20261230T025535Z-48a32585e76d/end.json) · [计划](../experiments/runs/20261230T025535Z-48a32585e76d/plan.json) · [输入](../experiments/runs/20261230T025535Z-48a32585e76d/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T025535Z-48a32585e76d/start.json) · [原始流](../experiments/runs/20261230T025535Z-48a32585e76d/streams/) · [输出](../experiments/runs/20261230T025535Z-48a32585e76d/outputs/) · [汇总](../experiments/runs/20261230T025535Z-48a32585e76d/outputs/summary.json) · [批注](../experiments/runs/20261230T025535Z-48a32585e76d/notes/20261230T025929Z-44b14a7c3d82.json)
+
+上级 `20261230T024213Z-de1daf4d6a9b`。登记源码 `831d5af3ec627c108a3af4219143cb1fdaf25a30`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。原320动态重配，固定每图删除数换随机种子。soft不删框，对同图正项按存留比例降权，保留原分母。
+
+**判据**　基准误差<.001点。三名单出现符号反转只支持名单敏感，平均AP大于0.5或小目标大于1才算实用。
+
+**记录**　原320背景，137名单隐88，AP 42.37268，AP小9.71599。同名单两处理AP差约0.0013。
+
+## N23ignore2027　F43A F43B
+
+[20261230T025554Z-6896461a9e57](../experiments/runs/20261230T025554Z-6896461a9e57/) · [completed](../experiments/runs/20261230T025554Z-6896461a9e57/end.json) · [计划](../experiments/runs/20261230T025554Z-6896461a9e57/plan.json) · [输入](../experiments/runs/20261230T025554Z-6896461a9e57/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T025554Z-6896461a9e57/start.json) · [原始流](../experiments/runs/20261230T025554Z-6896461a9e57/streams/) · [输出](../experiments/runs/20261230T025554Z-6896461a9e57/outputs/) · [汇总](../experiments/runs/20261230T025554Z-6896461a9e57/outputs/summary.json) · [批注](../experiments/runs/20261230T025554Z-6896461a9e57/notes/20261230T025930Z-815ce788642e.json)
+
+上级 `20261230T024213Z-de1daf4d6a9b`。登记源码 `7f67c8a0c0ca05345f724125c30170f6082f5790`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。原320动态重配，固定每图删除数换随机种子。soft不删框，对同图正项按存留比例降权，保留原分母。
+
+**判据**　基准误差<.001点。三名单出现符号反转只支持名单敏感，平均AP大于0.5或小目标大于1才算实用。
+
+**记录**　原320忽略，2027名单隐88，AP 42.34006，AP小9.63753。未复现800固定指派的变号。
+
+## N23missing2027　F43A F43B
+
+[20261230T025613Z-e6697d0781b4](../experiments/runs/20261230T025613Z-e6697d0781b4/) · [completed](../experiments/runs/20261230T025613Z-e6697d0781b4/end.json) · [计划](../experiments/runs/20261230T025613Z-e6697d0781b4/plan.json) · [输入](../experiments/runs/20261230T025613Z-e6697d0781b4/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T025613Z-e6697d0781b4/start.json) · [原始流](../experiments/runs/20261230T025613Z-e6697d0781b4/streams/) · [输出](../experiments/runs/20261230T025613Z-e6697d0781b4/outputs/) · [汇总](../experiments/runs/20261230T025613Z-e6697d0781b4/outputs/summary.json) · [批注](../experiments/runs/20261230T025613Z-e6697d0781b4/notes/20261230T025930Z-72343f2dcd7f.json)
+
+上级 `20261230T024213Z-de1daf4d6a9b`。登记源码 `232a354e9910db16b80d47e5d3c664552aec6be9`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。原320动态重配，固定每图删除数换随机种子。soft不删框，对同图正项按存留比例降权，保留原分母。
+
+**判据**　基准误差<.001点。三名单出现符号反转只支持名单敏感，平均AP大于0.5或小目标大于1才算实用。
+
+**记录**　原320背景，2027名单隐88，AP 42.34112，AP小9.63713。三份名单相对基准均正，幅度小。
+
+## N23soft42　F43A F43B
+
+[20261230T025632Z-bff906b562ab](../experiments/runs/20261230T025632Z-bff906b562ab/) · [completed](../experiments/runs/20261230T025632Z-bff906b562ab/end.json) · [计划](../experiments/runs/20261230T025632Z-bff906b562ab/plan.json) · [输入](../experiments/runs/20261230T025632Z-bff906b562ab/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T025632Z-bff906b562ab/start.json) · [原始流](../experiments/runs/20261230T025632Z-bff906b562ab/streams/) · [输出](../experiments/runs/20261230T025632Z-bff906b562ab/outputs/) · [汇总](../experiments/runs/20261230T025632Z-bff906b562ab/outputs/summary.json) · [批注](../experiments/runs/20261230T025632Z-bff906b562ab/notes/20261230T025930Z-3e9e6315c017.json)
+
+上级 `20261230T024213Z-de1daf4d6a9b`。登记源码 `c7214931ce88db3ba69173dd686ee6b41368e81d`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。原320动态重配，固定每图删除数换随机种子。soft不删框，对同图正项按存留比例降权，保留原分母。
+
+**判据**　基准误差<.001点。三名单出现符号反转只支持名单敏感，平均AP大于0.5或小目标大于1才算实用。
+
+**记录**　原320不删标注，均摊88项正质量降权。AP 42.35156，较基准+0.09683点。AP小9.67307，低于基准。支持轻微总体方向，不代表可部署收益。
+
+## N24base　F35A F35B
+
+[20261230T025652Z-c15ac490d458](../experiments/runs/20261230T025652Z-c15ac490d458/) · [completed](../experiments/runs/20261230T025652Z-c15ac490d458/end.json) · [计划](../experiments/runs/20261230T025652Z-c15ac490d458/plan.json) · [输入](../experiments/runs/20261230T025652Z-c15ac490d458/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T025652Z-c15ac490d458/start.json) · [原始流](../experiments/runs/20261230T025652Z-c15ac490d458/streams/) · [输出](../experiments/runs/20261230T025652Z-c15ac490d458/outputs/) · [汇总](../experiments/runs/20261230T025652Z-c15ac490d458/outputs/summary.json) · [批注](../experiments/runs/20261230T025652Z-c15ac490d458/notes/20261230T025930Z-81e2bc4d686f.json)
+
+上级 `20261230T024213Z-de1daf4d6a9b`。登记源码 `28f5b8a26372ce5422a87578bac42c654416fa76`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。原320，动态指派后拒绝IoU<.3，base保留，orig原改背景，ignore与background均锁原分母，denom仅在忽略时重算分母。
+
+**判据**　原改背景端点误差<.001点。锁分母忽略与背景AP小差小于0.05且两者均降超0.05支持移除。忽略高出0.05支持额外压制。
+
+**记录**　保留所有项，AP 42.25473，AP小9.79571，613个命中。与原始k1端点相同。
+
+## N24ignore　F35A F35B
+
+[20261230T025712Z-bdce3c7a4fcb](../experiments/runs/20261230T025712Z-bdce3c7a4fcb/) · [completed](../experiments/runs/20261230T025712Z-bdce3c7a4fcb/end.json) · [计划](../experiments/runs/20261230T025712Z-bdce3c7a4fcb/plan.json) · [输入](../experiments/runs/20261230T025712Z-bdce3c7a4fcb/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T025712Z-bdce3c7a4fcb/start.json) · [原始流](../experiments/runs/20261230T025712Z-bdce3c7a4fcb/streams/) · [输出](../experiments/runs/20261230T025712Z-bdce3c7a4fcb/outputs/) · [汇总](../experiments/runs/20261230T025712Z-bdce3c7a4fcb/outputs/summary.json) · [批注](../experiments/runs/20261230T025712Z-bdce3c7a4fcb/notes/20261230T025931Z-a5cadf0aadcc.json)
+
+上级 `20261230T024213Z-de1daf4d6a9b`。登记源码 `317355ef86e65a06f391beef96564beb0e8aae81`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。原320，动态指派后拒绝IoU<.3，base保留，orig原改背景，ignore与background均锁原分母，denom仅在忽略时重算分母。
+
+**判据**　原改背景端点误差<.001点。锁分母忽略与背景AP小差小于0.05且两者均降超0.05支持移除。忽略高出0.05支持额外压制。
+
+**记录**　固定原分母，只忽略，动态拒配132项。AP 42.25831，AP小9.71837，较保留小目标降0.07734点。
+
+## N24background　F35A F35B
+
+[20261230T025732Z-cbe228d4973f](../experiments/runs/20261230T025732Z-cbe228d4973f/) · [completed](../experiments/runs/20261230T025732Z-cbe228d4973f/end.json) · [计划](../experiments/runs/20261230T025732Z-cbe228d4973f/plan.json) · [输入](../experiments/runs/20261230T025732Z-cbe228d4973f/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T025732Z-cbe228d4973f/start.json) · [原始流](../experiments/runs/20261230T025732Z-cbe228d4973f/streams/) · [输出](../experiments/runs/20261230T025732Z-cbe228d4973f/outputs/) · [汇总](../experiments/runs/20261230T025732Z-cbe228d4973f/outputs/summary.json) · [批注](../experiments/runs/20261230T025732Z-cbe228d4973f/notes/20261230T025931Z-2d8eb03ce8a0.json)
+
+上级 `20261230T024213Z-de1daf4d6a9b`。登记源码 `99eb9accc4d2598fb2c844bf49f6f0fb3181aeac`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。原320，动态指派后拒绝IoU<.3，base保留，orig原改背景，ignore与background均锁原分母，denom仅在忽略时重算分母。
+
+**判据**　原改背景端点误差<.001点。锁分母忽略与背景AP小差小于0.05且两者均降超0.05支持移除。忽略高出0.05支持额外压制。
+
+**记录**　固定原分母，改背景，动态拒配132项。AP 42.25831，AP小9.71837。与忽略端点相同，不据此断言网络状态相同。
+
+## N24denom　F35A F35B
+
+[20261230T025750Z-36a3c21070fa](../experiments/runs/20261230T025750Z-36a3c21070fa/) · [completed](../experiments/runs/20261230T025750Z-36a3c21070fa/end.json) · [计划](../experiments/runs/20261230T025750Z-36a3c21070fa/plan.json) · [输入](../experiments/runs/20261230T025750Z-36a3c21070fa/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T025750Z-36a3c21070fa/start.json) · [原始流](../experiments/runs/20261230T025750Z-36a3c21070fa/streams/) · [输出](../experiments/runs/20261230T025750Z-36a3c21070fa/outputs/) · [汇总](../experiments/runs/20261230T025750Z-36a3c21070fa/outputs/summary.json) · [批注](../experiments/runs/20261230T025750Z-36a3c21070fa/notes/20261230T025932Z-012d49c2637f.json)
+
+上级 `20261230T024213Z-de1daf4d6a9b`。登记源码 `5dde9e22516c5f38e9346689476d7a77176476dc`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。原320，动态指派后拒绝IoU<.3，base保留，orig原改背景，ignore与background均锁原分母，denom仅在忽略时重算分母。
+
+**判据**　原改背景端点误差<.001点。锁分母忽略与背景AP小差小于0.05且两者均降超0.05支持移除。忽略高出0.05支持额外压制。
+
+**记录**　忽略并重算分母，拒配131项，AP 42.48327，AP小9.73283。与原改背景极接近，锁分母和改分母轨迹不能混为一臂。
+
+## N25adapt　F45A F45B
+
+[20261230T025810Z-7c0b1f6f298e](../experiments/runs/20261230T025810Z-7c0b1f6f298e/) · [completed](../experiments/runs/20261230T025810Z-7c0b1f6f298e/end.json) · [计划](../experiments/runs/20261230T025810Z-7c0b1f6f298e/plan.json) · [输入](../experiments/runs/20261230T025810Z-7c0b1f6f298e/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T025810Z-7c0b1f6f298e/start.json) · [原始流](../experiments/runs/20261230T025810Z-7c0b1f6f298e/streams/) · [输出](../experiments/runs/20261230T025810Z-7c0b1f6f298e/outputs/) · [汇总](../experiments/runs/20261230T025810Z-7c0b1f6f298e/outputs/summary.json) · [批注](../experiments/runs/20261230T025810Z-7c0b1f6f298e/notes/20261230T025933Z-9a5678974b15.json)
+
+上级 `20261230T024213Z-de1daf4d6a9b`。登记源码 `f42558b7fdeda399a570de666b0b2422ec8320d0`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。原320固定融合分支等输入范数5%，真C4、半序列错位、同C5。门控用局部或附加图均值输入，弱起点保留零初始化。无编码器用逐点或叠加均值岭映射。
+
+**判据**　严格AP和AP小均高于两对照才支持C4定位。局部门控图内标准差仍<.001而上下文>.005才支持输入不足。逐点适配使P32较裸接净增至少20个命中支持部分恢复。
+
+**记录**　用T128拟合逐点线性映射。P32裸接7个命中，适配后34个，AP 2.477。多27个通过预设线，远低于完整177，不能声称恢复了全部上下文。
+
+## N25adaptMean　F45A F45B
+
+[20261230T025837Z-f359d7773375](../experiments/runs/20261230T025837Z-f359d7773375/) · [completed](../experiments/runs/20261230T025837Z-f359d7773375/end.json) · [计划](../experiments/runs/20261230T025837Z-f359d7773375/plan.json) · [输入](../experiments/runs/20261230T025837Z-f359d7773375/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T025837Z-f359d7773375/start.json) · [原始流](../experiments/runs/20261230T025837Z-f359d7773375/streams/) · [输出](../experiments/runs/20261230T025837Z-f359d7773375/outputs/) · [汇总](../experiments/runs/20261230T025837Z-f359d7773375/outputs/summary.json) · [批注](../experiments/runs/20261230T025837Z-f359d7773375/notes/20261230T025933Z-e30967befe89.json)
+
+上级 `20261230T024213Z-de1daf4d6a9b`。登记源码 `f3e2bc19474828ebd3887b7614a04a2cd4fce01c`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。原320固定融合分支等输入范数5%，真C4、半序列错位、同C5。门控用局部或附加图均值输入，弱起点保留零初始化。无编码器用逐点或叠加均值岭映射。
+
+**判据**　严格AP和AP小均高于两对照才支持C4定位。局部门控图内标准差仍<.001而上下文>.005才支持输入不足。逐点适配使P32较裸接净增至少20个命中支持部分恢复。
+
+**记录**　T128线性适配加图均值，P32为40个命中，AP 2.536。略高于逐点34个，仍不能说明完整上下文可替代。
+
+## N26both　F47A F47B Q10A Q10B
+
+[20261230T025900Z-206a3bac8884](../experiments/runs/20261230T025900Z-206a3bac8884/) · [registration_error](../experiments/runs/20261230T025900Z-206a3bac8884/end.json) · [计划](../experiments/runs/20261230T025900Z-206a3bac8884/plan.json) · 未生成 · [启动与环境](../experiments/runs/20261230T025900Z-206a3bac8884/start.json) · 未生成 · 未生成 · 排除 · [批注](../experiments/runs/20261230T025900Z-206a3bac8884/notes/20261230T025934Z-e2d574227df5.json)
+
+上级 `20261230T024213Z-de1daf4d6a9b`。登记源码 `f520e4557494bab480c8406f39c0f0911d6a5a4d`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。原320两处辅助梯度求和作基准，单位置臂逐图将辅助梯度范数配到同状态双处。
+
+**判据**　双处原AP误差<.001。等范数单处若仍均落后双处0.1点以上削弱单纯规模解释，否则保持未决。
+
+**记录**　登记已推送到f924f0f，核对远端时HTTP 503。记录器在启动子进程前停止，无原始实验流、输入实测或结果。保留recorder-error，关联N26bothR。
+
+## N26bothR　F47A F47B Q10A Q10B
+
+[20261230T025937Z-67df96a2988e](../experiments/runs/20261230T025937Z-67df96a2988e/) · [completed](../experiments/runs/20261230T025937Z-67df96a2988e/end.json) · [计划](../experiments/runs/20261230T025937Z-67df96a2988e/plan.json) · [输入](../experiments/runs/20261230T025937Z-67df96a2988e/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T025937Z-67df96a2988e/start.json) · [原始流](../experiments/runs/20261230T025937Z-67df96a2988e/streams/) · [输出](../experiments/runs/20261230T025937Z-67df96a2988e/outputs/) · [汇总](../experiments/runs/20261230T025937Z-67df96a2988e/outputs/summary.json) · [批注](../experiments/runs/20261230T025937Z-67df96a2988e/notes/20261230T071857Z-8bb599b98f5b.json)
+
+上级 `20261230T025900Z-206a3bac8884`。登记源码 `cf5c34f9b80a071f2263b08b751f6ac583505c07`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。原320两处辅助梯度求和作基准，单位置臂逐图将辅助梯度范数配到同状态双处。
+
+**判据**　双处原AP误差<.001。等范数单处若仍均落后双处0.1点以上削弱单纯规模解释，否则保持未决。
+
+**记录**　双处基准重试，AP 42.38313，AP小9.70952，命中613，复现原端点。逐图辅助范数作为同状态单臂参照。
+
+## N26neck　F47A F47B Q10A Q10B
+
+[20261230T030125Z-e6791caad89b](../experiments/runs/20261230T030125Z-e6791caad89b/) · [completed](../experiments/runs/20261230T030125Z-e6791caad89b/end.json) · [计划](../experiments/runs/20261230T030125Z-e6791caad89b/plan.json) · [输入](../experiments/runs/20261230T030125Z-e6791caad89b/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T030125Z-e6791caad89b/start.json) · [原始流](../experiments/runs/20261230T030125Z-e6791caad89b/streams/) · [输出](../experiments/runs/20261230T030125Z-e6791caad89b/outputs/) · [汇总](../experiments/runs/20261230T030125Z-e6791caad89b/outputs/summary.json) · [批注](../experiments/runs/20261230T030125Z-e6791caad89b/notes/20261230T071857Z-42c81dc9b1fc.json)
+
+上级 `20261230T024213Z-de1daf4d6a9b`。登记源码 `4a427bc2a350203efcb0b817eb968a94e1348c15`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。原320两处辅助梯度求和作基准，单位置臂逐图将辅助梯度范数配到同状态双处。
+
+**判据**　双处原AP误差<.001。等范数单处若仍均落后双处0.1点以上削弱单纯规模解释，否则保持未决。
+
+**记录**　仅颈部辅助范数配到本状态双处，AP 42.23571，AP小9.75395，总体低0.14742点。仍需另一单臂。
+
+## N26encoder　F47A F47B Q10A Q10B
+
+[20261230T030251Z-44ae09cd7d8b](../experiments/runs/20261230T030251Z-44ae09cd7d8b/) · [completed](../experiments/runs/20261230T030251Z-44ae09cd7d8b/end.json) · [计划](../experiments/runs/20261230T030251Z-44ae09cd7d8b/plan.json) · [输入](../experiments/runs/20261230T030251Z-44ae09cd7d8b/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T030251Z-44ae09cd7d8b/start.json) · [原始流](../experiments/runs/20261230T030251Z-44ae09cd7d8b/streams/) · [输出](../experiments/runs/20261230T030251Z-44ae09cd7d8b/outputs/) · [汇总](../experiments/runs/20261230T030251Z-44ae09cd7d8b/outputs/summary.json) · [批注](../experiments/runs/20261230T030251Z-44ae09cd7d8b/notes/20261230T071857Z-ffb63cc2538e.json)
+
+上级 `20261230T024213Z-de1daf4d6a9b`。登记源码 `9aec90bff5244afb0bf1e3428ae089083e33fc8c`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。原320两处辅助梯度求和作基准，单位置臂逐图将辅助梯度范数配到同状态双处。
+
+**判据**　双处原AP误差<.001。等范数单处若仍均落后双处0.1点以上削弱单纯规模解释，否则保持未决。
+
+**记录**　仅编码器辅助范数配到本状态双处，AP 42.25906，AP小9.69508，比双处低0.12407点。两单臂均落后超过0.1点，削弱只看辅助范数的解释。仅单种子，未配平最终合梯度或跨种子方差。
+
+## N25aligned　F31A
+
+[20261230T030438Z-a6000cc2a0f5](../experiments/runs/20261230T030438Z-a6000cc2a0f5/) · [completed](../experiments/runs/20261230T030438Z-a6000cc2a0f5/end.json) · [计划](../experiments/runs/20261230T030438Z-a6000cc2a0f5/plan.json) · [输入](../experiments/runs/20261230T030438Z-a6000cc2a0f5/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T030438Z-a6000cc2a0f5/start.json) · [原始流](../experiments/runs/20261230T030438Z-a6000cc2a0f5/streams/) · [输出](../experiments/runs/20261230T030438Z-a6000cc2a0f5/outputs/) · [汇总](../experiments/runs/20261230T030438Z-a6000cc2a0f5/outputs/summary.json) · [批注](../experiments/runs/20261230T030438Z-a6000cc2a0f5/notes/20261230T071858Z-69b29a22392d.json)
+
+上级 `20261230T024213Z-de1daf4d6a9b`。登记源码 `6cb8bc59b6d56bec7f07007355e2e559ca7ff316`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。原320固定融合分支等输入范数5%，真C4、半序列错位、同C5。门控用局部或附加图均值输入，弱起点保留零初始化。无编码器用逐点或叠加均值岭映射。
+
+**判据**　严格AP和AP小均高于两对照才支持C4定位。局部门控图内标准差仍<.001而上下文>.005才支持输入不足。逐点适配使P32较裸接净增至少20个命中支持部分恢复。
+
+**记录**　原320等5%增量，真C4对齐支路AP 42.47077，AP75 45.63574，AP小9.51183。需同时与错位C4及等宽C5比较。
+
+## N25shift　F31A
+
+[20261230T030613Z-eaa4e8231d1f](../experiments/runs/20261230T030613Z-eaa4e8231d1f/) · [completed](../experiments/runs/20261230T030613Z-eaa4e8231d1f/end.json) · [计划](../experiments/runs/20261230T030613Z-eaa4e8231d1f/plan.json) · [输入](../experiments/runs/20261230T030613Z-eaa4e8231d1f/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T030613Z-eaa4e8231d1f/start.json) · [原始流](../experiments/runs/20261230T030613Z-eaa4e8231d1f/streams/) · [输出](../experiments/runs/20261230T030613Z-eaa4e8231d1f/outputs/) · [汇总](../experiments/runs/20261230T030613Z-eaa4e8231d1f/outputs/summary.json) · [批注](../experiments/runs/20261230T030613Z-eaa4e8231d1f/notes/20261230T071858Z-883947342829.json)
+
+上级 `20261230T024213Z-de1daf4d6a9b`。登记源码 `cb7cc7b305af59c3760f90db6fe65f977e6eb309`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。原320固定融合分支等输入范数5%，真C4、半序列错位、同C5。门控用局部或附加图均值输入，弱起点保留零初始化。无编码器用逐点或叠加均值岭映射。
+
+**判据**　严格AP和AP小均高于两对照才支持C4定位。局部门控图内标准差仍<.001而上下文>.005才支持输入不足。逐点适配使P32较裸接净增至少20个命中支持部分恢复。
+
+**记录**　半序列循环错位，AP 42.28077，AP75 45.11958，AP小9.48312。与对齐的AP小只差0.029点。
+
+## N25same　F31A
+
+[20261230T030736Z-6d0b575ab687](../experiments/runs/20261230T030736Z-6d0b575ab687/) · [completed](../experiments/runs/20261230T030736Z-6d0b575ab687/end.json) · [计划](../experiments/runs/20261230T030736Z-6d0b575ab687/plan.json) · [输入](../experiments/runs/20261230T030736Z-6d0b575ab687/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T030736Z-6d0b575ab687/start.json) · [原始流](../experiments/runs/20261230T030736Z-6d0b575ab687/streams/) · [输出](../experiments/runs/20261230T030736Z-6d0b575ab687/outputs/) · [汇总](../experiments/runs/20261230T030736Z-6d0b575ab687/outputs/summary.json) · [批注](../experiments/runs/20261230T030736Z-6d0b575ab687/notes/20261230T071858Z-794d9f3ec942.json)
+
+上级 `20261230T024213Z-de1daf4d6a9b`。登记源码 `01c775fb7d40e4f906640f43f0bacc3b06f286b5`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。原320固定融合分支等输入范数5%，真C4、半序列错位、同C5。门控用局部或附加图均值输入，弱起点保留零初始化。无编码器用逐点或叠加均值岭映射。
+
+**判据**　严格AP和AP小均高于两对照才支持C4定位。局部门控图内标准差仍<.001而上下文>.005才支持输入不足。逐点适配使P32较裸接净增至少20个命中支持部分恢复。
+
+**记录**　等宽C5支路AP 42.39411，AP75 45.59055，AP小9.74877。真C4的AP75高0.045点，AP小反低0.237点，未同时胜两对照。
+
+## N25local　F32B
+
+[20261230T030852Z-ff5ae532bd43](../experiments/runs/20261230T030852Z-ff5ae532bd43/) · [completed](../experiments/runs/20261230T030852Z-ff5ae532bd43/end.json) · [计划](../experiments/runs/20261230T030852Z-ff5ae532bd43/plan.json) · [输入](../experiments/runs/20261230T030852Z-ff5ae532bd43/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T030852Z-ff5ae532bd43/start.json) · [原始流](../experiments/runs/20261230T030852Z-ff5ae532bd43/streams/) · [输出](../experiments/runs/20261230T030852Z-ff5ae532bd43/outputs/) · [汇总](../experiments/runs/20261230T030852Z-ff5ae532bd43/outputs/summary.json) · [批注](../experiments/runs/20261230T030852Z-ff5ae532bd43/notes/20261230T071858Z-0f8ea5582908.json)
+
+上级 `20261230T024213Z-de1daf4d6a9b`。登记源码 `50b28f3bfee0554335bdeddbfe749c38aa093246`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。原320固定融合分支等输入范数5%，真C4、半序列错位、同C5。门控用局部或附加图均值输入，弱起点保留零初始化。无编码器用逐点或叠加均值岭映射。
+
+**判据**　严格AP和AP小均高于两对照才支持C4定位。局部门控图内标准差仍<.001而上下文>.005才支持输入不足。逐点适配使P32较裸接净增至少20个命中支持部分恢复。
+
+**记录**　5%增量与局部双范数门控，图内标准差均值0.000996，AP 42.45573，AP小9.51185。门控接近常数。
+
+## N25context　F32B
+
+[20261230T031024Z-c88c5bb6828d](../experiments/runs/20261230T031024Z-c88c5bb6828d/) · [completed](../experiments/runs/20261230T031024Z-c88c5bb6828d/end.json) · [计划](../experiments/runs/20261230T031024Z-c88c5bb6828d/plan.json) · [输入](../experiments/runs/20261230T031024Z-c88c5bb6828d/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T031024Z-c88c5bb6828d/start.json) · [原始流](../experiments/runs/20261230T031024Z-c88c5bb6828d/streams/) · [输出](../experiments/runs/20261230T031024Z-c88c5bb6828d/outputs/) · [汇总](../experiments/runs/20261230T031024Z-c88c5bb6828d/outputs/summary.json) · [批注](../experiments/runs/20261230T031024Z-c88c5bb6828d/notes/20261230T071859Z-7a89abef67b4.json)
+
+上级 `20261230T024213Z-de1daf4d6a9b`。登记源码 `faa102fe0ab2f8586b86d14fe5c93c8d2ad49117`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。原320固定融合分支等输入范数5%，真C4、半序列错位、同C5。门控用局部或附加图均值输入，弱起点保留零初始化。无编码器用逐点或叠加均值岭映射。
+
+**判据**　严格AP和AP小均高于两对照才支持C4定位。局部门控图内标准差仍<.001而上下文>.005才支持输入不足。逐点适配使P32较裸接净增至少20个命中支持部分恢复。
+
+**记录**　同幅引入图均值，标准差0.001044，未达0.005，AP与局部门控同为42.45573。不能证明仅增加此类上下文即可解决。
+
+## N25weakContext　F32B
+
+[20261230T031150Z-c26a301c81a9](../experiments/runs/20261230T031150Z-c26a301c81a9/) · [completed](../experiments/runs/20261230T031150Z-c26a301c81a9/end.json) · [计划](../experiments/runs/20261230T031150Z-c26a301c81a9/plan.json) · [输入](../experiments/runs/20261230T031150Z-c26a301c81a9/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T031150Z-c26a301c81a9/start.json) · [原始流](../experiments/runs/20261230T031150Z-c26a301c81a9/streams/) · [输出](../experiments/runs/20261230T031150Z-c26a301c81a9/outputs/) · [汇总](../experiments/runs/20261230T031150Z-c26a301c81a9/outputs/summary.json) · [批注](../experiments/runs/20261230T031150Z-c26a301c81a9/notes/20261230T071859Z-a5d0b6092e26.json)
+
+上级 `20261230T024213Z-de1daf4d6a9b`。登记源码 `e978525fadb16d47a032b99d2303f12fd6f87839`，仓库入口 [dev_arms.py](../dev_arms.py)。
+
+T128 / P128。原320固定融合分支等输入范数5%，真C4、半序列错位、同C5。门控用局部或附加图均值输入，弱起点保留零初始化。无编码器用逐点或叠加均值岭映射。
+
+**判据**　严格AP和AP小均高于两对照才支持C4定位。局部门控图内标准差仍<.001而上下文>.005才支持输入不足。逐点适配使P32较裸接净增至少20个命中支持部分恢复。
+
+**记录**　上下文门控零增量起点，标准差0.000440，AP 42.35617，AP小9.84863。起点与约束同步改变，不作独立因果归因。
+
+## N34　F35A F35B
+
+[20261230T031327Z-0c6322d8db31](../experiments/runs/20261230T031327Z-0c6322d8db31/) · [completed](../experiments/runs/20261230T031327Z-0c6322d8db31/end.json) · [计划](../experiments/runs/20261230T031327Z-0c6322d8db31/plan.json) · [输入](../experiments/runs/20261230T031327Z-0c6322d8db31/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T031327Z-0c6322d8db31/start.json) · [原始流](../experiments/runs/20261230T031327Z-0c6322d8db31/streams/) · [输出](../experiments/runs/20261230T031327Z-0c6322d8db31/outputs/) · [汇总](../experiments/runs/20261230T031327Z-0c6322d8db31/outputs/summary.json) · [批注](../experiments/runs/20261230T031327Z-0c6322d8db31/notes/20261230T071859Z-508bfae12bad.json)
+
+上级 `20261230T025652Z-c15ac490d458`。登记源码 `e347ba51896eaa909e5910fc804cf68f671e883d`，仓库入口 [dev_sensitivity.py](../dev_sensitivity.py)。
+
+P128。核查锁分母两臂真实梯度与预测差，逐图删除复算五臂AP小。
+
+**判据**　若两臂梯度完全相同则不归因。若逐图删除反号，原方向只作点估计。
+
+**记录**　原320锁分母两臂最大梯度差0.00916，12799个分数、1个类别及12796个框变动。128次配对删图AP小差仍全为0，各自比保留低0.022至0.099点。不能从AP相同推出干预无差异。
+
+## N35　F43A F43B
+
+[20261230T031350Z-0857abc49664](../experiments/runs/20261230T031350Z-0857abc49664/) · [incomplete](../experiments/runs/20261230T031350Z-0857abc49664/end.json) · [计划](../experiments/runs/20261230T031350Z-0857abc49664/plan.json) · [输入](../experiments/runs/20261230T031350Z-0857abc49664/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T031350Z-0857abc49664/start.json) · [原始流](../experiments/runs/20261230T031350Z-0857abc49664/streams/) · [输出](../experiments/runs/20261230T031350Z-0857abc49664/outputs/) · 排除 · [批注](../experiments/runs/20261230T031350Z-0857abc49664/notes/20261230T071859Z-9c691fb62ef2.json)
+
+上级 `20261230T025353Z-6ecdc7d847e7`。登记源码 `b1f217a6284f2c7060c0b9e6cd166974e2300510`，仓库入口 [dev_sensitivity.py](../dev_sensitivity.py)。
+
+P128。同时剔除同一探针图，比较原320三名单与均摊减权相对基准的AP差。
+
+**判据**　128次差均正只支持抗单图删除。存在变号则局部判断保留单图敏感边界，不以128次为独立种子。
+
+**记录**　中断后原件恢复。八组事件和汇总存在，原退出码、结束事件和运行后清单缺失，按不完整排除。N36只核验已存数组和指纹。
+
+## N36　F43A F43B
+
+[20261230T071842Z-3739a583b279](../experiments/runs/20261230T071842Z-3739a583b279/) · [completed](../experiments/runs/20261230T071842Z-3739a583b279/end.json) · [计划](../experiments/runs/20261230T071842Z-3739a583b279/plan.json) · [输入](../experiments/runs/20261230T071842Z-3739a583b279/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T071842Z-3739a583b279/start.json) · [原始流](../experiments/runs/20261230T071842Z-3739a583b279/streams/) · [输出](../experiments/runs/20261230T071842Z-3739a583b279/outputs/) · [汇总](../experiments/runs/20261230T071842Z-3739a583b279/outputs/summary.json) · [批注](../experiments/runs/20261230T071842Z-3739a583b279/notes/20261230T071900Z-ae4f7a9bf4bf.json)
+
+上级 `20261230T031350Z-0857abc49664`。登记源码 `880de4bc12785759859ad0d2e0178d09bcf51d52`，仓库入口 [dev_recovery_check.py](../dev_recovery_check.py)。
+
+P128。仅以原始数组重建每臂差值极值与正向次数并比对摘要。
+
+**判据**　全部原清单指纹、臂名、条数、极值、正向次数一致才报告保存数组的方向，不能恢复退出码或替代原完整执行。
+
+**记录**　原36项输入指纹、8臂×128个AP、全部配对差极值及正向次数一致。7个非基准臂保存的128次差各自均正，最小+0.04767点。仅报告存量数组一致性，不恢复N35完成状态，不能替代独立训练。
