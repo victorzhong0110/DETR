@@ -41,7 +41,7 @@ def N03():
     result={}
     for name,v in [('interaction',a[3]-a[2]-a[1]+a[0]),('quota',a[1]-a[0])]:
         emit('contrast',arm=name,values=v)
-        result[name]=[total(v),np.count_nonzero(v,axis=0),ci(boot(v,name))]
+        result[name]=[total(v),np.count_nonzero(v,axis=0),np.quantile(boot(v,name),[.025,.975],axis=0)]
     return result
 
 
@@ -60,7 +60,7 @@ def N04():
             sm=objects(i)[2]<1024
             rows.append([sum(e['hits']),sum(both),sum(delta[both]),sum(delta[both&sm])])
             emit('paired',arm=n,step=i,values=rows[-1])
-        res[n]=[score(unpack(n,'pred'),None),total(rows),ci(boot(rows,str(n)))]
+        res[n]=[score(unpack(n,'pred'),None),total(rows),np.quantile(boot(rows,str(n)),[.025,.975],axis=0)]
     return res
 
 
@@ -205,4 +205,4 @@ def N10():
 
 
 if __name__=='__main__':
-    run(globals()[mode])
+    run(globals()[mode.rstrip("R")])
