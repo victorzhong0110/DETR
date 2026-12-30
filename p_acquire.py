@@ -47,7 +47,7 @@ for name in ['pval','ptrain','prt']:(base/name).mkdir()
 for folder,group,rows in [('pval','val2017',gt['images']),('ptrain','train2017',json.load(open(P['subset']))['images'][128:160])]:
     for r in rows:
         fn=r['file_name']
-        if folder=='pval' and (P['old']/fn).exists():
+        if 'old' in P and folder=='pval' and (P['old']/fn).exists():
             (base/folder/fn).open('xb').write((P['old']/fn).read_bytes())
         urls=[u+group+'/'+fn for u in ['https://images.cocodataset.org/','https://s3.amazonaws.com/images.cocodataset.org/','https://huggingface.co/datasets/merve/coco/resolve/main/']]
         jobs.append((base/folder/fn,urls,(r['width'],r['height']),None))
