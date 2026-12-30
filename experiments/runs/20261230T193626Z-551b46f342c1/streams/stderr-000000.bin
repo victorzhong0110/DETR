@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/DETR/p_rank.py", line 7, in <module>
+    z=unpack(P['raw']/('raw'+str(i)))['z']
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/DETR/screen.py", line 29, in unpack
+    return np.load(io.BytesIO(zlib.decompress(base64.b64decode(b''.join(f.read_bytes() for f in sorted(path.parent.glob(path.name+'.*.b64')))))))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+zlib.error: Error -5 while decompressing data: incomplete or truncated stream
