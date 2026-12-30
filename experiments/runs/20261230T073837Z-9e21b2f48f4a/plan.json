@@ -1,0 +1,29 @@
+{
+  "protocol": "N39",
+  "kind": "research",
+  "seed": 42,
+  "question": "F30A F30B 开发集边界核查",
+  "hypotheses": "F30A F30B",
+  "split": "D32三图",
+  "dataset": "COCO 2017 dev only, no V4000",
+  "baseline": "e632da11 DETR R50 公开权重，原图核对全模型类别一致，4线程180秒",
+  "change": "D32按长宽比排序，取最小、中位下、最大各一，预解码，每图预热一对再各5次AB与BA。另计读解码、选窗和坐标合并，不加NMS。",
+  "metric": "分模块ns，平方和比、编码时间比、模型时间比。",
+  "decision_rule": "两顺序均三图编码比<1且按平方和比严格同序支持局部趋势。模型比跨序翻转至少两图支持顺序敏感。仅三图不能区分形状与token。",
+  "stop_rule": "3线程，超过180秒停止，整图类别不符停止。",
+  "sources": {
+    "r4": "20261228T193550Z-e19f136dcbcf",
+    "r9": "20261228T193721Z-5d73740b9e10",
+    "r10": "20261228T193744Z-57cdbf28ebe3",
+    "r234": "20261229T232835Z-19c96a3878cf"
+  },
+  "inputs": {
+    "r4": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs",
+    "r9": "experiments/runs/20261228T193721Z-5d73740b9e10/outputs",
+    "r10": "experiments/runs/20261228T193744Z-57cdbf28ebe3/outputs",
+    "r234": "experiments/runs/20261229T232835Z-19c96a3878cf/outputs",
+    "images": "../data/images",
+    "weights": "../data/model.pth"
+  },
+  "external_weights": true
+}
