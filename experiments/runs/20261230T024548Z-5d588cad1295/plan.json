@@ -1,0 +1,24 @@
+{
+  "kind": "research",
+  "protocol": "N27",
+  "question": "F08B F16B F20A F21A F21B 原标注与条件控制",
+  "hypotheses": "F08B F16B F20A F21A F21B",
+  "seed": 42,
+  "split": "D256",
+  "dataset": "COCO 2017，仅读取训练频次或按原开发集图号白名单评价。禁止V4000评价或选择。",
+  "baseline": "原冻结预测或R50 e632da11；压缩包 https://images.cocodataset.org/annotations/annotations_trainval2017.zip 。完整标注使用原ann2.json指纹。",
+  "change": "仅提取D256普通与crowd框、面积及评价元数据并比对M09。",
+  "metric": "仅提取D256普通与crowd框、面积及评价元数据并比对M09。",
+  "decision_rule": "原完整文件SHA与1861项普通标注逐项对齐才可用。",
+  "stop_rule": "单线程CPU 180秒。指纹、类别、计数或原始AP校验不符即停，少于20事件图只报告局部。",
+  "sources": {
+    "r4": "20261228T193550Z-e19f136dcbcf",
+    "r234": "20261229T232835Z-19c96a3878cf"
+  },
+  "inputs": {
+    "r4": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs",
+    "r234": "experiments/runs/20261229T232835Z-19c96a3878cf/outputs",
+    "archive": "../data/annotations_trainval2017.zip"
+  },
+  "external_weights": false
+}
