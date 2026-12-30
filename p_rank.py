@@ -1,6 +1,7 @@
 """Compare global and per-category caps at identical score, label and box order."""
 from p_eval import *
 freq=next(e for e in map(json.loads,P['freq'].open()) if e['phase']=='train')['counts']
+assert [e['image'] for f in sorted(P['raw'].glob('events-*.jsonl')) for e in map(json.loads,f.open()) if e['phase']=='allocation']==[r['id'] for r in rows]
 data=[]
 zs=[]
 for i,r in enumerate(rows):
