@@ -1,0 +1,28 @@
+{
+  "protocol": "P24",
+  "parent": "20261230T193715Z-db666765c785",
+  "hypotheses": "F49A",
+  "question": "F49A P20R仅10张低频截断图。对H488补原RT前300、逐类100、全局100和保底100。对所有丢失低频GT查首个同类合格框的全局与类内名次且须由逐类100实际找回。",
+  "baseline": "原 R50 e632da11 FP32 或原 RT-R50vd，冻结COCO标注及原顺序。",
+  "change": "P20R仅10张低频截断图。对H488补原RT前300、逐类100、全局100和保底100。对所有丢失低频GT查首个同类合格框的全局与类内名次且须由逐类100实际找回。",
+  "metric": "单独H，另与E合计绘出截断路径，不重复前向。原N28频次≤6061。",
+  "decision_rule": "仅判直接淘汰是否存在稳定局部证据。E+H至少20张直接低频损失图，且两段各自直接比例区间下限>0.5，支持受损低频目标中跨类截断常见。H若少于20张事件图只能判合并样本。是否低频富集仍按P05标准，二者不得互换。",
+  "inputs": {
+    "ann": "experiments/runs/20261230T192407Z-cb6298f7c500/outputs/extra.json",
+    "images": "../data/20261230T192407Z-cb6298f7c500",
+    "rt": "../data/prt",
+    "freq": "experiments/runs/20261230T024600Z-fab01b7b4e35/outputs/events-0000-000000.jsonl",
+    "split": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs/split.json",
+    "prior": "experiments/runs/20261230T193715Z-db666765c785/outputs"
+  },
+  "parameters": {
+    "arm": "test"
+  },
+  "seed": 42,
+  "split": "H488，另列E与H共744图",
+  "dataset": "COCO2017 仅开发，V4000禁止推理、选择和评价。",
+  "external_weights": true,
+  "stop_rule": "CPU≤4线程，预算1500秒。名单、散列或数值异常停止。按图配对重抽2000次中央95%区间；事件图不足20不判群体方向。探索性，未校正多重比较。",
+  "kind": "research",
+  "seconds": 1500
+}
