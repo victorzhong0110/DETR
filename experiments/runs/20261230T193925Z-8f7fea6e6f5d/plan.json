@@ -1,0 +1,24 @@
+{
+  "protocol": "P08s2027",
+  "parent": "20261230T191045Z-24595d6abc30",
+  "hypotheses": "F24B",
+  "question": "F24B 4–6层单头全部QKV行清零、8头各4行清零（等量12.5%）及原30%元素掩码，层随机流种子+层偏移。",
+  "baseline": "原 R50 e632da11 FP32 或原 RT-R50vd，冻结COCO标注及原顺序。",
+  "change": "4–6层单头全部QKV行清零、8头各4行清零（等量12.5%）及原30%元素掩码，层随机流种子+层偏移。",
+  "metric": "原强命中≥.5保留率与AP变化，三种种子分开登记。",
+  "decision_rule": "至少两种子原30%保留<95%或AP降>1，或等量两臂AP变号且一臂区间离零支持掩码敏感；三种子所有臂保留≥95%且AP变化绝对值≤1，削弱偶然掩码强版本。单一模型不能判训练种子。",
+  "inputs": {
+    "weights": "../data/model.pth",
+    "ann": "../data/pann.json",
+    "cache": "experiments/runs/20261230T191045Z-24595d6abc30/outputs"
+  },
+  "parameters": {
+    "arm": "test"
+  },
+  "seed": 2027,
+  "split": "E前128图",
+  "dataset": "COCO2017 仅开发，V4000禁止推理、选择和评价。",
+  "external_weights": true,
+  "stop_rule": "CPU≤4线程，预算1200秒。名单、散列或数值异常停止。按图配对重抽2000次中央95%区间；事件图不足20不判群体方向。探索性，未校正多重比较。",
+  "kind": "research"
+}
