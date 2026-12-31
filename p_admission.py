@@ -15,6 +15,7 @@ for f in sorted(P['prior'].glob('events-*.jsonl')):
         elif e['phase']=='merge':saved[i]['center'+e['arm']]=np.array(e['z'])
         elif e['arm']!='diagnostic':saved[i][e['arm']]=np.array(e['pred'])
 def union(low,crop,rect,style):
+    assert low.shape==crop.shape==(100,6)
     u=np.concatenate([low,crop])
     ok=np.ones(len(u),bool)
     if style=='interior':
@@ -23,8 +24,8 @@ def union(low,crop,rect,style):
         lower=np.array([l,t])
         upper=np.array([rr,b])
         limit=np.array([r['width'],r['height']])
-        ok[len(low):]=np.all((crop[:,:2]>=np.where(lower>.01,lower+margin,-np.inf))&
-                               (crop[:,2:]<=np.where(upper<limit-.01,upper-margin,np.inf)),axis=1)
+        ok[len(low):]=np.all((crop[:,2:4]>=np.where(lower>.01,lower+margin,-np.inf))&
+                               (crop[:,4:]<=np.where(upper<limit-.01,upper-margin,np.inf)),axis=1)
     ix=np.flatnonzero(ok)
     if style=='pool':keep=ix[np.argsort(-u[ix,0],kind='stable')[:100]]
     else:
