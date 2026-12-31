@@ -1,0 +1,26 @@
+{
+  "protocol": "P30",
+  "parent": "20261230T195928Z-63850f4ebd75",
+  "hypotheses": "F15A F15B",
+  "question": "F15A F15B 只改R50末层排序。末层分数乘sqrt((1+同槽五六层IoU)(1+第五层对末层类的概率))/2，另测仅框项、仅分数项、错位50槽及原排序。每臂仅用E第129高负槽作严格阈值，H固定读取。",
+  "baseline": "原 R50 e632da11 FP32 或原 RT-R50vd，冻结COCO标注及原顺序。",
+  "change": "只改R50末层排序。末层分数乘sqrt((1+同槽五六层IoU)(1+第五层对末层类的概率))/2，另测仅框项、仅分数项、错位50槽及原排序。每臂仅用E第129高负槽作严格阈值，H固定读取。",
+  "metric": "H全量COCO AP及冻结阈值下原贪心得分标签的每图误报、命中和选中数。忽略crowd。",
+  "decision_rule": "H误报点估计≤0.5，且相对单独两项、原分、错位的AP差区间均正，并相对原分TP差下界非负且有20变化图，才支持进入训练。仅方向有益或预算漂移则停。阈值固定后按H重抽，不以H调整。两段此前有其他用途。",
+  "inputs": {
+    "ann": "../data/pann.json",
+    "laterAnn": "experiments/runs/20261230T192407Z-cb6298f7c500/outputs/extra.json",
+    "early": "experiments/runs/20261230T191045Z-24595d6abc30/outputs",
+    "late": "experiments/runs/20261230T194329Z-4a9a5551f666/outputs",
+    "split": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs/split.json"
+  },
+  "parameters": {
+    "arm": "test"
+  },
+  "seed": 42,
+  "split": "E256校准→H488复核。均为开发图。",
+  "dataset": "COCO2017 仅开发，V4000禁止推理、选择和评价。",
+  "external_weights": true,
+  "stop_rule": "CPU≤4线程，预算1200秒。名单、散列或数值异常停止。按图配对重抽2000次中央95%区间；事件图不足20不判群体方向。探索性，未校正多重比较。",
+  "kind": "research"
+}
