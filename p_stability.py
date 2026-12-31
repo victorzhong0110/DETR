@@ -20,7 +20,9 @@ for phase,table,cache,ids in [('E',gt,P['early'],split[256:512]),('H',COCO(str(P
         emit('threshold',calibration=n,budget=128,thresholds=thresholds)
     for i,r in enumerate(rows):
         a=unpack(cache/('layers'+str(i)))['a']
-        p=softmax(a[4:,:92].astype('f8'),axis=1)[:,:91]
+        assert a.shape==(6,100,96)
+        p=softmax(a[4:,:,:92].astype('f8'),axis=-1)[:,:,:91]
+        assert p.shape==(2,100,91)
         j=np.arange(100)
         c=p[1].argmax(1)
         s=p[1,j,c]
