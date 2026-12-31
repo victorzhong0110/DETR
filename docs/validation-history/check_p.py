@@ -107,7 +107,7 @@ def audit(require_external=False):
         if complete(k):
             records=[e['image'] for e in events(k,phase) if arm is None or e['arm']==arm]
             assert records == [index for index in split[lo:hi] for _ in range(num)], (k,phase)
-    for k,prior in [('P01R','P01'),('P06s42R','P06s42'),('P20R','P20'),('P30R','P30'),('P33R','P33')]:
+    for k,prior in [('P01R','P01'),('P06s42R','P06s42'),('P20R','P20'),('P30R','P30'),('P33R','P33'),('P34R','P34')]:
         if complete(k):
             assert read(protocols[k]/'start.json')['parent']==protocols[prior].name
             assert read(protocols[prior]/'end.json')['status'] in ('failed','incomplete')
@@ -149,6 +149,80 @@ def audit(require_external=False):
                 tally['legacy_verified']+=1
             elif require_external:raise FileNotFoundError(e['file'])
             else:tally['legacy_absent_here']+=1
+    if complete('P34R'):
+        inventory=list(events('P34R','inventory'))
+        train=read(Path(read(protocols['P34R']/'plan.json')['inputs']['subset']))['images']
+        ids=[r['id'] for r in train]
+        assert [i for e in inventory for i in e['ids']]==ids and len(set(ids))==640
+        assert all(e['ids']==ids[e['step']:e['end']] for e in inventory)
+        sample=list(events('P34R','planning_sample'))
+        assert len(sample)==len({e['step'] for e in sample})==20
+        assert all(e['step'] in range(32,160,4) and e['ids']==ids[e['step']:e['step']+4] for e in sample)
+        checks=list(events('P34R','numeric_check'))
+        assert len(checks)==18 and all(abs(e['direct']-e['quadrature'])<1.e-6 for e in checks)
+        result=read(protocols['P34R']/'outputs'/'summary.json')
+        assert [r['effective'] for r in result['requirements']]==[436,111,30]
+        assert not result['eligible_fresh_probe'] and not result['eligible_reused_probe']
+        tally['precision_checks']=len(checks)
+    def packed(k,tag,names):
+        o=protocols[k]/'outputs'
+        chunks=sorted(o.glob(tag+'.*.b64'))
+        raw=b''.join(f.read_bytes() for f in chunks)
+        buf=zlib.decompress(base64.b64decode(raw,validate=True))
+        with zipfile.ZipFile(io.BytesIO(buf)) as archive:
+            assert sorted(archive.namelist())==sorted(name+'.npy' for name in names)
+            assert archive.testzip() is None
+    if complete('P35'):
+        grids=list(events('P35','grid'))
+        assert images('P35','grid')==images('P35','input')==split[640:704]
+        assert len({e['sha256'] for e in grids})==64
+        assert len({e['sha256'] for e in grids}&{e['sha'] for e in events('P02','identity')})==0
+        assert all(e['status']=='eligible' and e['k']==len(e['core']) for e in grids)
+        assert sum(e['k'] for e in grids)==375
+        assert sum(e['small']>0 for e in grids)==40
+        for j,g in enumerate(grids):
+            d=g['distances']
+            assert min(d['medium'])-max(d['near'])>=1
+            assert all(abs(x-y)<=.10 for x,y in zip(d['one'],d['two'],strict=True))
+            packed('P35','input'+str(j),['m','p','mask','shape'])
+            tally['phase_inputs']+=1
+    if complete('P36'):
+        from itertools import product
+        arms=['s'+''.join(map(str,bits)) for bits in product(range(2),repeat=4)]
+        records=list(events('P36','schedule'))
+        assert len(records)==16*len(grids)
+        for j,g in enumerate(grids):
+            block=records[16*j:16*(j+1)]
+            assert all(e['image']==g['image'] and e['step']==j for e in block)
+            assert [e['arm'] for e in block]==arms
+            unique={e['source'] for e in block}
+            assert len(unique)==12
+            packed('P36','raw'+str(j),unique)
+            schedules={e['arm']:e['slots'] for e in block}
+            for e in block:
+                layers=e['slots']
+                assert len(layers)==5 and layers==schedules[e['source']]
+                assert all(len(set(row))==len(row)==g['n'] for row in layers)
+                assert layers[-1]==sorted(g['last'])
+                c,n,m,s=map(int,e['arm'][1:])
+                far=[g['one'],g['two']]
+                for i,slots in enumerate(layers[:4]):
+                    align=i%2==c
+                    expected=set(g['fixed']+(g['core'] if align else g['reserve']))
+                    expected.update(g['near'] if align==bool(n) else far[s])
+                    expected.update(g['medium'] if align==bool(m) else far[1-s])
+                    assert sorted(expected)==slots
+            for c,s in product(range(2),repeat=2):
+                a,b=schedules[f's{c}10{s}'],schedules[f's{c}01{1-s}']
+                for x,y in zip(a[:4],b[:4],strict=True):
+                    assert set(x)^set(y)==set(g['near']+g['medium'])
+                    tally['isolated_exchanges']+=1
+            tally['unique_schedules']+=len(unique)
+        packed('P36','resamples',arms)
+        packed('P36','effects',['near','middle','distance','late','small_changed'])
+        packed('P36','draw',['w'])
+        contrasts={e['contrast']:{f:e[f] for f in ['point','interval']} for e in events('P36','contrast')}
+        assert len(contrasts)==17 and contrasts==read(protocols['P36']/'outputs'/'summary.json')['contrasts']
     print('P ledger',dict(tally))
 
 if __name__=='__main__':

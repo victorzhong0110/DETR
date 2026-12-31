@@ -63,7 +63,8 @@ def check():
     assert all(all(r[k].strip() for k in ('本轮结果或缺口','判别信号','下一步设计','材料及最低成本')) for r in review)
     assert {r['假设'] for r in review if r['本轮判定']=='仍无法区分'}=={r['假设'] for r in unresolved}
     run_table=rows('P-runs')
-    used={r['方案'] for r in run_table if r['纳入范围']=='条件对照'}
+    used={r['方案'] for r in run_table if r['纳入范围'] in ('条件对照','精度规划')}
+    assert [r['方案'] for r in run_table if r['纳入范围']=='精度规划']==['P34R']
     for r in review:
         if r['本轮方案']!='无同协议可用输入':
             assert set(r['本轮方案'].split())<=used, r['假设']

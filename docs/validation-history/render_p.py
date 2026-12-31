@@ -47,7 +47,7 @@ for d in sorted(R.glob('*/')):
     n=get(note)
     outcome=n['outcome']
     valid=status=='completed' and outcome!='invalid'
-    primary='排除' if not valid else '材料核验' if outcome=='engineering' else '条件对照'
+    primary='排除' if not valid else '材料核验' if outcome=='engineering' else '精度规划' if k=='P34R' else '条件对照'
     for item in set(x[:3] for x in p['hypotheses'].split() if x[0] in 'FQ'):
         by[item].append((k,d,valid,p,n))
     rec={'方案':k,'运行ID':d.name,'父编号':parent,'状态':status,'退出码':end.get('returncode'),'纳入范围':primary,
@@ -169,11 +169,11 @@ text=f"""# 82 条未决解释的开发集复核
 
 本轮从 62 条局部支持、34 条强版本削弱、82 条未决出发。新增 {len(updates)-original_changes} 条局部改判。现为 **{c['支持']} 条局部支持、{c['削弱']} 条削弱、{c[unknown]} 条未决**。89 对解释中两侧独立计数。另有 14 项记录审计。原 125 条未决累计更新 {len(updates)} 条。
 
-登记 {count} 条，其中正常完成 {tally['completed']}、失败 {tally['failed']}、不完整 {tally['incomplete']}、中断 {tally['interrupted']}、登记异常 {tally['registration_error']}。P01 无法核实退出码。正常退出只表示程序完成，仍须核对批注和端点。P 阶段材料核验列为输入依据，不能用来判定方向。V4000 为早期用过、当前冻结的历史评估集。
+登记 {count} 条，其中正常完成 {tally['completed']}、失败 {tally['failed']}、不完整 {tally['incomplete']}、中断 {tally['interrupted']}、登记异常 {tally['registration_error']}。P01 无法核实退出码。正常退出只表示程序完成，仍须核对批注和端点。P 阶段的材料核验和 P34R 的精度规划只用于判断可行性，不能用来判定机制方向。V4000 为早期用过、当前冻结的历史评估集。
 
 ## 七组共享对照
 
-[验证优先级、算法候选和相近论文](DETR-next.md) · [分组统计](DETR-P-families.csv) · [运行与复核](validation-history/README.md)
+[两项最终复核](DETR-development.md#最后两项可行性检查) · [验证优先级、算法候选和相近论文](DETR-next.md) · [分组统计](DETR-P-families.csv) · [运行与复核](validation-history/README.md)
 
 {table(familystats)}
 ## 本轮局部改判
