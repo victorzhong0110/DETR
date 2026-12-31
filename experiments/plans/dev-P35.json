@@ -1,0 +1,31 @@
+{
+  "protocol": "P35",
+  "parent": "20261230T194101Z-99227e4a053f",
+  "hypotheses": "F25B",
+  "question": "F25B 是否有未做过该干预且能同时匹配多个距离组的 H 图？",
+  "baseline": "N38 的 D32、P09 的 E64 和 P18 图序、原图哈希与尺寸。无新预测。",
+  "change": "固定 H[128,192)，核对 COCO 来源、许可编号、图片和权重哈希及历史干预重叠。沿用P09核心与格点到最近目标中心的网格距离。近组取前k，中组从20%分位取k，最远k配平核心。60–80%段按径向排序，相邻两两配对，≤0.10格者固定种子随机抽k对并随机翻转。只在门槛通过后提取缺失的FP32编码器输入和位置，保留原始张量。",
+  "metric": "可配图、含小目标可配图、最小近中距离间隔、配平对最大距离差和图像指纹。",
+  "decision_rule": "至少40图可配且至少20图含小目标，全部非空核心图近中间隔≥1格、控制格成对差≤0.10格、无重复才进入固定时相全交叉。未过即停，不换图。仅材料核查。",
+  "inputs": {
+    "ann": "experiments/runs/20261230T192407Z-cb6298f7c500/outputs/extra.json",
+    "images": "../data/20261230T192407Z-cb6298f7c500",
+    "split": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs/split.json",
+    "weights": "../data/model.pth",
+    "cache": "experiments/runs/20261230T194329Z-4a9a5551f666/outputs",
+    "manifest": "experiments/runs/20261230T194329Z-4a9a5551f666/inputs.jsonl",
+    "prior": "experiments/runs/20261230T194101Z-99227e4a053f/outputs",
+    "early": "experiments/runs/20261230T073625Z-816cff204d97/outputs",
+    "identity": "experiments/runs/20261230T191007Z-6b450b338d30/outputs"
+  },
+  "parameters": {
+    "arm": "test"
+  },
+  "seed": 42,
+  "split": "H[128,192)，val开发序[640,704)，曾用于P18，未用于N38、P09或P31窗口。",
+  "dataset": "COCO2017 仅开发，V4000禁止推理、选择和评价。",
+  "external_weights": true,
+  "stop_rule": "CPU≤4线程，600秒，字节、名单、许可信息、形状不符即停。只在本地读取原图，不重新分发。",
+  "kind": "research",
+  "seconds": 600
+}
