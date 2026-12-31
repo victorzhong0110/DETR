@@ -1,0 +1,28 @@
+{
+  "kind": "research",
+  "question": "E05/E06 Are gains in independent hits accompanied by damage to originally detected nearby same-class pairs?",
+  "baseline": "DETR R50 e632da11, frozen",
+  "change": "neighbors",
+  "metric": "hits, eligible pairs, damaged pairs, losses, gains, total slots",
+  "decision_rule": "Require 62/127 original pairs and exact replay of hits. Same K support requires +1pp coverage and lower damage.",
+  "stop_rule": "One cached replay; normalized nearest center distance <=1; no forward Stop on missing inputs or nonfinite values.",
+  "dataset": "COCO 2017 bbox",
+  "split": "D32 encoder and D64 query replay",
+  "seed": 42,
+  "inputs": {
+    "ids": "../data/images.json",
+    "ann": "../data/val.json",
+    "prefix": "experiments/runs/20261229T030711Z-5e1760fcaa7a/outputs",
+    "energy": "experiments/runs/20261229T031111Z-c521db2454e4/outputs",
+    "random": "experiments/runs/20261229T031147Z-0f25d554570b/outputs",
+    "oracle": "experiments/runs/20261229T031221Z-3612871cfab2/outputs",
+    "top25": "experiments/runs/20261229T031258Z-b649a58d35d4/outputs",
+    "top75": "experiments/runs/20261229T031313Z-646da9ec321f/outputs",
+    "distinct25": "experiments/runs/20261229T031329Z-2908b45cb8e3/outputs",
+    "distinct75": "experiments/runs/20261229T031339Z-581f885e6a8a/outputs",
+    "strata50": "experiments/runs/20261229T031354Z-1b95e0b2267f/outputs",
+    "denseK": "experiments/runs/20261229T031408Z-cf7b1e8d5d33/outputs",
+    "permK": "experiments/runs/20261229T031415Z-4f080596c5c3/outputs"
+  },
+  "parameters": {}
+}

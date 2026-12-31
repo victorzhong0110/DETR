@@ -1,0 +1,18 @@
+{
+  "kind": "research",
+  "question": "E09 Does increasing positives help with the original per-image background mass preserved, at least one negative, and no uncovered GT?",
+  "baseline": "K1 original background mass",
+  "change": "massK5",
+  "metric": "P128 AP, duplicates and hits",
+  "decision_rule": "K1 AP agreement within .001. K5 requires +.5 AP without losing coverage",
+  "stop_rule": "32x4 AdamW .003 clip .1. At most min(5,floor(99/n)) positives per GT, fixed 100 slots, no NMS. Stop on missing inputs or nonfinite values.",
+  "dataset": "COCO 2017 bbox",
+  "split": "T128 + P128, V4000 excluded",
+  "seed": 42,
+  "inputs": {
+    "features": "../data/tcache",
+    "subset": "../data/subset.json",
+    "reference": "experiments/runs/20261229T031111Z-8a1033d8a3f6/outputs/summary.json"
+  },
+  "parameters": {}
+}

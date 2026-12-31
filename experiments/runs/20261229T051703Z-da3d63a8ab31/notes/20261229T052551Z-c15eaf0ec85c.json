@@ -1,0 +1,1 @@
+{"at": "2026-12-29T05:25:51.403609+00:00", "outcome": "inconclusive", "text": "commonSwitch {\"events\": 21, \"images\": 7, \"kept\": 20, \"batchesWithChoice\": 1}。E07 自由路径只有1步能区分策略，原保留104和92不等量。仅描述，不据此推断训练优劣。"}

@@ -1,0 +1,18 @@
+{
+  "kind": "research",
+  "question": "E10 Does higher-IoU teaching outperform a random subset matched exactly to teachBest by training step and area?",
+  "baseline": "teachBest and noTeacher 320/533",
+  "change": "matchedTeacher2027",
+  "metric": "P128 AP, total selected, per-step area counts",
+  "decision_rule": "Best must beat all equal-count draws and noTeacher by 0.5 AP; else no screening support",
+  "stop_rule": "32 x 4, fixed order 42, only random selection stream changes, AdamW .003 clip .1, same 96 biases Stop on missing inputs or nonfinite values.",
+  "dataset": "COCO 2017 bbox",
+  "split": "T128 + P128, V4000 excluded",
+  "seed": 2027,
+  "inputs": {
+    "features": "../data/tcache",
+    "subset": "../data/subset.json",
+    "reference": "experiments/runs/20261229T031241Z-b6a0330d4bc9/outputs"
+  },
+  "parameters": {}
+}

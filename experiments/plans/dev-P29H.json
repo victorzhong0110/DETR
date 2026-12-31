@@ -1,0 +1,25 @@
+{
+  "protocol": "P29H",
+  "parent": "20261230T200210Z-9b9a3e5fa064",
+  "hypotheses": "F49A",
+  "question": "F49A 在已存RT前300上固定100。对同一查询的次类，只在分数低于主类一半时从低到高删，用未入选查询的最高分首类回填。对照为原前100、尽量全去次类、等替换数移除最低分次类。无备选则留原项。",
+  "baseline": "原 R50 e632da11 FP32 或原 RT-R50vd，冻结COCO标注及原顺序。",
+  "change": "在已存RT前300上固定100。对同一查询的次类，只在分数低于主类一半时从低到高删，用未入选查询的最高分首类回填。对照为原前100、尽量全去次类、等替换数移除最低分次类。无备选则留原项。",
+  "metric": "COCO AP、同类0.5/0.75匹配、丢失和找回、低频净数。",
+  "decision_rule": "两段均需总命中和AP对原前100的区间全正，至少20张命中变化图，且相对同替换数和全部去次类的AP区间均正才保留比例保护规则。简单去次类单列。低频另需20张低频变化且净差区间全正。任一不满足不得声称稳定优势。重复图，不改变F49的截断机制判定。",
+  "inputs": {
+    "ann": "experiments/runs/20261230T192407Z-cb6298f7c500/outputs/extra.json",
+    "raw": "experiments/runs/20261230T200210Z-9b9a3e5fa064/outputs",
+    "freq": "experiments/runs/20261230T024600Z-fab01b7b4e35/outputs/events-0000-000000.jsonl",
+    "split": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs/split.json"
+  },
+  "parameters": {
+    "arm": "H"
+  },
+  "seed": 42,
+  "split": "H488，一次冻结两组，不调比例。",
+  "dataset": "COCO2017 仅开发，V4000禁止推理、选择和评价。",
+  "external_weights": true,
+  "stop_rule": "CPU≤4线程，预算1200秒。名单、散列或数值异常停止。按图配对重抽2000次中央95%区间；事件图不足20不判群体方向。探索性，未校正多重比较。",
+  "kind": "research"
+}

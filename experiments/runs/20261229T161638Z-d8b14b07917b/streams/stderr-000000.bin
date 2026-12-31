@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/8302f0b94c89/DETR/tie_diagnosis.py", line 56, in <module>
+    (out/'summary.json').open('x').write(json.dumps(native(result),allow_nan=False)+'\n')
+     ^^^
+NameError: name 'out' is not defined. Did you mean: 'oct'?

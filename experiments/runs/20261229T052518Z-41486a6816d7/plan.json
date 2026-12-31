@@ -1,0 +1,18 @@
+{
+  "kind": "research",
+  "question": "E15 Does quota effect on coverage differ between Top and distinct? Check random budget for distinct",
+  "baseline": "fixed K50 vs 25/75 within rule",
+  "change": "quotaInteraction",
+  "metric": "hits, pair damage, interaction pp, paired CI",
+  "decision_rule": "If interval spans zero do not infer interaction. Reuse identical draws, no retuning",
+  "stop_rule": "10000 archived balanced allocations and paired image resamples Stop on missing inputs or nonfinite values.",
+  "dataset": "COCO 2017 bbox",
+  "split": "D64",
+  "seed": 42,
+  "inputs": {
+    "pool": "experiments/runs/20261229T052236Z-71839a1dc7f0/outputs",
+    "quota": "experiments/runs/20261229T031408Z-cf7b1e8d5d33/outputs",
+    "result": "experiments/runs/20261229T052440Z-a3e87bfe3871/outputs/summary.json"
+  },
+  "parameters": {}
+}

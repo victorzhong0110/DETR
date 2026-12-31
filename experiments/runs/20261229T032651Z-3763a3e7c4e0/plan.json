@@ -1,0 +1,22 @@
+{
+  "kind": "research",
+  "question": "E10/E15 Q10 Q12 Q27 固定DC5教师，同视图特征注入位置",
+  "baseline": "R50 学习C5逐通道乘性增量和分类回归偏置，none无蒸馏",
+  "change": "encoder",
+  "metric": "P128 AP，APS及两位置条件差、差中差",
+  "decision_rule": "相同预算比none高0.5AP才进入筛选。单种子，交互不作显著性推断。",
+  "stop_rule": "42种子32步×4，AdamW .003，梯度裁剪.1，辅助总权1，颈部与编码各用单位权平均余弦距离，恒等通道映射，教师自适应池化。0步P前32张误差>=1e-5或非有限停止。",
+  "dataset": "COCO 2017 bbox",
+  "split": "ab82d75 预定 val D256，train T512 前128及 P128，禁用 V4000",
+  "seed": 42,
+  "inputs": {
+    "features": "../data/tcache",
+    "subset": "../data/subset.json",
+    "weights": "../data/model.pth",
+    "dc": "../data/20261229T032524Z-445091bfe815",
+    "events": "experiments/runs/20261229T032524Z-445091bfe815/outputs"
+  },
+  "parameters": {},
+  "upstream": "ab82d75df49ea5e7f83a81430c5ce4e3275204d5",
+  "external_weights": true
+}

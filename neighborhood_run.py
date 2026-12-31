@@ -1,0 +1,3 @@
+from continue_study import *
+arms='prefix energy random oracle top25 top75 distinct25 distinct75 strata50 denseK permK'.split()
+execute('neighbors','neighborhood.py','E05/E06 Are gains in independent hits accompanied by damage to originally detected nearby same-class pairs?', 'hits, eligible pairs, damaged pairs, losses, gains, total slots','Require 62/127 original pairs and exact replay of hits. Same K support requires +1pp coverage and lower damage.','One cached replay; normalized nearest center distance <=1; no forward',dict(ids=base['ids'],ann='../data/val.json',**{a:old(a)/'outputs' for a in arms}),old('denseK').name,split='D32 encoder and D64 query replay')

@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/8302f0b94c89/DETR/resolve_updates.py", line 162, in <module>
+    run(missing if 'arm' in plan else globals()[mode])
+  File "/workspace/scratch/8302f0b94c89/DETR/resolution_core.py", line 150, in run
+    result=native(fn())
+                  ^^^^
+  File "/workspace/scratch/8302f0b94c89/DETR/resolve_updates.py", line 68, in missing
+    orig=np.load(io.BytesIO(base64.b64decode((folder(212)/'final.b64').read_bytes())))['z']
+                 ^^^^^^^^^^
+AttributeError: 'numpy.ndarray' object has no attribute 'BytesIO'

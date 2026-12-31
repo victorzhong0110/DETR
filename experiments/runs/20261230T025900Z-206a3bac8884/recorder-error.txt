@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/workspace/DETR/ledger.py", line 256, in launch
+    push_current()
+  File "/workspace/DETR/ledger.py", line 366, in push_current
+    if git("ls-remote", "--heads", "origin", target).split()[:1] != [head]:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/DETR/ledger.py", line 57, in git
+    return subprocess.check_output(["git", *args], cwd=ROOT, text=True).strip()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 466, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'ls-remote', '--heads', 'origin', 'refs/heads/studies/detr-recovery']' returned non-zero exit status 128.

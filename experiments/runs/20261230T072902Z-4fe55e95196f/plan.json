@@ -1,0 +1,23 @@
+{
+  "protocol": "N25o2027same",
+  "hypotheses": "F31A",
+  "question": "F31A same",
+  "kind": "research",
+  "baseline": "原DETR R50 e632da11，T128→P128，按原320/533、同序批4、AdamW .003和裁剪.1。仅开发集。",
+  "dataset": "COCO train2017，原subset，T128索引0–127，P128索引512–639，不触碰V4000。",
+  "split": "T128 / P128",
+  "seed": 2027,
+  "parameters": {
+    "arm": "same"
+  },
+  "inputs": {
+    "subset": "../data/subset.json",
+    "features": "../data/20261230T024213Z-de1daf4d6a9b",
+    "weights": "../data/model.pth"
+  },
+  "external_weights": true,
+  "change": "只换训练排列，零初始化不变。same",
+  "metric": "P128 AP75及APsmall，32步",
+  "decision_rule": "连同42，三次均同时胜两个对照的两项才削弱F31A，交叉保留未决。",
+  "stop_rule": "原件和基线断言失败停止，CPU单线程缓存限600秒，其他单臂限180秒。单种子仅局部。"
+}

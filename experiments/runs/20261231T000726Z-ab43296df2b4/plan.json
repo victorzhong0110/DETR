@@ -1,0 +1,25 @@
+{
+  "protocol": "P25H",
+  "parent": "20261230T195928Z-63850f4ebd75",
+  "hypotheses": "F20B F21A F21B",
+  "question": "F20B F21A F21B 事后同图分解。按P11或P19动态名单保留新进槽，交集槽先用固定50时预测，再分别换上动态框和动态分数及类别。两种次序与末端均保留。",
+  "baseline": "原 R50 e632da11 FP32 或原 RT-R50vd，冻结COCO标注及原顺序。",
+  "change": "事后同图分解。按P11或P19动态名单保留新进槽，交集槽先用固定50时预测，再分别换上动态框和动态分数及类别。两种次序与末端均保留。",
+  "metric": "AP50、AP75、差值及选择规则的交互。固定、只变名单、再变框或分数与类别、全部变动。",
+  "decision_rule": "仅定位AP75相对AP50降幅来自哪一环。两顺序换框对差值的区间均负且两段同向才支持局部框路径。分数加标签同理。无法代替F20或F21原联合判据。两端原AP差异达1e-6即停。",
+  "inputs": {
+    "ann": "experiments/runs/20261230T192407Z-cb6298f7c500/outputs/extra.json",
+    "split": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs/split.json",
+    "cache": "experiments/runs/20261230T194329Z-4a9a5551f666/outputs",
+    "contrast": "experiments/runs/20261230T195928Z-63850f4ebd75/outputs"
+  },
+  "parameters": {
+    "arm": "H"
+  },
+  "seed": 42,
+  "split": "H488，不混组。沿用原名额。",
+  "dataset": "COCO2017 仅开发，V4000禁止推理、选择和评价。",
+  "external_weights": true,
+  "stop_rule": "CPU≤4线程，预算1200秒。名单、散列或数值异常停止。按图配对重抽2000次中央95%区间；事件图不足20不判群体方向。探索性，未校正多重比较。",
+  "kind": "research"
+}

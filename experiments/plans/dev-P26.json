@@ -1,0 +1,26 @@
+{
+  "protocol": "P26",
+  "parent": "20261230T194010Z-19cc8e1a2d91",
+  "hypotheses": "F23B",
+  "question": "F23B 对P07和P23原128图同槽做第4层真实方向球面中点与范数算术中点，补9格中的5格，四个端点用已存结果。",
+  "baseline": "原 R50 e632da11 FP32 或原 RT-R50vd，冻结COCO标注及原顺序。",
+  "change": "对P07和P23原128图同槽做第4层真实方向球面中点与范数算术中点，补9格中的5格，四个端点用已存结果。",
+  "metric": "AP交互与半程方向减幅度。",
+  "decision_rule": "半程×半程交互区间全负才支持联合损伤延续至中点；任一项换成半程后另一项全程时另列。单换方向减幅度区间全负才支持单层方向主导。事后重复图，不更改跨层判据。",
+  "inputs": {
+    "cache": "experiments/runs/20261230T191045Z-24595d6abc30/outputs",
+    "ann": "../data/pann.json",
+    "weights": "../data/model.pth",
+    "first": "experiments/runs/20261230T193450Z-111e4c639d5d/outputs",
+    "second": "experiments/runs/20261230T194010Z-19cc8e1a2d91/outputs"
+  },
+  "parameters": {
+    "arm": "test"
+  },
+  "seed": 42,
+  "split": "E前128，合并计算仅为重复图探查",
+  "dataset": "COCO2017 仅开发，V4000禁止推理、选择和评价。",
+  "external_weights": true,
+  "stop_rule": "CPU≤4线程，预算1200秒。名单、散列或数值异常停止。按图配对重抽2000次中央95%区间；事件图不足20不判群体方向。探索性，未校正多重比较。",
+  "kind": "research"
+}

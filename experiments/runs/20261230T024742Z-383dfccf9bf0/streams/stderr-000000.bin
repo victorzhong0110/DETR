@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/workspace/DETR/dev_official.py", line 267, in <module>
+    run(globals()[mode])
+  File "/workspace/DETR/resolution_core.py", line 150, in run
+    result=native(fn())
+                  ^^^^
+  File "/workspace/DETR/dev_official.py", line 171, in N31
+    y=weighted(e,w)
+      ^^^^^^^^^^^^^
+  File "/workspace/DETR/dev_official.py", line 134, in weighted
+    order={i:j for j,(r,a) in enumerate(dev())}
+           ^
+NameError: name 'i' is not defined. Did you mean: 'ix'?

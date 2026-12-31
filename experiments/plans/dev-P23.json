@@ -1,0 +1,25 @@
+{
+  "protocol": "P23",
+  "parent": "20261230T193450Z-111e4c639d5d",
+  "hypotheses": "F23B",
+  "question": "F23B P07后提出非加性，取未作向量干预的后64份P03前缀。相同方向×幅度四格配对。",
+  "baseline": "原 R50 e632da11 FP32 或原 RT-R50vd，冻结COCO标注及原顺序。",
+  "change": "P07后提出非加性，取未作向量干预的后64份P03前缀。相同方向×幅度四格配对。",
+  "metric": "P07原方向标准，另以第4层AP二阶差为单一交互复核，5和6层描述性。",
+  "decision_rule": "第4层双换−只换方向−只换幅度+完整，区间全负才支持额外损伤。方向主效应仍用P07原判据。P03原图与其他对照有复用。",
+  "inputs": {
+    "weights": "../data/model.pth",
+    "ann": "../data/pann.json",
+    "cache": "experiments/runs/20261230T191045Z-24595d6abc30/outputs"
+  },
+  "parameters": {
+    "arm": "test"
+  },
+  "seed": 42,
+  "split": "E[64,128) 与P07分离，均为开发图",
+  "dataset": "COCO2017 仅开发，V4000禁止推理、选择和评价。",
+  "external_weights": true,
+  "stop_rule": "CPU≤4线程，预算300秒。名单、散列或数值异常停止。按图配对重抽2000次中央95%区间；事件图不足20不判群体方向。探索性，未校正多重比较。",
+  "kind": "research",
+  "seconds": 300
+}

@@ -1,0 +1,26 @@
+{
+  "protocol": "P03",
+  "parent": "20261230T191007Z-6b450b338d30",
+  "hypotheses": "F03A F08A F15A F15B F17B F19A F20B F21A F21B F23B F24B F25B F30A F30B",
+  "question": "F03A F08A F15A F15B F17B F19A F20B F21A F21B F23B F24B F25B F30A F30B 仅新增256图，800/1333。留存6层全槽及前128张第3层状态、前64张编码器输入；同前缀分数/同类NMS .7回填 ×25/50/75三层尾段配对。",
+  "baseline": "原 R50 e632da11 FP32 或原 RT-R50vd，冻结COCO标注及原顺序。",
+  "change": "仅新增256图，800/1333。留存6层全槽及前128张第3层状态、前64张编码器输入；同前缀分数/同类NMS .7回填 ×25/50/75三层尾段配对。",
+  "metric": "逐图全精度输出与槽号；第3层≥.1数稳定降序前半配75，后半25。",
+  "decision_rule": "仅完整名单和有限输出可用于后续，不在此选择方法。后续对照与方向单列。",
+  "inputs": {
+    "weights": "../data/model.pth",
+    "images": "../data/pval",
+    "ann": "../data/pann.json",
+    "split": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs/split.json",
+    "gate": "experiments/runs/20261230T191007Z-6b450b338d30/outputs/summary.json"
+  },
+  "parameters": {
+    "arm": "test"
+  },
+  "seed": 42,
+  "split": "E256 = COCO val2017 固定序 [256,512)",
+  "dataset": "COCO2017 仅开发，V4000禁止推理、选择和评价。",
+  "external_weights": true,
+  "stop_rule": "CPU≤4线程，预算1800秒。名单、散列或数值异常停止。按图配对重抽2000次中央95%区间；事件图不足20不判群体方向。探索性，未校正多重比较。",
+  "kind": "research"
+}

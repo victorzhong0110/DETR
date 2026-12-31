@@ -1,0 +1,38 @@
+{
+  "kind": "research",
+  "protocol": "N34",
+  "hypotheses": "F35A F35B",
+  "question": "F35A F35B 单图敏感性",
+  "seed": 42,
+  "split": "P128",
+  "dataset": "原COCO train2017开发探针，未用V4000。",
+  "baseline": "冻结原320候选，端点复核误差<.001点。",
+  "change": "核查锁分母两臂真实梯度与预测差，逐图删除复算五臂AP小。",
+  "metric": "核查锁分母两臂真实梯度与预测差，逐图删除复算五臂AP小。",
+  "decision_rule": "若两臂梯度完全相同则不归因。若逐图删除反号，原方向只作点估计。",
+  "stop_rule": "单线程180秒，任一汇总不符停止。事后敏感性诊断。",
+  "sources": {
+    "r48": "20261228T201819Z-c535523b0ec1",
+    "r320": "20261230T025652Z-c15ac490d458",
+    "r321": "20261230T025712Z-bdce3c7a4fcb",
+    "r322": "20261230T025732Z-cbe228d4973f",
+    "r323": "20261230T025750Z-36a3c21070fa",
+    "r312": "20261230T025414Z-3380cc957df0"
+  },
+  "inputs": {
+    "r48": "experiments/runs/20261228T201819Z-c535523b0ec1/outputs",
+    "r320": "experiments/runs/20261230T025652Z-c15ac490d458/outputs",
+    "r321": "experiments/runs/20261230T025712Z-bdce3c7a4fcb/outputs",
+    "r322": "experiments/runs/20261230T025732Z-cbe228d4973f/outputs",
+    "r323": "experiments/runs/20261230T025750Z-36a3c21070fa/outputs",
+    "r312": "experiments/runs/20261230T025414Z-3380cc957df0/outputs"
+  },
+  "arms": {
+    "base": 320,
+    "ignore": 321,
+    "background": 322,
+    "denom": 323,
+    "orig": 312
+  },
+  "parent": "20261230T025652Z-c15ac490d458"
+}

@@ -1,0 +1,30 @@
+{
+  "protocol": "N04",
+  "kind": "research",
+  "seed": 42,
+  "question": "F25B Q18A Q18B 开发集条件预测",
+  "hypotheses": "F25B Q18A Q18B",
+  "split": "D32",
+  "dataset": "COCO 2017 dev only, no V4000",
+  "baseline": "e62e346 M系列归档。沿用各自原图和名单。",
+  "change": "同图同覆盖目标、响应与随机及真值优先比较，复评APnc",
+  "metric": "同图同覆盖目标、响应与随机及真值优先比较，复评APnc",
+  "decision_rule": "响应总体命中及APnc均胜随机支持局部排序，同覆盖只作关联",
+  "stop_rule": "单线程180秒，断言失败停止，图重抽2000次95%区间跨零不判方向。事件图少于20仅限个案。探索性，无多重校正。",
+  "sources": {
+    "r234": "20261229T232835Z-19c96a3878cf",
+    "r4": "20261228T193550Z-e19f136dcbcf",
+    "r98": "20261229T031111Z-c521db2454e4",
+    "r103": "20261229T031147Z-0f25d554570b",
+    "r108": "20261229T031221Z-3612871cfab2",
+    "r246": "20261229T233228Z-7358c3f9be50"
+  },
+  "inputs": {
+    "r234": "experiments/runs/20261229T232835Z-19c96a3878cf/outputs",
+    "r4": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs",
+    "r98": "experiments/runs/20261229T031111Z-c521db2454e4/outputs",
+    "r103": "experiments/runs/20261229T031147Z-0f25d554570b/outputs",
+    "r108": "experiments/runs/20261229T031221Z-3612871cfab2/outputs",
+    "r246": "experiments/runs/20261229T233228Z-7358c3f9be50/outputs"
+  }
+}

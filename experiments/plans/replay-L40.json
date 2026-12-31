@@ -1,0 +1,34 @@
+{
+  "kind": "research",
+  "protocol": "L40",
+  "question": "F01、F03，追回者原始名次与几何回退槽的去向",
+  "baseline": "旧快照 ac2f2b8，按 sources 指定对照，同图或同状态配对，采用原事件原分母。",
+  "change": "追踪已配对代表的实际名次。按原 12 个 geometry 回退检查第3层对应槽在4至6层有无接管另一 GT 的全槽匹配。",
+  "dataset": "COCO 2017 仓库已封存输出或原核表事件，仅开发性分析，禁用 V4000 调参",
+  "split": "D256",
+  "seed": 42,
+  "metric": "追踪已配对代表的实际名次。按原 12 个 geometry 回退检查第3层对应槽在4至6层有无接管另一 GT 的全槽匹配。",
+  "decision_rule": "过半追回者确有原 51–100 匹配支持排名解释。未见换目标仅削弱直接接管的强说法，候选可能靠近邻居但未获配对。",
+  "stop_rule": "一轮 CPU 重放，单进程，预算 120 s，最多 2000 次按图重抽（配额置换10000，标签1000）。输入不一致或复核失败则停止此项，另立子运行。事件率不足100例或20个事件图不判群体。禁止用相近代理替代原指标。",
+  "falsification": "相反方向削弱对应的强预测。共因、弱干预、阈值未过或缺数据均保留未决。详见 docs/DETR-competing-hypotheses.md。",
+  "parent": "20261228T194417Z-802e864d276b",
+  "sources": {
+    "r13": "20261228T194417Z-802e864d276b",
+    "r34": "20261228T194616Z-f2f6c5c463f8",
+    "r14": "20261228T194419Z-9d13bcd6c50f",
+    "r32": "20261228T194607Z-c8c7565bf025",
+    "r33": "20261228T194612Z-0ba7cbb9e1e0",
+    "r35": "20261228T194621Z-863d4001f078",
+    "r36": "20261228T194625Z-3e4431e6cbee"
+  },
+  "inputs": {
+    "r13": "experiments/runs/20261228T194417Z-802e864d276b/outputs",
+    "r34": "experiments/runs/20261228T194616Z-f2f6c5c463f8/outputs",
+    "r14": "experiments/runs/20261228T194419Z-9d13bcd6c50f/outputs",
+    "r32": "experiments/runs/20261228T194607Z-c8c7565bf025/outputs",
+    "r33": "experiments/runs/20261228T194612Z-0ba7cbb9e1e0/outputs",
+    "r35": "experiments/runs/20261228T194621Z-863d4001f078/outputs",
+    "r36": "experiments/runs/20261228T194625Z-3e4431e6cbee/outputs"
+  },
+  "extension": "补充性探索，种子42，不作确认性推断。"
+}

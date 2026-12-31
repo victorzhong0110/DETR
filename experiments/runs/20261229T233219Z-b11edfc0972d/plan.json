@@ -1,0 +1,38 @@
+{
+  "kind": "research",
+  "protocol": "M17",
+  "question": "F20A F20B F21A F21B 未决预测的追加判别",
+  "hypotheses": "F20A F20B F21A F21B",
+  "baseline": "56ef8ca 既有分组与归档对照。固定同一图、输出或状态，单独检验指定差异。",
+  "change": "四格重算普通目标APnc，记录新增IoU、强误报与重复数。1000次同图权重重抽，保留完整序列。",
+  "dataset": "COCO 2017 归档预测与标注。只用开发数据，不使用 V4000。",
+  "split": "D64 原图。普通目标，APnc仅作无crowd敏感性分析。",
+  "seed": 42,
+  "metric": "四格重算普通目标APnc，记录新增IoU、强误报与重复数。1000次同图权重重抽，保留完整序列。",
+  "decision_rule": "先核对覆盖四格。强误报增且AP50nc下降支持宽松损伤。新增过半低于0.6且AP75nc跌幅更大支持严格损伤。分组查同类覆盖差及APnc交互，跨零不归因。",
+  "stop_rule": "单线程 CPU，每个协议最多 180 秒。原件、对齐或基线校验失败立即停止并保留，不填补。稀少事件（分母不足100或事件图不足20）只报告局部读数。探索性，不作总体显著性结论。",
+  "falsification": "反向结果削弱该预测。代理不能直接裁决原协议，强度不足或跨零保留未决。",
+  "parent": "20261229T232835Z-19c96a3878cf",
+  "sources": {
+    "r234": "20261229T232835Z-19c96a3878cf",
+    "r4": "20261228T193550Z-e19f136dcbcf",
+    "r126": "20261229T031408Z-cf7b1e8d5d33",
+    "r47": "20261228T201806Z-93b9474fb853",
+    "r53": "20261228T201954Z-fe45fc6fe10c",
+    "r115": "20261229T031258Z-b649a58d35d4",
+    "r118": "20261229T031313Z-646da9ec321f",
+    "r122": "20261229T031329Z-2908b45cb8e3",
+    "r124": "20261229T031339Z-581f885e6a8a"
+  },
+  "inputs": {
+    "r234": "experiments/runs/20261229T232835Z-19c96a3878cf/outputs",
+    "r4": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs",
+    "r126": "experiments/runs/20261229T031408Z-cf7b1e8d5d33/outputs",
+    "r47": "experiments/runs/20261228T201806Z-93b9474fb853/outputs",
+    "r53": "experiments/runs/20261228T201954Z-fe45fc6fe10c/outputs",
+    "r115": "experiments/runs/20261229T031258Z-b649a58d35d4/outputs",
+    "r118": "experiments/runs/20261229T031313Z-646da9ec321f/outputs",
+    "r122": "experiments/runs/20261229T031329Z-2908b45cb8e3/outputs",
+    "r124": "experiments/runs/20261229T031339Z-581f885e6a8a/outputs"
+  }
+}

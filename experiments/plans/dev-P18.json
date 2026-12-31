@@ -1,0 +1,25 @@
+{
+  "protocol": "P18",
+  "parent": "20261230T192407Z-cb6298f7c500",
+  "hypotheses": "F03A F08A F15A F15B F17B F19A F20B F21A F21B Q15A",
+  "question": "F03A F08A F15A F15B F17B F19A F20B F21A F21B Q15A 只前向H488，沿用P03候选与配额六臂，同一模型与输入尺寸。只存六层和配额臂，前缀干预不扩样。",
+  "baseline": "原 R50 e632da11 FP32 或原 RT-R50vd，冻结COCO标注及原顺序。",
+  "change": "只前向H488，沿用P03候选与配额六臂，同一模型与输入尺寸。只存六层和配额臂，前缀干预不扩样。",
+  "metric": "原始六层预测、配额三个K两规则",
+  "decision_rule": "只接受488张完整，数值有限，追加方向判据同P11，分开报扩样端点。",
+  "inputs": {
+    "ann": "experiments/runs/20261230T192407Z-cb6298f7c500/outputs/extra.json",
+    "images": "../data/20261230T192407Z-cb6298f7c500",
+    "split": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs/split.json",
+    "weights": "../data/model.pth"
+  },
+  "parameters": {
+    "arm": "test"
+  },
+  "seed": 42,
+  "split": "原开发序[512,1000) H488",
+  "dataset": "COCO2017 仅开发，V4000禁止推理、选择和评价。",
+  "external_weights": true,
+  "stop_rule": "CPU≤4线程，预算1800秒。名单、散列或数值异常停止。按图配对重抽2000次中央95%区间；事件图不足20不判群体方向。探索性，未校正多重比较。",
+  "kind": "research"
+}

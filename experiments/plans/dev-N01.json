@@ -1,0 +1,20 @@
+{
+  "protocol": "N01",
+  "kind": "research",
+  "seed": 42,
+  "question": "F42A Q24A 开发集条件预测",
+  "hypotheses": "F42A Q24A",
+  "split": "P128",
+  "dataset": "COCO 2017 dev only, no V4000",
+  "baseline": "e62e346 M系列归档。沿用各自原图和名单。",
+  "change": "换入出目标按候选数过零分类",
+  "metric": "换入出目标按候选数过零分类",
+  "decision_rule": "若全部换入均由无到有则削弱纯重复，否则只报告",
+  "stop_rule": "单线程180秒，断言失败停止，图重抽2000次95%区间跨零不判方向。事件图少于20仅限个案。探索性，无多重校正。",
+  "sources": {
+    "r231": "20261229T232800Z-a4f9e07132c7"
+  },
+  "inputs": {
+    "r231": "experiments/runs/20261229T232800Z-a4f9e07132c7/outputs"
+  }
+}

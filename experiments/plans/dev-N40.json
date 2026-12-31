@@ -1,0 +1,23 @@
+{
+  "protocol": "N40",
+  "hypotheses": "F37A",
+  "question": "F37A 开发集边界核查",
+  "kind": "research",
+  "baseline": "R50 e632da11 800/1333，最优指派",
+  "dataset": "COCO train2017，原subset，T128索引0–127，P128索引512–639，不触碰V4000。",
+  "split": "T128 / P128",
+  "seed": 42,
+  "parameters": {
+    "arm": "alt"
+  },
+  "inputs": {
+    "weights": "../data/model.pth",
+    "pics": "../data/pics/train",
+    "subset": "../data/subset.json"
+  },
+  "external_weights": true,
+  "change": "重建800隐藏态，原T128后96图24批与P128，沿用N21阈值及改配。",
+  "metric": "整头与偏置分别相对探针余弦差，批配对重抽2000次",
+  "decision_rule": "至少20改配批且整头区间全正支持局部预测，全负削弱。偏置仅对照。",
+  "stop_rule": "CPU 4线程900秒，原件或形状错误停止。"
+}

@@ -1,0 +1,28 @@
+{
+  "protocol": "N38",
+  "kind": "research",
+  "seed": 42,
+  "question": "F25B 开发集边界核查",
+  "hypotheses": "F25B",
+  "split": "D32",
+  "dataset": "COCO 2017 dev only, no V4000",
+  "baseline": "R50 e632da11 原图原权重核验。末层最大绝对误差<.002且100槽类别一致。",
+  "change": "第2–5层各更新30%。核心及同数近邻按奇偶层各更新两次，远端同数对照交换时相，余位固定。第6层共用原近邻表。四格配对。",
+  "metric": "两同步相位平均减两异步相位平均，APnc与小目标命中",
+  "decision_rule": "两核心相位均同向且均差>1点并增加小目标命中支持同步，反向削弱。D32仅条件筛查，核心为空无对比，不外推。",
+  "stop_rule": "4 CPU线程，180秒，基线断言失败即停。只判D32方向。",
+  "sources": {
+    "r4": "20261228T193550Z-e19f136dcbcf",
+    "r9": "20261228T193721Z-5d73740b9e10",
+    "r10": "20261228T193744Z-57cdbf28ebe3",
+    "r234": "20261229T232835Z-19c96a3878cf"
+  },
+  "inputs": {
+    "r4": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs",
+    "r9": "experiments/runs/20261228T193721Z-5d73740b9e10/outputs",
+    "r10": "experiments/runs/20261228T193744Z-57cdbf28ebe3/outputs",
+    "r234": "experiments/runs/20261229T232835Z-19c96a3878cf/outputs",
+    "images": "../data/images",
+    "weights": "../data/model.pth"
+  }
+}

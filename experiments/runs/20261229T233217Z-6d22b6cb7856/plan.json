@@ -1,0 +1,40 @@
+{
+  "kind": "research",
+  "protocol": "M16",
+  "question": "F19A Q15A 未决预测的追加判别",
+  "hypotheses": "F19A Q15A",
+  "baseline": "56ef8ca 既有分组与归档对照。固定同一图、输出或状态，单独检验指定差异。",
+  "change": "按第三层相同K内被同类0.7 NMS删除数分上下各32图，计算末层规则差。",
+  "dataset": "COCO 2017 归档预测与标注。只用开发数据，不使用 V4000。",
+  "split": "D64 原图。普通目标，APnc仅作无crowd敏感性分析。",
+  "seed": 42,
+  "metric": "按第三层相同K内被同类0.7 NMS删除数分上下各32图，计算末层规则差。",
+  "decision_rule": "K25净收益集中高冗余组且超过低组仅支持样本内预测。高低反向则削弱。事件少不外推。",
+  "stop_rule": "单线程 CPU，每个协议最多 180 秒。原件、对齐或基线校验失败立即停止并保留，不填补。稀少事件（分母不足100或事件图不足20）只报告局部读数。探索性，不作总体显著性结论。",
+  "falsification": "反向结果削弱该预测。代理不能直接裁决原协议，强度不足或跨零保留未决。",
+  "parent": "20261229T232835Z-19c96a3878cf",
+  "sources": {
+    "r234": "20261229T232835Z-19c96a3878cf",
+    "r4": "20261228T193550Z-e19f136dcbcf",
+    "r92": "20261229T030711Z-5e1760fcaa7a",
+    "r126": "20261229T031408Z-cf7b1e8d5d33",
+    "r47": "20261228T201806Z-93b9474fb853",
+    "r53": "20261228T201954Z-fe45fc6fe10c",
+    "r115": "20261229T031258Z-b649a58d35d4",
+    "r118": "20261229T031313Z-646da9ec321f",
+    "r122": "20261229T031329Z-2908b45cb8e3",
+    "r124": "20261229T031339Z-581f885e6a8a"
+  },
+  "inputs": {
+    "r234": "experiments/runs/20261229T232835Z-19c96a3878cf/outputs",
+    "r4": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs",
+    "r92": "experiments/runs/20261229T030711Z-5e1760fcaa7a/outputs",
+    "r126": "experiments/runs/20261229T031408Z-cf7b1e8d5d33/outputs",
+    "r47": "experiments/runs/20261228T201806Z-93b9474fb853/outputs",
+    "r53": "experiments/runs/20261228T201954Z-fe45fc6fe10c/outputs",
+    "r115": "experiments/runs/20261229T031258Z-b649a58d35d4/outputs",
+    "r118": "experiments/runs/20261229T031313Z-646da9ec321f/outputs",
+    "r122": "experiments/runs/20261229T031329Z-2908b45cb8e3/outputs",
+    "r124": "experiments/runs/20261229T031339Z-581f885e6a8a/outputs"
+  }
+}

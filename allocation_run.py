@@ -1,0 +1,4 @@
+from continue_study import *
+def ev(d):return next((d/'outputs').glob('events*.jsonl'))
+inputs=dict(top=ev(Path('../repo/experiments/runs/20261228T201806Z-93b9474fb853')),distinct=ev(Path('../repo/experiments/runs/20261228T201954Z-fe45fc6fe10c')),neighbor=ev(old('neighbors')),budget=ev(old('denseK')))
+execute('budgetReplay','allocation.py','E05 Does allocating K by density explain extra hits beyond random allocation, versus previous K50?', 'hit delta pp, original pair damage, wins/losses, image bootstrap and balanced random budgets','1pp and lower damage; require lower bound >0 for directional stability. Bootstrap is conditional on fixed allocation, no reselection','10000 paired image draws + 10000 balanced random 32/32 draws. No forward',inputs,old('neighbors').name,baseline='D64 Top50 / Distinct50 / shuffled K25+75',split='D64 417 GT')

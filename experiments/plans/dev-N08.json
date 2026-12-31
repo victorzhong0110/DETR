@@ -1,0 +1,36 @@
+{
+  "protocol": "N08",
+  "kind": "research",
+  "seed": 42,
+  "question": "Q38A Q38B F20B 开发集条件预测",
+  "hypotheses": "Q38A Q38B F20B",
+  "split": "D64",
+  "dataset": "COCO 2017 dev only, no V4000",
+  "baseline": "e62e346 M系列归档。沿用各自原图和名单。",
+  "change": "固定类权后分尺寸统计分数配额相对固定的宽严召回",
+  "metric": "固定类权后分尺寸统计分数配额相对固定的宽严召回",
+  "decision_rule": "类别宏均值反号仅支持构成敏感性，不推原论文",
+  "stop_rule": "单线程180秒，断言失败停止，图重抽2000次95%区间跨零不判方向。事件图少于20仅限个案。探索性，无多重校正。",
+  "sources": {
+    "r234": "20261229T232835Z-19c96a3878cf",
+    "r4": "20261228T193550Z-e19f136dcbcf",
+    "r47": "20261228T201806Z-93b9474fb853",
+    "r53": "20261228T201954Z-fe45fc6fe10c",
+    "r115": "20261229T031258Z-b649a58d35d4",
+    "r118": "20261229T031313Z-646da9ec321f",
+    "r122": "20261229T031329Z-2908b45cb8e3",
+    "r124": "20261229T031339Z-581f885e6a8a",
+    "r126": "20261229T031408Z-cf7b1e8d5d33"
+  },
+  "inputs": {
+    "r234": "experiments/runs/20261229T232835Z-19c96a3878cf/outputs",
+    "r4": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs",
+    "r47": "experiments/runs/20261228T201806Z-93b9474fb853/outputs",
+    "r53": "experiments/runs/20261228T201954Z-fe45fc6fe10c/outputs",
+    "r115": "experiments/runs/20261229T031258Z-b649a58d35d4/outputs",
+    "r118": "experiments/runs/20261229T031313Z-646da9ec321f/outputs",
+    "r122": "experiments/runs/20261229T031329Z-2908b45cb8e3/outputs",
+    "r124": "experiments/runs/20261229T031339Z-581f885e6a8a/outputs",
+    "r126": "experiments/runs/20261229T031408Z-cf7b1e8d5d33/outputs"
+  }
+}

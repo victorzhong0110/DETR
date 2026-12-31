@@ -1,0 +1,1281 @@
+{"at": "2026-12-29T16:09:26.971169+00:00", "phase": "begin", "rank": 0, "epoch": null, "protocol": "L02", "sources": {"r22": "20261228T194535Z-9626cf03d142", "r24": "20261228T194540Z-052065de08a0", "r25": "20261228T194542Z-0600a0e9d6d7", "r26": "20261228T194545Z-7416233ac0fc", "r27": "20261228T194547Z-cf3e44129d80", "r28": "20261228T194549Z-ccd7f5d7c527", "r29": "20261228T194554Z-35f34092c86d", "r30": "20261228T194559Z-480372456c5b", "r31": "20261228T194603Z-6033e6aaead6"}}
+{"at": "2026-12-29T16:09:26.975215+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 0, "changed": 1, "perGT": 0.14440316652910923}
+{"at": "2026-12-29T16:09:26.975430+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 1, "changed": 1, "perGT": 0.44101904729688}
+{"at": "2026-12-29T16:09:26.975531+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 2, "changed": 1, "perGT": 1.0253186950351958}
+{"at": "2026-12-29T16:09:26.975621+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 3, "changed": 1, "perGT": 0.4710561518150431}
+{"at": "2026-12-29T16:09:26.975734+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 4, "changed": 1, "perGT": 0.30326419714404373}
+{"at": "2026-12-29T16:09:26.975824+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 5, "changed": 1, "perGT": 0.04964340252137589}
+{"at": "2026-12-29T16:09:26.975909+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 6, "changed": 1, "perGT": 0.9184893510823313}
+{"at": "2026-12-29T16:09:26.976131+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 7, "changed": 1, "perGT": 0.06757602222672965}
+{"at": "2026-12-29T16:09:26.976244+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 8, "changed": 1, "perGT": 1.7227603284333894}
+{"at": "2026-12-29T16:09:26.976346+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 9, "changed": 1, "perGT": 0.16829932885774923}
+{"at": "2026-12-29T16:09:26.976476+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 10, "changed": 1, "perGT": 0.12482856624876604}
+{"at": "2026-12-29T16:09:26.976564+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 11, "changed": 1, "perGT": 0.020762920935309737}
+{"at": "2026-12-29T16:09:26.976646+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 12, "changed": 1, "perGT": 0.005151609942352309}
+{"at": "2026-12-29T16:09:26.976771+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 13, "changed": 1, "perGT": 0.12379307980561727}
+{"at": "2026-12-29T16:09:26.976854+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 14, "changed": 1, "perGT": 0.03112419498616248}
+{"at": "2026-12-29T16:09:26.976931+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 15, "changed": 1, "perGT": 0.12765688287331045}
+{"at": "2026-12-29T16:09:26.977007+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 16, "changed": 1, "perGT": 0.9755281108848282}
+{"at": "2026-12-29T16:09:26.977084+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 17, "changed": 1, "perGT": 0.4884101758071022}
+{"at": "2026-12-29T16:09:26.977160+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 18, "changed": 1, "perGT": 1.1151386642841157}
+{"at": "2026-12-29T16:09:26.977238+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 19, "changed": 1, "perGT": 2.6123948069684872}
+{"at": "2026-12-29T16:09:26.977316+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 20, "changed": 1, "perGT": 0.01145371858797617}
+{"at": "2026-12-29T16:09:26.977392+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 21, "changed": 1, "perGT": 0.31995678124478566}
+{"at": "2026-12-29T16:09:26.977467+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 22, "changed": 1, "perGT": 0.5093873539005198}
+{"at": "2026-12-29T16:09:26.977544+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 23, "changed": 1, "perGT": 0.44499470083003523}
+{"at": "2026-12-29T16:09:26.977619+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 24, "changed": 1, "perGT": 1.3145829973332468}
+{"at": "2026-12-29T16:09:26.978836+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 25, "changed": 1, "perGT": 0.2998555492467494}
+{"at": "2026-12-29T16:09:26.978954+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 26, "changed": 1, "perGT": 0.035486133114198015}
+{"at": "2026-12-29T16:09:26.979223+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 27, "changed": 1, "perGT": 0.4748710747862521}
+{"at": "2026-12-29T16:09:26.979333+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 28, "changed": 1, "perGT": 0.6034777207696731}
+{"at": "2026-12-29T16:09:26.979417+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 29, "changed": 1, "perGT": 0.16624006605005803}
+{"at": "2026-12-29T16:09:26.979497+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 30, "changed": 1, "perGT": 0.057839218862691055}
+{"at": "2026-12-29T16:09:26.979573+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 31, "changed": 1, "perGT": 0.1353532727620923}
+{"at": "2026-12-29T16:09:26.979685+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 32, "changed": 1, "perGT": 0.05232422454044716}
+{"at": "2026-12-29T16:09:26.979776+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 33, "changed": 1, "perGT": 0.10492397336674042}
+{"at": "2026-12-29T16:09:26.979855+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 34, "changed": 1, "perGT": 0.043343060955095325}
+{"at": "2026-12-29T16:09:26.979932+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 35, "changed": 1, "perGT": 0.648687689039475}
+{"at": "2026-12-29T16:09:26.980115+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 36, "changed": 1, "perGT": 0.01094442632321524}
+{"at": "2026-12-29T16:09:26.980211+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 37, "changed": 1, "perGT": 1.0417744667361184}
+{"at": "2026-12-29T16:09:26.980290+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 38, "changed": 1, "perGT": 0.7717608318050679}
+{"at": "2026-12-29T16:09:26.980383+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 39, "changed": 1, "perGT": 0.9992101380193434}
+{"at": "2026-12-29T16:09:26.980513+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 40, "changed": 1, "perGT": 0.058642909753800154}
+{"at": "2026-12-29T16:09:26.980596+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 41, "changed": 1, "perGT": 0.04223539086929229}
+{"at": "2026-12-29T16:09:26.980756+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 42, "changed": 1, "perGT": 3.1982027639800457}
+{"at": "2026-12-29T16:09:26.980852+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 43, "changed": 1, "perGT": 0.2510286523134262}
+{"at": "2026-12-29T16:09:26.980933+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 44, "changed": 1, "perGT": 0.3457059852364388}
+{"at": "2026-12-29T16:09:26.981411+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 45, "changed": 1, "perGT": 1.0100276011242872}
+{"at": "2026-12-29T16:09:26.981513+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 46, "changed": 1, "perGT": 0.9694390469789784}
+{"at": "2026-12-29T16:09:26.981590+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 47, "changed": 1, "perGT": 0.15639878591348655}
+{"at": "2026-12-29T16:09:26.981727+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 48, "changed": 1, "perGT": 0.877648049467763}
+{"at": "2026-12-29T16:09:26.981919+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 49, "changed": 1, "perGT": 1.404146130749068}
+{"at": "2026-12-29T16:09:26.982018+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 50, "changed": 1, "perGT": 0.2332886996852368}
+{"at": "2026-12-29T16:09:26.982099+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 51, "changed": 1, "perGT": 1.1897156533389328}
+{"at": "2026-12-29T16:09:26.982178+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 52, "changed": 1, "perGT": 0.05262471918186584}
+{"at": "2026-12-29T16:09:26.982271+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 53, "changed": 1, "perGT": 0.12545794565634338}
+{"at": "2026-12-29T16:09:26.982350+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 54, "changed": 1, "perGT": 1.0619784782706247}
+{"at": "2026-12-29T16:09:26.982429+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 55, "changed": 1, "perGT": 0.009501839458177841}
+{"at": "2026-12-29T16:09:26.982507+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 56, "changed": 1, "perGT": 0.024711331181322294}
+{"at": "2026-12-29T16:09:26.982586+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 57, "changed": 1, "perGT": 0.09103066812619431}
+{"at": "2026-12-29T16:09:26.982694+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 58, "changed": 1, "perGT": 0.28097596835613814}
+{"at": "2026-12-29T16:09:26.982781+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 59, "changed": 1, "perGT": 0.019097666349622955}
+{"at": "2026-12-29T16:09:26.982860+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 60, "changed": 1, "perGT": 0.8724677441208586}
+{"at": "2026-12-29T16:09:26.982941+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 61, "changed": 1, "perGT": 0.18891594352792396}
+{"at": "2026-12-29T16:09:26.983017+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 62, "changed": 1, "perGT": 1.3173548734991174}
+{"at": "2026-12-29T16:09:26.983094+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 63, "changed": 1, "perGT": 0.22306942180097877}
+{"at": "2026-12-29T16:09:26.983174+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 64, "changed": 1, "perGT": 0.2787134640455733}
+{"at": "2026-12-29T16:09:26.983251+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 65, "changed": 1, "perGT": 0.03622102555450191}
+{"at": "2026-12-29T16:09:26.984796+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 66, "changed": 1, "perGT": 0.7769273118068547}
+{"at": "2026-12-29T16:09:26.984927+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 67, "changed": 1, "perGT": 0.02997094712336512}
+{"at": "2026-12-29T16:09:26.985018+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 68, "changed": 1, "perGT": 0.024517818174011552}
+{"at": "2026-12-29T16:09:26.985101+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 69, "changed": 1, "perGT": 0.0058792924279842396}
+{"at": "2026-12-29T16:09:26.985179+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 70, "changed": 1, "perGT": 0.25751332628237034}
+{"at": "2026-12-29T16:09:26.985260+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 71, "changed": 2, "perGT": 0.024232566775182818}
+{"at": "2026-12-29T16:09:26.985339+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 72, "changed": 1, "perGT": 0.0197736820588732}
+{"at": "2026-12-29T16:09:26.985417+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 73, "changed": 1, "perGT": 0.2434453972170374}
+{"at": "2026-12-29T16:09:26.985493+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 74, "changed": 1, "perGT": 1.8457530258071415}
+{"at": "2026-12-29T16:09:26.985570+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 75, "changed": 1, "perGT": 1.0527527653935476}
+{"at": "2026-12-29T16:09:26.985648+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 76, "changed": 1, "perGT": 0.011350671493346454}
+{"at": "2026-12-29T16:09:26.985776+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 77, "changed": 1, "perGT": 1.1816803266804565}
+{"at": "2026-12-29T16:09:26.985855+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 78, "changed": 1, "perGT": 0.00874613848335315}
+{"at": "2026-12-29T16:09:26.985936+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 79, "changed": 4, "perGT": 0.011992993246266792}
+{"at": "2026-12-29T16:09:26.986011+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 80, "changed": 1, "perGT": 0.41162824510088036}
+{"at": "2026-12-29T16:09:26.986101+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 81, "changed": 1, "perGT": 0.19423470600921888}
+{"at": "2026-12-29T16:09:26.986177+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 82, "changed": 1, "perGT": 0.6714779449885677}
+{"at": "2026-12-29T16:09:26.986253+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 83, "changed": 1, "perGT": 0.22656096347554566}
+{"at": "2026-12-29T16:09:26.986329+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 85, "changed": 1, "perGT": 0.5439102641319664}
+{"at": "2026-12-29T16:09:26.986403+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 86, "changed": 1, "perGT": 0.006398657834544963}
+{"at": "2026-12-29T16:09:26.986478+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 87, "changed": 1, "perGT": 0.6221942792414972}
+{"at": "2026-12-29T16:09:26.986554+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 88, "changed": 1, "perGT": 0.021045743788416615}
+{"at": "2026-12-29T16:09:26.986630+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 89, "changed": 1, "perGT": 0.793111892818203}
+{"at": "2026-12-29T16:09:26.986736+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 90, "changed": 1, "perGT": 0.12401618486805255}
+{"at": "2026-12-29T16:09:26.986818+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 91, "changed": 1, "perGT": 0.012567316695836439}
+{"at": "2026-12-29T16:09:26.986896+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 92, "changed": 1, "perGT": 0.14670125062108497}
+{"at": "2026-12-29T16:09:26.986973+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 93, "changed": 1, "perGT": 0.3465056869283316}
+{"at": "2026-12-29T16:09:26.987049+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 94, "changed": 1, "perGT": 0.0014750917860415491}
+{"at": "2026-12-29T16:09:26.987156+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 95, "changed": 1, "perGT": 0.5211085130175253}
+{"at": "2026-12-29T16:09:26.987235+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 96, "changed": 1, "perGT": 0.6816878197316871}
+{"at": "2026-12-29T16:09:26.987310+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 97, "changed": 1, "perGT": 0.8963321496623684}
+{"at": "2026-12-29T16:09:26.987402+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 98, "changed": 1, "perGT": 0.6341211004052525}
+{"at": "2026-12-29T16:09:26.987503+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 99, "changed": 1, "perGT": 0.5635257289554048}
+{"at": "2026-12-29T16:09:26.987580+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 100, "changed": 1, "perGT": 0.3586364283129946}
+{"at": "2026-12-29T16:09:26.987675+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 101, "changed": 1, "perGT": 0.9654908001240283}
+{"at": "2026-12-29T16:09:26.987756+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 102, "changed": 1, "perGT": 0.23554129429506077}
+{"at": "2026-12-29T16:09:26.987831+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 103, "changed": 1, "perGT": 0.06957242957632914}
+{"at": "2026-12-29T16:09:26.988265+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 104, "changed": 1, "perGT": 0.014483032863978451}
+{"at": "2026-12-29T16:09:26.988364+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 105, "changed": 1, "perGT": 0.9202820490087706}
+{"at": "2026-12-29T16:09:26.988485+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 106, "changed": 1, "perGT": 0.2903869442317806}
+{"at": "2026-12-29T16:09:26.988573+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 107, "changed": 1, "perGT": 0.046098459384282364}
+{"at": "2026-12-29T16:09:26.988686+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 108, "changed": 1, "perGT": 0.004373996998999985}
+{"at": "2026-12-29T16:09:26.988776+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 110, "changed": 1, "perGT": 0.04132143506256014}
+{"at": "2026-12-29T16:09:26.988860+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 111, "changed": 1, "perGT": 0.038840575879172334}
+{"at": "2026-12-29T16:09:26.988939+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 112, "changed": 1, "perGT": 0.03327733808213651}
+{"at": "2026-12-29T16:09:26.989015+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 113, "changed": 1, "perGT": 0.00014966741257538274}
+{"at": "2026-12-29T16:09:26.989091+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 114, "changed": 1, "perGT": 0.01699704713094885}
+{"at": "2026-12-29T16:09:26.989173+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 115, "changed": 1, "perGT": 0.08199340248878073}
+{"at": "2026-12-29T16:09:26.989928+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 116, "changed": 1, "perGT": 0.267143646469151}
+{"at": "2026-12-29T16:09:26.990020+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 117, "changed": 1, "perGT": 1.1457359733721972}
+{"at": "2026-12-29T16:09:26.990104+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 118, "changed": 1, "perGT": 0.19068682679954918}
+{"at": "2026-12-29T16:09:26.990236+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 119, "changed": 1, "perGT": 0.0011500856679980132}
+{"at": "2026-12-29T16:09:26.990316+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 120, "changed": 1, "perGT": 0.12297742951364832}
+{"at": "2026-12-29T16:09:26.990393+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 121, "changed": 1, "perGT": 0.0006111422185774984}
+{"at": "2026-12-29T16:09:26.990472+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 122, "changed": 1, "perGT": 0.904266274647693}
+{"at": "2026-12-29T16:09:26.990550+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 123, "changed": 1, "perGT": 0.029359647663717015}
+{"at": "2026-12-29T16:09:26.990626+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 124, "changed": 1, "perGT": 1.0591102999342141}
+{"at": "2026-12-29T16:09:26.990736+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 125, "changed": 1, "perGT": 1.0390101835594483}
+{"at": "2026-12-29T16:09:26.990822+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 126, "changed": 1, "perGT": 0.6064585135943723}
+{"at": "2026-12-29T16:09:26.990901+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 127, "changed": 1, "perGT": 0.08503189242285458}
+{"at": "2026-12-29T16:09:26.990978+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 128, "changed": 1, "perGT": 0.005917457026827222}
+{"at": "2026-12-29T16:09:26.991053+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 129, "changed": 2, "perGT": 0.03004316635359583}
+{"at": "2026-12-29T16:09:26.991722+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 130, "changed": 2, "perGT": 0.010905698242067885}
+{"at": "2026-12-29T16:09:26.991823+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 131, "changed": 1, "perGT": 0.15717226234027493}
+{"at": "2026-12-29T16:09:26.991904+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 132, "changed": 1, "perGT": 0.5661777500819412}
+{"at": "2026-12-29T16:09:26.992122+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 133, "changed": 1, "perGT": 0.3604137576434887}
+{"at": "2026-12-29T16:09:26.992223+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 134, "changed": 1, "perGT": 0.795327515712394}
+{"at": "2026-12-29T16:09:26.992305+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 135, "changed": 1, "perGT": 0.06612879372185887}
+{"at": "2026-12-29T16:09:26.992382+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 136, "changed": 1, "perGT": 1.33883055425812}
+{"at": "2026-12-29T16:09:26.992821+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 137, "changed": 1, "perGT": 0.9963370888968237}
+{"at": "2026-12-29T16:09:26.992931+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 138, "changed": 1, "perGT": 1.5475786046083506}
+{"at": "2026-12-29T16:09:26.993024+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 139, "changed": 1, "perGT": 1.0636974172537874}
+{"at": "2026-12-29T16:09:26.993100+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 140, "changed": 1, "perGT": 0.9130380870373718}
+{"at": "2026-12-29T16:09:26.993175+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 141, "changed": 1, "perGT": 2.040432992425431}
+{"at": "2026-12-29T16:09:26.993252+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 142, "changed": 1, "perGT": 0.03937246496545299}
+{"at": "2026-12-29T16:09:26.993328+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 143, "changed": 1, "perGT": 1.091808254949497}
+{"at": "2026-12-29T16:09:26.993403+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 144, "changed": 1, "perGT": 0.9501400763803494}
+{"at": "2026-12-29T16:09:26.993479+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 145, "changed": 1, "perGT": 0.3499469275030229}
+{"at": "2026-12-29T16:09:26.993557+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 146, "changed": 1, "perGT": 0.024108786795920878}
+{"at": "2026-12-29T16:09:26.993635+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 147, "changed": 1, "perGT": 0.009128975197050693}
+{"at": "2026-12-29T16:09:26.993758+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 148, "changed": 1, "perGT": 0.520109045489491}
+{"at": "2026-12-29T16:09:26.993842+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 149, "changed": 1, "perGT": 0.01681752681910531}
+{"at": "2026-12-29T16:09:26.993918+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 150, "changed": 1, "perGT": 0.8853575535040736}
+{"at": "2026-12-29T16:09:26.993995+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 151, "changed": 1, "perGT": 0.43607194543058814}
+{"at": "2026-12-29T16:09:26.994072+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 152, "changed": 1, "perGT": 0.16220981011960234}
+{"at": "2026-12-29T16:09:26.994147+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 153, "changed": 1, "perGT": 0.011661426834585598}
+{"at": "2026-12-29T16:09:26.994224+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 154, "changed": 1, "perGT": 0.3201857959457044}
+{"at": "2026-12-29T16:09:26.994299+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 155, "changed": 1, "perGT": 1.3949851781797273}
+{"at": "2026-12-29T16:09:26.994375+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 156, "changed": 1, "perGT": 1.0423430586271802}
+{"at": "2026-12-29T16:09:26.994450+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 157, "changed": 1, "perGT": 0.8878367725592204}
+{"at": "2026-12-29T16:09:26.994524+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 158, "changed": 1, "perGT": 1.0185728105357077}
+{"at": "2026-12-29T16:09:26.994603+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 159, "changed": 1, "perGT": 0.038381627573606636}
+{"at": "2026-12-29T16:09:26.995791+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 160, "changed": 1, "perGT": 0.014647620287563612}
+{"at": "2026-12-29T16:09:26.995924+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 161, "changed": 1, "perGT": 0.45072498685606277}
+{"at": "2026-12-29T16:09:26.996028+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 162, "changed": 1, "perGT": 1.0119906532169007}
+{"at": "2026-12-29T16:09:26.996131+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 163, "changed": 1, "perGT": 0.04616634587803636}
+{"at": "2026-12-29T16:09:26.996214+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 164, "changed": 1, "perGT": 0.007911007167789919}
+{"at": "2026-12-29T16:09:26.996293+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 165, "changed": 1, "perGT": 0.019736044433244615}
+{"at": "2026-12-29T16:09:26.996381+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 167, "changed": 1, "perGT": 0.07154616002715031}
+{"at": "2026-12-29T16:09:26.996502+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 168, "changed": 1, "perGT": 0.6752043744048031}
+{"at": "2026-12-29T16:09:26.996586+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 169, "changed": 1, "perGT": 0.48166098945172475}
+{"at": "2026-12-29T16:09:26.996694+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 170, "changed": 1, "perGT": 0.900042781548489}
+{"at": "2026-12-29T16:09:26.996785+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 171, "changed": 1, "perGT": 0.0459428269991875}
+{"at": "2026-12-29T16:09:26.996863+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 172, "changed": 1, "perGT": 0.7763529981450348}
+{"at": "2026-12-29T16:09:26.996939+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 173, "changed": 1, "perGT": 1.7038548311689468}
+{"at": "2026-12-29T16:09:26.997015+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 174, "changed": 1, "perGT": 0.8366355950279818}
+{"at": "2026-12-29T16:09:26.997092+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 175, "changed": 1, "perGT": 0.022034613761260147}
+{"at": "2026-12-29T16:09:26.997169+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 176, "changed": 1, "perGT": 0.9205514092901756}
+{"at": "2026-12-29T16:09:26.997245+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 177, "changed": 1, "perGT": 0.005269679503015823}
+{"at": "2026-12-29T16:09:26.997321+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 178, "changed": 1, "perGT": 0.15959185505503903}
+{"at": "2026-12-29T16:09:26.997398+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 179, "changed": 1, "perGT": 0.06879228727680697}
+{"at": "2026-12-29T16:09:26.997472+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 180, "changed": 1, "perGT": 0.2474962557581628}
+{"at": "2026-12-29T16:09:26.997559+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 181, "changed": 2, "perGT": 0.003873536634587893}
+{"at": "2026-12-29T16:09:26.997637+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 182, "changed": 1, "perGT": 0.8056400631716549}
+{"at": "2026-12-29T16:09:27.000114+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 183, "changed": 1, "perGT": 0.030350968948952506}
+{"at": "2026-12-29T16:09:27.000242+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 184, "changed": 1, "perGT": 0.2503577034156237}
+{"at": "2026-12-29T16:09:27.000332+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 185, "changed": 1, "perGT": 0.08431914795355056}
+{"at": "2026-12-29T16:09:27.000418+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 186, "changed": 1, "perGT": 0.0514868438245486}
+{"at": "2026-12-29T16:09:27.000543+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 187, "changed": 1, "perGT": 0.606688553986235}
+{"at": "2026-12-29T16:09:27.000643+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 188, "changed": 1, "perGT": 0.9190298048100551}
+{"at": "2026-12-29T16:09:27.000769+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 189, "changed": 1, "perGT": 0.006022957669028273}
+{"at": "2026-12-29T16:09:27.000851+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 190, "changed": 1, "perGT": 0.09016123714633295}
+{"at": "2026-12-29T16:09:27.000931+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 191, "changed": 1, "perGT": 0.008223164033112518}
+{"at": "2026-12-29T16:09:27.001008+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 192, "changed": 1, "perGT": 0.13039508921903575}
+{"at": "2026-12-29T16:09:27.001086+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 193, "changed": 1, "perGT": 0.00015260246433257407}
+{"at": "2026-12-29T16:09:27.001162+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 194, "changed": 1, "perGT": 0.2722906379097303}
+{"at": "2026-12-29T16:09:27.001253+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 195, "changed": 1, "perGT": 0.01495973782235005}
+{"at": "2026-12-29T16:09:27.001330+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 196, "changed": 1, "perGT": 0.052591568674014155}
+{"at": "2026-12-29T16:09:27.001406+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 197, "changed": 1, "perGT": 0.1310983047035421}
+{"at": "2026-12-29T16:09:27.001482+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 198, "changed": 1, "perGT": 0.23182976396457633}
+{"at": "2026-12-29T16:09:27.001557+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 199, "changed": 1, "perGT": 0.03371711627923446}
+{"at": "2026-12-29T16:09:27.001634+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 200, "changed": 1, "perGT": 0.015379311803272344}
+{"at": "2026-12-29T16:09:27.001759+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 201, "changed": 1, "perGT": 1.19071673180145}
+{"at": "2026-12-29T16:09:27.001843+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 202, "changed": 1, "perGT": 0.1893224668828566}
+{"at": "2026-12-29T16:09:27.001922+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 203, "changed": 1, "perGT": 0.11825847911279297}
+{"at": "2026-12-29T16:09:27.002000+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 204, "changed": 1, "perGT": 0.7905994650221331}
+{"at": "2026-12-29T16:09:27.002076+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 205, "changed": 1, "perGT": 0.14094967046346518}
+{"at": "2026-12-29T16:09:27.002151+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 206, "changed": 1, "perGT": 0.7455021638253596}
+{"at": "2026-12-29T16:09:27.002225+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 207, "changed": 1, "perGT": 0.06382252927412502}
+{"at": "2026-12-29T16:09:27.002300+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 208, "changed": 1, "perGT": 0.14702052451502823}
+{"at": "2026-12-29T16:09:27.002376+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 209, "changed": 1, "perGT": 0.00863918816438769}
+{"at": "2026-12-29T16:09:27.002453+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 210, "changed": 1, "perGT": 0.22113948578686937}
+{"at": "2026-12-29T16:09:27.002529+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 211, "changed": 1, "perGT": 1.0150141850320082}
+{"at": "2026-12-29T16:09:27.002617+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 212, "changed": 1, "perGT": 0.9664019591427686}
+{"at": "2026-12-29T16:09:27.002730+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 213, "changed": 1, "perGT": 0.008072834659337502}
+{"at": "2026-12-29T16:09:27.002814+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 214, "changed": 1, "perGT": 0.005754779167286728}
+{"at": "2026-12-29T16:09:27.003121+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 215, "changed": 1, "perGT": 0.0537409673839484}
+{"at": "2026-12-29T16:09:27.003242+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 216, "changed": 1, "perGT": 1.1154674046296789}
+{"at": "2026-12-29T16:09:27.003324+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 217, "changed": 1, "perGT": 0.7953648385451002}
+{"at": "2026-12-29T16:09:27.003405+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 218, "changed": 1, "perGT": 0.007577081932511831}
+{"at": "2026-12-29T16:09:27.003482+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 219, "changed": 1, "perGT": 1.3031203786219692}
+{"at": "2026-12-29T16:09:27.003583+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 220, "changed": 1, "perGT": 0.08338191127334937}
+{"at": "2026-12-29T16:09:27.003708+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 221, "changed": 1, "perGT": 1.054488023634164}
+{"at": "2026-12-29T16:09:27.003799+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 222, "changed": 1, "perGT": 0.007996257485608282}
+{"at": "2026-12-29T16:09:27.003884+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 223, "changed": 1, "perGT": 1.0427993619112366}
+{"at": "2026-12-29T16:09:27.004358+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 224, "changed": 1, "perGT": 0.02066767136571457}
+{"at": "2026-12-29T16:09:27.004515+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 225, "changed": 1, "perGT": 0.34451951364303923}
+{"at": "2026-12-29T16:09:27.004607+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 226, "changed": 1, "perGT": 0.0796581362773523}
+{"at": "2026-12-29T16:09:27.004732+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 227, "changed": 1, "perGT": 0.6740055409619021}
+{"at": "2026-12-29T16:09:27.004822+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 228, "changed": 1, "perGT": 0.4949209212533283}
+{"at": "2026-12-29T16:09:27.004899+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 229, "changed": 1, "perGT": 0.006354779501343444}
+{"at": "2026-12-29T16:09:27.004980+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 230, "changed": 1, "perGT": 0.9917970966841836}
+{"at": "2026-12-29T16:09:27.005057+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 231, "changed": 1, "perGT": 1.3144672101863013}
+{"at": "2026-12-29T16:09:27.005134+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 232, "changed": 1, "perGT": 0.007046166626828665}
+{"at": "2026-12-29T16:09:27.005210+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 233, "changed": 2, "perGT": 0.0024400998296592036}
+{"at": "2026-12-29T16:09:27.005285+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 234, "changed": 1, "perGT": 0.8491037946074291}
+{"at": "2026-12-29T16:09:27.005363+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 235, "changed": 1, "perGT": 1.0123567792936754}
+{"at": "2026-12-29T16:09:27.005439+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 236, "changed": 1, "perGT": 1.6023613909210193}
+{"at": "2026-12-29T16:09:27.005515+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 237, "changed": 1, "perGT": 0.11704373102346466}
+{"at": "2026-12-29T16:09:27.005590+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 238, "changed": 1, "perGT": 0.913569439040189}
+{"at": "2026-12-29T16:09:27.005689+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 239, "changed": 1, "perGT": 0.4481639788970817}
+{"at": "2026-12-29T16:09:27.005770+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 240, "changed": 1, "perGT": 0.6989778006772358}
+{"at": "2026-12-29T16:09:27.005846+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 241, "changed": 1, "perGT": 0.01103569208084565}
+{"at": "2026-12-29T16:09:27.005919+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 242, "changed": 1, "perGT": 0.3137466447766064}
+{"at": "2026-12-29T16:09:27.005994+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 243, "changed": 1, "perGT": 0.0747355234366367}
+{"at": "2026-12-29T16:09:27.006069+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 244, "changed": 1, "perGT": 0.09340894367591535}
+{"at": "2026-12-29T16:09:27.006144+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 245, "changed": 1, "perGT": 0.5239826539278785}
+{"at": "2026-12-29T16:09:27.006219+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 246, "changed": 1, "perGT": 0.11018152959622274}
+{"at": "2026-12-29T16:09:27.006294+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 247, "changed": 1, "perGT": 1.0637890219951363}
+{"at": "2026-12-29T16:09:27.006369+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 248, "changed": 1, "perGT": 0.42150006268532536}
+{"at": "2026-12-29T16:09:27.006443+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 249, "changed": 1, "perGT": 1.288915977367673}
+{"at": "2026-12-29T16:09:27.006520+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 250, "changed": 1, "perGT": 0.7901885892122449}
+{"at": "2026-12-29T16:09:27.006603+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 251, "changed": 1, "perGT": 0.32092132488813974}
+{"at": "2026-12-29T16:09:27.008881+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 252, "changed": 1, "perGT": 0.3591100809999759}
+{"at": "2026-12-29T16:09:27.009074+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 253, "changed": 1, "perGT": 0.03555617375058873}
+{"at": "2026-12-29T16:09:27.009163+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 254, "changed": 1, "perGT": 0.18778252867385348}
+{"at": "2026-12-29T16:09:27.009244+00:00", "phase": "alternate", "rank": 0, "epoch": null, "step": 255, "changed": 1, "perGT": 0.84163422264721}
+{"at": "2026-12-29T16:09:27.013631+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 0, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.013834+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 1, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.013926+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 2, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.014009+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 3, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.014089+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 4, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.014170+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 5, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.014249+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 6, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.014328+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 7, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.014404+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 8, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.014517+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 9, "counts": [1, 1, 0, 0]}
+{"at": "2026-12-29T16:09:27.014602+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 10, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.014705+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 11, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.014790+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 12, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.014867+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 13, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.014942+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 14, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.015022+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 15, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.015125+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 16, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.015208+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 17, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.015285+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 18, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.015360+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 19, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.015434+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 20, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.015508+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 21, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.015583+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 22, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.015683+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 23, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.015765+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 24, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.015849+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 25, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.015924+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 26, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.015998+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 27, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.016074+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 28, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.016149+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 29, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.016222+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 30, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.016295+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 31, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.016369+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 32, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.016477+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 33, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.016558+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 34, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.016631+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 35, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.018900+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 36, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.019049+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 37, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.019163+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 38, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.019278+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 39, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.019362+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 40, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.019438+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 41, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.019528+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 42, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.019610+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 43, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.019718+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 44, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.019802+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 45, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.019876+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 46, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.019952+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 47, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.020029+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 48, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.020249+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 49, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.020353+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 50, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.020469+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 51, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.020552+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 52, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.020815+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 53, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.020943+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 54, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.021042+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 55, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.021130+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 56, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.021210+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 57, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.021288+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 58, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.021364+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 59, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.021438+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 60, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.021515+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 61, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.021594+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 62, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.021730+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 63, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.021819+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 64, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.021893+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 65, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.021966+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 66, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.022039+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 67, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.022114+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 68, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.022189+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 69, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.022261+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 70, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.022335+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 71, "counts": [3, 0, 3, 3]}
+{"at": "2026-12-29T16:09:27.022410+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 72, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.022482+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 73, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.022555+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 74, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.022627+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 75, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.022733+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 76, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.022934+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 77, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.023022+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 78, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.023103+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 79, "counts": [4, 1, 3, 3]}
+{"at": "2026-12-29T16:09:27.023180+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 80, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.023254+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 81, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.023327+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 82, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.023400+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 83, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.023473+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 84, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.023594+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 85, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.023711+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 86, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.023794+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 87, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.023868+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 88, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.023942+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 89, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.024228+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 90, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.024319+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 91, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.024399+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 92, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.024513+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 93, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.024592+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 94, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.024696+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 95, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.024779+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 96, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.024853+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 97, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.024926+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 98, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.025003+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 99, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.025077+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 100, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.025148+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 101, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.025223+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 102, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.025309+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 103, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.025385+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 104, "counts": [2, 1, 1, 1]}
+{"at": "2026-12-29T16:09:27.025457+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 105, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.025530+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 106, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.025607+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 107, "counts": [3, 0, 3, 3]}
+{"at": "2026-12-29T16:09:27.025705+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 108, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.025780+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 109, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.025851+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 110, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.025923+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 111, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.025997+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 112, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.026068+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 113, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.026138+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 114, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.026217+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 115, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.030545+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 116, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.030745+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 117, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.030879+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 118, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.030974+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 119, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.031057+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 120, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.031136+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 121, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.031211+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 122, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.031286+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 123, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.031361+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 124, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.031436+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 125, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.031510+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 126, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.031587+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 127, "counts": [3, 1, 2, 2]}
+{"at": "2026-12-29T16:09:27.031829+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 128, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.031939+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 129, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.033250+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 130, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.033373+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 131, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.033460+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 132, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.033538+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 133, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.033614+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 134, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.033730+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 135, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.033815+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 136, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.033892+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 137, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.033969+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 138, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.034043+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 139, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.034116+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 140, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.034188+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 141, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.034263+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 142, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.034336+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 143, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.034427+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 144, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.034506+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 145, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.034594+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 146, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.034689+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 147, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.034769+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 148, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.034842+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 149, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.034915+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 150, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.035005+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 151, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.035103+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 152, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.035185+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 153, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.035260+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 154, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.035333+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 155, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.035407+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 156, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.035477+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 157, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.035549+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 158, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.035622+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 159, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.035717+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 160, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.035795+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 161, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.035867+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 162, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.035940+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 163, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.036195+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 164, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.036306+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 165, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.036385+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 166, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.036513+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 167, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.036600+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 168, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.038825+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 169, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.038983+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 170, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.039091+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 171, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.039176+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 172, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.039252+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 173, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.039327+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 174, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.039426+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 175, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.039515+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 176, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.039603+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 177, "counts": [1, 1, 0, 0]}
+{"at": "2026-12-29T16:09:27.039715+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 178, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.039801+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 179, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.039876+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 180, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.039950+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 181, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.040142+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 182, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.040239+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 183, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.040320+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 184, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.040396+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 185, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.040507+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 186, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.040586+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 187, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.040689+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 188, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.040775+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 189, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.040850+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 190, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.040924+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 191, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.040998+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 192, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.041070+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 193, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.041142+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 194, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.041216+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 195, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.041290+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 196, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.041363+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 197, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.041436+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 198, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.041509+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 199, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.041585+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 200, "counts": [3, 0, 3, 3]}
+{"at": "2026-12-29T16:09:27.041694+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 201, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.041776+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 202, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.041851+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 203, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.041926+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 204, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.041999+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 205, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.042081+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 206, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.042155+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 207, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.042245+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 208, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.042321+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 209, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.042394+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 210, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.042469+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 211, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.042541+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 212, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.042616+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 213, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.042709+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 214, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.043622+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 215, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.043790+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 216, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.043877+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 217, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.043957+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 218, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.044084+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 219, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.044169+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 220, "counts": [3, 0, 3, 3]}
+{"at": "2026-12-29T16:09:27.044243+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 221, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.044321+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 222, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.044393+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 223, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.044503+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 224, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.047051+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 225, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.047257+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 226, "counts": [2, 1, 1, 1]}
+{"at": "2026-12-29T16:09:27.047349+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 227, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.047435+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 228, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.047513+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 229, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.047631+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 230, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.047748+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 231, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.047943+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 232, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.048223+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 233, "counts": [3, 2, 1, 1]}
+{"at": "2026-12-29T16:09:27.048511+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 234, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.048613+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 235, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.048793+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 236, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.048885+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 237, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.049010+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 238, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.049092+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 239, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.049369+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 240, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.049472+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 241, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.049554+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 242, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.049631+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 243, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.049749+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 244, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.049833+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 245, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.049908+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 246, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.049983+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 247, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.050995+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 248, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.051128+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 249, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.051215+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 250, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.051292+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 251, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.051368+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 252, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.051444+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 253, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.051701+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 254, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.051805+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 24, "step": 255, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.080516+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 0, "counts": [2, 1, 1, 1]}
+{"at": "2026-12-29T16:09:27.080766+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 1, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.080892+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 2, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.080987+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 3, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.081071+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 4, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.081156+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 5, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.081235+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 6, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.081317+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 7, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.081395+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 8, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.081473+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 9, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.081589+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 10, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.081693+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 11, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.081778+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 12, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.081855+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 13, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.081931+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 14, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.082008+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 15, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.082083+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 16, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.082155+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 17, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.082231+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 18, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.082304+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 19, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.082377+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 20, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.082452+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 21, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.082527+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 22, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.082600+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 23, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.082894+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 24, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.082999+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 25, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.083107+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 26, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.083212+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 27, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.083293+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 28, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.083370+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 29, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.083443+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 30, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.083518+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 31, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.083594+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 32, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.083687+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 33, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.083767+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 34, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.083853+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 35, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.083928+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 36, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.084215+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 37, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.084318+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 38, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.084400+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 39, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.084516+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 40, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.084623+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 41, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.084740+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 42, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.084829+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 43, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.084909+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 44, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.084990+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 45, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.085066+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 46, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.085141+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 47, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.085215+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 48, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.085287+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 49, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.085360+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 50, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.085434+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 51, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.085508+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 52, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.085591+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 53, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.085693+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 54, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.085774+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 55, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.085849+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 56, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.085922+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 57, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.085996+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 58, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.086070+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 59, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.086145+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 60, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.086219+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 61, "counts": [2, 1, 1, 1]}
+{"at": "2026-12-29T16:09:27.086292+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 62, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.086367+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 63, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.086443+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 64, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.086515+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 65, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.086590+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 66, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.087048+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 67, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.087179+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 68, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.087267+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 69, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.087343+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 70, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.087432+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 71, "counts": [3, 0, 3, 3]}
+{"at": "2026-12-29T16:09:27.087508+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 72, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.087582+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 73, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.087688+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 74, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.088802+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 75, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.088928+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 76, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.089013+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 77, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.089093+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 78, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.089174+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 79, "counts": [4, 2, 2, 2]}
+{"at": "2026-12-29T16:09:27.089248+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 80, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.089323+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 81, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.089398+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 82, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.089472+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 83, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.089545+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 84, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.089636+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 85, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.089737+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 86, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.089813+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 87, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.089886+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 88, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.090005+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 89, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.090083+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 90, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.090158+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 91, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.090233+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 92, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.090305+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 93, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.090378+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 94, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.090451+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 95, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.090525+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 96, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.090597+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 97, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.090692+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 98, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.090773+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 99, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.090846+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 100, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.091840+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 101, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.091971+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 102, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.092061+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 103, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.092160+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 104, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.094769+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 105, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.094988+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 106, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.095107+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 107, "counts": [3, 0, 3, 3]}
+{"at": "2026-12-29T16:09:27.095205+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 108, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.095301+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 109, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.095379+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 110, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.095457+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 111, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.095535+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 112, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.095611+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 113, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.095728+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 114, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.095812+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 115, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.095889+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 116, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.096001+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 117, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.096093+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 118, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.096167+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 119, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.096241+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 120, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.096315+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 121, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.096386+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 122, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.096493+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 123, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.096571+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 124, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.096643+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 125, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.097074+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 126, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.097168+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 127, "counts": [3, 0, 3, 3]}
+{"at": "2026-12-29T16:09:27.097246+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 128, "counts": [1, 1, 0, 0]}
+{"at": "2026-12-29T16:09:27.097323+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 129, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.097398+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 130, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.097499+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 131, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.097580+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 132, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.097924+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 133, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.098067+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 134, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.098155+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 135, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.098235+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 136, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.098312+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 137, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.098387+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 138, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.098462+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 139, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.098538+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 140, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.098612+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 141, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.098721+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 142, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.098804+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 143, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.098878+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 144, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.098952+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 145, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.099025+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 146, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.099100+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 147, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.099175+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 148, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.099246+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 149, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.099323+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 150, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.099395+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 151, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.099469+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 152, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.099542+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 153, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.099616+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 154, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.099713+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 155, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.099792+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 156, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.099939+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 157, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.100142+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 158, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.100243+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 159, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.100321+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 160, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.100403+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 161, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.100523+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 162, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.100620+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 163, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.100738+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 164, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.100842+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 165, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.100923+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 166, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.100998+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 167, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.101072+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 168, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.101145+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 169, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.101217+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 170, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.101291+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 171, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.101364+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 172, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.101438+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 173, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.101511+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 174, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.101585+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 175, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.102254+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 176, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.102380+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 177, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.102461+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 178, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.102539+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 179, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.102615+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 180, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.102733+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 181, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.102826+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 182, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.102909+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 183, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.102988+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 184, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.103084+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 185, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.103168+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 186, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.103241+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 187, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.103314+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 188, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.103389+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 189, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.103463+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 190, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.103535+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 191, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.103615+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 192, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.103712+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 193, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.103790+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 194, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.103863+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 195, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.103936+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 196, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.104008+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 197, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.104081+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 198, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.104170+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 199, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.104249+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 200, "counts": [3, 0, 3, 3]}
+{"at": "2026-12-29T16:09:27.104321+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 201, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.104393+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 202, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.104497+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 203, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.104574+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 204, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.104646+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 205, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.106337+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 206, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.106432+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 207, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.106512+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 208, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.106587+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 209, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.106696+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 210, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.106785+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 211, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.106859+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 212, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.107033+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 213, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.107149+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 214, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.107231+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 215, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.107305+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 216, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.107379+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 217, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.107455+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 218, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.107530+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 219, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.107608+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 220, "counts": [3, 0, 3, 3]}
+{"at": "2026-12-29T16:09:27.107711+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 221, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.107807+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 222, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.107881+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 223, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.107955+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 224, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.108027+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 225, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.108101+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 226, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.108173+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 227, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.108246+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 228, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.108320+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 229, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.108391+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 230, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.110892+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 231, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.111086+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 232, "counts": [1, 1, 0, 0]}
+{"at": "2026-12-29T16:09:27.111184+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 233, "counts": [3, 1, 2, 2]}
+{"at": "2026-12-29T16:09:27.111264+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 234, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.111340+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 235, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.111413+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 236, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.111491+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 237, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.111565+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 238, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.111638+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 239, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.113912+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 240, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.114020+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 241, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.114100+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 242, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.114304+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 243, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.114408+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 244, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.114488+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 245, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.114562+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 246, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.114638+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 247, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.114753+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 248, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.115006+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 249, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.115138+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 250, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.115223+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 251, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.115312+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 252, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.115390+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 253, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.115465+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 254, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.115540+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 25, "step": 255, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.117989+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 0, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.118119+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 1, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.118209+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 2, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.118288+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 3, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.118366+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 4, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.118443+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 5, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.118520+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 6, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.118595+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 7, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.118851+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 8, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.118959+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 9, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.119041+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 10, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.119144+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 11, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.119225+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 12, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.119299+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 13, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.119373+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 14, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.119447+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 15, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.119520+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 16, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.119591+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 17, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.119694+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 18, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.119777+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 19, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.119858+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 20, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.119932+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 21, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.120014+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 22, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.121383+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 23, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.121824+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 24, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.121938+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 25, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.122034+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 26, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.122117+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 27, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.122195+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 28, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.122271+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 29, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.122348+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 30, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.122423+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 31, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.122497+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 32, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.122571+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 33, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.122646+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 34, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.122768+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 35, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.122855+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 36, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.123040+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 37, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.123160+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 38, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.123242+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 39, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.123322+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 40, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.123401+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 41, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.123475+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 42, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.123550+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 43, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.123624+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 44, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.123721+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 45, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.123799+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 46, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.123875+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 47, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.123949+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 48, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.125322+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 49, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.125438+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 50, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.125524+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 51, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.125603+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 52, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.125719+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 53, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.125806+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 54, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.125883+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 55, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.125973+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 56, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.126049+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 57, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.126135+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 58, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.126210+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 59, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.126285+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 60, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.126363+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 61, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.126439+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 62, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.126513+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 63, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.126588+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 64, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.126686+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 65, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.126766+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 66, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.126853+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 67, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.126931+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 68, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.127005+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 69, "counts": [2, 1, 1, 1]}
+{"at": "2026-12-29T16:09:27.127117+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 70, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.127201+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 71, "counts": [3, 1, 2, 2]}
+{"at": "2026-12-29T16:09:27.127275+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 72, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.127347+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 73, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.127420+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 74, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.127492+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 75, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.127565+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 76, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.127638+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 77, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.128237+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 78, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.128344+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 79, "counts": [4, 1, 3, 3]}
+{"at": "2026-12-29T16:09:27.128460+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 80, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.128550+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 81, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.128627+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 82, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.128737+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 83, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.128821+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 84, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.128894+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 85, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.128970+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 86, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.129051+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 87, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.129127+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 88, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.129331+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 89, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.129427+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 90, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.129505+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 91, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.129585+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 92, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.129680+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 93, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.129827+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 94, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.129920+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 95, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.129997+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 96, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.130071+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 97, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.130144+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 98, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.130219+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 99, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.130292+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 100, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.130395+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 101, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.130474+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 102, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.130547+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 103, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.130622+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 104, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.130729+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 105, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.130812+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 106, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.130890+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 107, "counts": [3, 0, 3, 3]}
+{"at": "2026-12-29T16:09:27.130966+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 108, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.131039+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 109, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.131785+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 110, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.131896+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 111, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.132061+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 112, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.132573+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 113, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.132729+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 114, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.132823+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 115, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.132908+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 116, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.132998+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 117, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.133078+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 118, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.133153+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 119, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.133230+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 120, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.133306+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 121, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.133388+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 122, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.133462+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 123, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.133536+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 124, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.133611+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 125, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.133715+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 126, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.133797+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 127, "counts": [3, 0, 3, 3]}
+{"at": "2026-12-29T16:09:27.133874+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 128, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.133948+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 129, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.134022+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 130, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.134098+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 131, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.135319+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 132, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.135408+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 133, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.135486+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 134, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.135564+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 135, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.135639+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 136, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.135758+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 137, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.135836+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 138, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.135910+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 139, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.139095+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 140, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.139248+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 141, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.139344+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 142, "counts": [2, 1, 1, 1]}
+{"at": "2026-12-29T16:09:27.139426+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 143, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.139504+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 144, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.139581+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 145, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.139706+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 146, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.139809+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 147, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.139889+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 148, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.139965+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 149, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.140038+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 150, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.140112+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 151, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.140188+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 152, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.140264+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 153, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.140339+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 154, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.140411+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 155, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.140521+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 156, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.140612+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 157, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.140720+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 158, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.140803+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 159, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.140876+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 160, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.140976+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 161, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.141053+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 162, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.141127+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 163, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.141201+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 164, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.141274+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 165, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.141356+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 166, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.141470+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 167, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.141560+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 168, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.141635+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 169, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.146608+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 170, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.146942+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 171, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.147059+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 172, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.147152+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 173, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.147623+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 174, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.147764+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 175, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.147854+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 176, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.147949+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 177, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.148026+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 178, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.148105+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 179, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.148181+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 180, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.148256+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 181, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.148330+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 182, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.149447+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 183, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.149593+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 184, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.149720+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 185, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.149827+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 186, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.149913+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 187, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.149994+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 188, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.150072+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 189, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.152615+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 190, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.152815+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 191, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.152916+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 192, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.153003+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 193, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.153128+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 194, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.153210+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 195, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.153290+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 196, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.153367+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 197, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.153443+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 198, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.153517+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 199, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.153596+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 200, "counts": [3, 0, 3, 3]}
+{"at": "2026-12-29T16:09:27.153693+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 201, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.153776+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 202, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.153852+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 203, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.153948+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 204, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.154024+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 205, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.154099+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 206, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.154184+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 207, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.154258+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 208, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.154330+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 209, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.154402+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 210, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.154474+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 211, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.155859+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 212, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.156037+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 213, "counts": [2, 1, 1, 1]}
+{"at": "2026-12-29T16:09:27.156131+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 214, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.156208+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 215, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.156284+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 216, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.156358+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 217, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.156464+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 218, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.156546+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 219, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.156624+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 220, "counts": [3, 0, 3, 3]}
+{"at": "2026-12-29T16:09:27.156719+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 221, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.156798+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 222, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.156871+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 223, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.156945+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 224, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.157018+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 225, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.157092+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 226, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.157164+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 227, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.157237+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 228, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.157309+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 229, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.157380+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 230, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.157452+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 231, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.157525+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 232, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.157601+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 233, "counts": [3, 2, 1, 1]}
+{"at": "2026-12-29T16:09:27.157690+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 234, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.157767+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 235, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.157840+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 236, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.157913+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 237, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.157996+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 238, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.158068+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 239, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.158140+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 240, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.159257+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 241, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.159375+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 242, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.159456+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 243, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.162049+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 244, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.162246+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 245, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.162347+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 246, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.162438+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 247, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.162521+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 248, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.162612+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 249, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.162742+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 250, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.162832+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 251, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.162937+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 252, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.163014+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 253, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.163115+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 254, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.163198+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 26, "step": 255, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.168027+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 0, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.168184+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 1, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.168277+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 2, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.168362+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 3, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.168492+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 4, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.168583+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 5, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.168689+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 6, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.168773+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 7, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.168855+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 8, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.168933+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 9, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.169012+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 10, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.169087+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 11, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.169175+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 12, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.169251+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 13, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.169326+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 14, "counts": [2, 1, 1, 1]}
+{"at": "2026-12-29T16:09:27.169400+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 15, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.169568+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 16, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.169678+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 17, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.169761+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 18, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.169836+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 19, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.169910+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 20, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.169983+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 21, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.170058+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 22, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.170131+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 23, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.170205+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 24, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.170279+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 25, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.170353+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 26, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.170429+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 27, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.170502+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 28, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.170575+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 29, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.170668+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 30, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.170748+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 31, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.170822+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 32, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.170894+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 33, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.170967+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 34, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.171040+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 35, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.171113+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 36, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.171185+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 37, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.171257+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 38, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.171329+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 39, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.171401+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 40, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.171473+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 41, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.172862+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 42, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.172996+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 43, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.173082+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 44, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.173161+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 45, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.173237+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 46, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.173312+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 47, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.173387+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 48, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.173462+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 49, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.173536+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 50, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.173610+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 51, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.173737+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 52, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.173826+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 53, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.173901+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 54, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.173975+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 55, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.174051+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 56, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.174124+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 57, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.174197+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 58, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.174270+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 59, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.174342+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 60, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.174416+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 61, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.174487+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 62, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.174560+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 63, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.174635+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 64, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.175806+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 65, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.175915+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 66, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.176010+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 67, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.176093+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 68, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.176173+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 69, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.176249+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 70, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.176327+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 71, "counts": [3, 0, 3, 3]}
+{"at": "2026-12-29T16:09:27.176410+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 72, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.176548+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 73, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.176626+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 74, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.176739+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 75, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.176825+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 76, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.176900+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 77, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.176976+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 78, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.177056+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 79, "counts": [4, 0, 4, 4]}
+{"at": "2026-12-29T16:09:27.177128+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 80, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.177202+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 81, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.177274+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 82, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.177347+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 83, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.177421+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 84, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.177493+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 85, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.177565+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 86, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.177636+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 87, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.177736+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 88, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.177814+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 89, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.177886+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 90, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.177959+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 91, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.178056+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 92, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.178136+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 93, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.178246+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 94, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.178331+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 95, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.178414+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 96, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.178488+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 97, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.178560+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 98, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.178634+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 99, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.178962+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 100, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.179858+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 101, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.180091+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 102, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.180234+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 103, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.180328+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 104, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.180411+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 105, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.180528+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 106, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.180611+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 107, "counts": [3, 0, 3, 3]}
+{"at": "2026-12-29T16:09:27.180723+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 108, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.180810+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 109, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.180884+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 110, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.180958+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 111, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.181033+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 112, "counts": [2, 1, 1, 1]}
+{"at": "2026-12-29T16:09:27.181106+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 113, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.181180+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 114, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.181257+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 115, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.181333+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 116, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.181407+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 117, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.181481+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 118, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.181556+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 119, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.181837+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 120, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.181928+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 121, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.182003+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 122, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.182077+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 123, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.182149+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 124, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.182223+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 125, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.182298+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 126, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.182385+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 127, "counts": [3, 1, 2, 2]}
+{"at": "2026-12-29T16:09:27.182460+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 128, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.182534+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 129, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.182608+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 130, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.182865+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 131, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.182972+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 132, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.183123+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 133, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.183211+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 134, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.183288+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 135, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.183362+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 136, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.183434+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 137, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.183505+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 138, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.183577+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 139, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.183819+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 140, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.183941+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 141, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.184023+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 142, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.184104+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 143, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.184176+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 144, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.184250+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 145, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.184325+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 146, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.184401+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 147, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.184524+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 148, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.184603+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 149, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.184717+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 150, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.184802+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 151, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.184876+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 152, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.184951+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 153, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.185039+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 154, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.185221+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 155, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.185302+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 156, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.185376+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 157, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.185448+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 158, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.185524+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 159, "counts": [2, 1, 1, 1]}
+{"at": "2026-12-29T16:09:27.185597+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 160, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.185704+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 161, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.185786+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 162, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.185900+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 163, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.185998+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 164, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.186077+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 165, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.186223+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 166, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.186300+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 167, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.186372+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 168, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.186443+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 169, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.186515+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 170, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.186587+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 171, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.186679+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 172, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.186756+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 173, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.186828+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 174, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.186898+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 175, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.186970+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 176, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.187042+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 177, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.187137+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 178, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.187216+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 179, "counts": [2, 1, 1, 1]}
+{"at": "2026-12-29T16:09:27.187288+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 180, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.187361+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 181, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.187431+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 182, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.187502+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 183, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.187574+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 184, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.187648+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 185, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.188747+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 186, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.188842+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 187, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.188923+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 188, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.189002+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 189, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.189078+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 190, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.189151+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 191, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.189431+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 192, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.189588+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 193, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.189718+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 194, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.189858+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 195, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.189946+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 196, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.190026+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 197, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.190101+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 198, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.190174+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 199, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.190251+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 200, "counts": [3, 0, 3, 3]}
+{"at": "2026-12-29T16:09:27.190323+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 201, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.190396+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 202, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.190469+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 203, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.190540+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 204, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.190611+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 205, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.190707+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 206, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.190785+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 207, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.190858+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 208, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.190929+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 209, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.191004+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 210, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.191099+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 211, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.191181+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 212, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.191256+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 213, "counts": [2, 1, 1, 1]}
+{"at": "2026-12-29T16:09:27.191328+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 214, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.191401+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 215, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.191475+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 216, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.191548+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 217, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.191622+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 218, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.191734+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 219, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.191816+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 220, "counts": [3, 0, 3, 3]}
+{"at": "2026-12-29T16:09:27.191889+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 221, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.191972+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 222, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.192214+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 223, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.192303+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 224, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.192378+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 225, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.192549+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 226, "counts": [2, 0, 2, 2]}
+{"at": "2026-12-29T16:09:27.192642+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 227, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.192772+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 228, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.192852+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 229, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.192928+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 230, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.193000+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 231, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.193075+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 232, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.193150+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 233, "counts": [3, 0, 3, 3]}
+{"at": "2026-12-29T16:09:27.193222+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 234, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.193296+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 235, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.193368+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 236, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.193440+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 237, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.193512+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 238, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.193583+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 239, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.193765+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 240, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.193860+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 241, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.193936+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 242, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.194009+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 243, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.194291+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 244, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.194389+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 245, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.194467+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 246, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.194545+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 247, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.194618+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 248, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.194724+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 249, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.194808+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 250, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.194882+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 251, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.194955+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 252, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.195074+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 253, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.195154+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 254, "counts": [1, 0, 1, 1]}
+{"at": "2026-12-29T16:09:27.195225+00:00", "phase": "delete", "rank": 0, "epoch": null, "arm": 27, "step": 255, "counts": [0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.241018+00:00", "phase": "geo", "rank": 0, "epoch": null, "arms": [28, 29], "delta": [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 2, 1, -1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 2, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, -1, 0, -2, 0, 0, 0, 0, 0, 0, 1, 4, 0, 0, 0, 0, 0, 0, 1, 0, -1, 0, 1, -1, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0, -1, 0, 2, 0, 0, -1, -1, 0, 1, 0, -3, -1, 1, 0, 0, 0, 0, -1, -1, 0, 0, 0, 0, 0, 0, 0, 1, 0, -2, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 1, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, -1, 1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, 0, 1, 0, -1, 1, 0, 0, -1, 0, 0, 0, 0, -1, 0, -1, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, 0]}
+{"at": "2026-12-29T16:09:27.245374+00:00", "phase": "geo", "rank": 0, "epoch": null, "arms": [30, 31], "delta": [-1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, 1, -1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, -1, -1, -1, 1, 0, 0, 0, 0, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, -1, 0, 1, 1, -1, 0, 0, 1, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, 0, -1, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0, -1, 0, -1, 0, 0, 0, 0, 0, -1, 1, -1, 0, 0, 0, 0, 0, -1, 0, 0, 2, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, -1, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, 1, 1, 0, 0, -1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, -1, 0, 0, -1, 0, 0, 0, 3, 0, -1, 0, 2, 0, 0, -2, 0, 0, -1, 3, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, -1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"at": "2026-12-29T16:09:27.245947+00:00", "phase": "done", "rank": 0, "epoch": null, "protocol": "L02"}

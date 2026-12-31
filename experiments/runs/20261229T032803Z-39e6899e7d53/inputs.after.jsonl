@@ -1,0 +1,11 @@
+{"bytes": 19987840, "file": "../data/val.json", "role": "ann", "sha256": "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f"}
+{"bytes": 66256, "file": "experiments/runs/20261229T030734Z-5f2aca95a3ba/outputs/events-0000-000000.jsonl", "role": "cache", "sha256": "c4f4859784eff8413cd3e649e8d2931ae478db62f6852226a0b19744c99604ad"}
+{"bytes": 29, "file": "experiments/runs/20261229T030734Z-5f2aca95a3ba/outputs/summary.json", "role": "cache", "sha256": "c0e61f0d2271cc7006f7b12457cd5ed1160fb93fe4ffc792ccef57b282c0c275"}
+{"bytes": 213816, "file": "experiments/runs/20261229T030734Z-5f2aca95a3ba/outputs/views0.000.b64", "role": "cache", "sha256": "fc320fb773c876a415107067792fd6eab63252496c7b58666444ca339a31f208"}
+{"bytes": 213012, "file": "experiments/runs/20261229T030734Z-5f2aca95a3ba/outputs/views1.000.b64", "role": "cache", "sha256": "0d76149d8825747c4a10b36ed71e9fab6cf2984403793b9625b34de93782c70f"}
+{"bytes": 213832, "file": "experiments/runs/20261229T030734Z-5f2aca95a3ba/outputs/views2.000.b64", "role": "cache", "sha256": "5bf2784792bc13c225d0ab55c1ae2c6bd930e5d7e4760ec65f876254bcb19e34"}
+{"bytes": 214752, "file": "experiments/runs/20261229T030734Z-5f2aca95a3ba/outputs/views3.000.b64", "role": "cache", "sha256": "309639dc8af987889dc66fd641513d8a7175bffb9ca3b5a6fa82cba5d49b9cc1"}
+{"bytes": 72096, "file": "../data/images.json", "role": "ids", "sha256": "29b1bd7c3a79fc4bd2e5a090316627fa9627305655e29c8edd1c9fc6d5e15064"}
+{"bytes": 27217, "file": "experiments/runs/20261229T030711Z-5e1760fcaa7a/outputs/events-0000-000000.jsonl", "role": "ref", "sha256": "36441894d8a9ae1425f602a1b513b0c840df1a4143eb24ac6ba38907f3cc7d8a"}
+{"bytes": 347676, "file": "experiments/runs/20261229T030711Z-5e1760fcaa7a/outputs/orig.000.b64", "role": "ref", "sha256": "2bc84420dd5b184afea808859e7ef4399df330945e8939877b2bc53da0534b58"}
+{"bytes": 167, "file": "experiments/runs/20261229T030711Z-5e1760fcaa7a/outputs/summary.json", "role": "ref", "sha256": "a55dc6f1aff5edc0f6ab673ea2d7ba2fb4f53014fe8ec814f939261d5148657a"}

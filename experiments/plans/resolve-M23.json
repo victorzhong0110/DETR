@@ -1,0 +1,38 @@
+{
+  "kind": "research",
+  "protocol": "M23",
+  "question": "F21A F21B 未决预测的追加判别",
+  "hypotheses": "F21A F21B",
+  "baseline": "56ef8ca 既有分组与归档对照。固定同一图、输出或状态，单独检验指定差异。",
+  "change": "M17下限邻近零，独立种子137追加5000次配对重抽，按类和逐图删除复查交互。",
+  "dataset": "COCO 2017 归档预测与标注。只用开发数据，不使用 V4000。",
+  "split": "D64 原GT，不计 crowd。APnc 仅作敏感性分析。",
+  "seed": 137,
+  "metric": "M17下限邻近零，独立种子137追加5000次配对重抽，按类和逐图删除复查交互。",
+  "decision_rule": "这是看到结果后追加的敏感性分析。若区间跨零保持未决，删三类后翻转支持少数类驱动。不择优报告。",
+  "stop_rule": "单线程 CPU，每个协议最多 180 秒。原件、对齐或基线校验失败立即停止并保留，不填补。稀少事件（分母不足100或事件图不足20）只报告局部读数。探索性，不作总体显著性结论。",
+  "falsification": "反向结果削弱该预测。代理不能直接裁决原协议，强度不足或跨零保留未决。",
+  "parent": "20261229T233219Z-b11edfc0972d",
+  "sources": {
+    "r234": "20261229T232835Z-19c96a3878cf",
+    "r4": "20261228T193550Z-e19f136dcbcf",
+    "r126": "20261229T031408Z-cf7b1e8d5d33",
+    "r47": "20261228T201806Z-93b9474fb853",
+    "r53": "20261228T201954Z-fe45fc6fe10c",
+    "r115": "20261229T031258Z-b649a58d35d4",
+    "r118": "20261229T031313Z-646da9ec321f",
+    "r122": "20261229T031329Z-2908b45cb8e3",
+    "r124": "20261229T031339Z-581f885e6a8a"
+  },
+  "inputs": {
+    "r234": "experiments/runs/20261229T232835Z-19c96a3878cf/outputs",
+    "r4": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs",
+    "r126": "experiments/runs/20261229T031408Z-cf7b1e8d5d33/outputs",
+    "r47": "experiments/runs/20261228T201806Z-93b9474fb853/outputs",
+    "r53": "experiments/runs/20261228T201954Z-fe45fc6fe10c/outputs",
+    "r115": "experiments/runs/20261229T031258Z-b649a58d35d4/outputs",
+    "r118": "experiments/runs/20261229T031313Z-646da9ec321f/outputs",
+    "r122": "experiments/runs/20261229T031329Z-2908b45cb8e3/outputs",
+    "r124": "experiments/runs/20261229T031339Z-581f885e6a8a/outputs"
+  }
+}

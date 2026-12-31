@@ -1,0 +1,21 @@
+{
+  "kind": "research",
+  "protocol": "P01",
+  "hypotheses": "F03A F08A F15A F15B F17B F19A F20B F21A F21B F23B F24B F25B F31A F32B F37A F49A",
+  "question": "F03A F08A F15A F15B F17B F19A F20B F21A F21B F23B F24B F25B F31A F32B F37A F49A 冻结顺序新增验证图、训练图与恢复RT权重",
+  "baseline": "原四号划分、N27标注、RT原始输入哈希",
+  "change": "冻结顺序新增验证图、训练图与恢复RT权重",
+  "dataset": "COCO开发序[0,512)，train子集[128,160)。开发集，不使用V4000。",
+  "split": "COCO开发序[0,512)，train子集[128,160)",
+  "metric": "记录下载源、退出码、尺寸核验及SHA",
+  "decision_rule": "仅完整且通过校验的对应子集可进入后续，缺项原样列出。",
+  "stop_rule": "8路下载600秒。仅材料登记，不参与效果判定。",
+  "seed": 42,
+  "inputs": {
+    "split": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs/split.json",
+    "archive": "../data/annotations_trainval2017.zip",
+    "rt_manifest": "experiments/runs/20261229T030823Z-bb67f9946766/inputs.jsonl",
+    "old": "../data/images",
+    "subset": "../data/subset.json"
+  }
+}

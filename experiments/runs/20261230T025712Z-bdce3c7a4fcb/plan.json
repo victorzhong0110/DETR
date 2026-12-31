@@ -1,0 +1,23 @@
+{
+  "protocol": "N24ignore",
+  "hypotheses": "F35A F35B",
+  "question": "F35A F35B ignore",
+  "kind": "research",
+  "baseline": "原DETR R50 e632da11，T128→P128，按原320/533、同序批4、AdamW .003和裁剪.1。仅开发集。",
+  "dataset": "COCO train2017，原subset，T128索引0–127，P128索引512–639，不触碰V4000。",
+  "split": "T128 / P128",
+  "seed": 42,
+  "parameters": {
+    "arm": "ignore"
+  },
+  "inputs": {
+    "subset": "../data/subset.json",
+    "features": "../data/20261230T024213Z-de1daf4d6a9b",
+    "ref": "experiments/runs/20261229T051738Z-59934005d6cb/outputs"
+  },
+  "external_weights": false,
+  "change": "原320，动态指派后拒绝IoU<.3，base保留，orig原改背景，ignore与background均锁原分母，denom仅在忽略时重算分母。",
+  "metric": "原320，动态指派后拒绝IoU<.3，base保留，orig原改背景，ignore与background均锁原分母，denom仅在忽略时重算分母。",
+  "decision_rule": "原改背景端点误差<.001点。锁分母忽略与背景AP小差小于0.05且两者均降超0.05支持移除。忽略高出0.05支持额外压制。",
+  "stop_rule": "原件和基线断言失败停止，CPU单线程缓存限600秒，其他单臂限180秒。单种子仅局部。"
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "research",
+  "question": "E07 指派保留，E09 正例数量与共享，E10 末层教第三层，E13 随机隐藏与负项忽略。各自对照free、k1、noTeacher、k1。",
+  "baseline": "DETR R50 e632da11 frozen, paired default arm",
+  "change": "private",
+  "metric": "P128 AP，重复、改配与退化诊断",
+  "decision_rule": "AP增加0.5仅作筛查，门控需超过等量随机。E07 分母不足不判。",
+  "stop_rule": "冻结DETR，学习92个分类及4个回归偏置，AdamW .003 裁剪.1，32步每步4图。指派探针T前32，近似阈值沿用.13517。。非有限或输入不全停止，重试另记。",
+  "dataset": "COCO 2017 bbox",
+  "split": "ab82d75 预定 val D256，train T512 前128及 P128，禁用 V4000",
+  "seed": 42,
+  "inputs": {
+    "subset": "../data/subset.json",
+    "features": "../data/tcache",
+    "source": "experiments/runs/20261229T030820Z-886c86a6ac33/outputs"
+  },
+  "parameters": {},
+  "upstream": "ab82d75df49ea5e7f83a81430c5ce4e3275204d5"
+}

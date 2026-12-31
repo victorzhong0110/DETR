@@ -1,0 +1,20 @@
+{
+  "kind": "research",
+  "question": "E12 同一32图上早期和终点是否同向？",
+  "baseline": "c5 frozen 6/6",
+  "change": "commonCurve",
+  "metric": "0/5/11/21/32 AP and trapezoidal area divided by 32",
+  "decision_rule": "0.5 AP at both step 5 and 32, descriptive only; no extrapolation to full training",
+  "stop_rule": "Four cached P32 endpoints joined to original P32 scores Stop on missing inputs or nonfinite values.",
+  "dataset": "COCO 2017 bbox",
+  "split": "P128 first 32, 320/533",
+  "seed": 42,
+  "inputs": {
+    "subset": "../data/subset.json",
+    "c5": "experiments/runs/20261229T031101Z-727fb51e6ac1/outputs",
+    "dec2": "experiments/runs/20261229T031621Z-d2621857790a/outputs",
+    "enc0": "experiments/runs/20261229T031641Z-b182bf2d6fd8/outputs",
+    "drop": "experiments/runs/20261229T031733Z-cb270389b68c/outputs"
+  },
+  "parameters": {}
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "engineering",
+  "question": "Can the recovered feature and sigmoid caches reproduce all saved predictions?",
+  "baseline": "tc + baselineRT archived predictions",
+  "change": "cacheIntegrity",
+  "metric": "SHA256, maximum absolute error, P128 metrics",
+  "decision_rule": "Require identical hashes, image order, decoded outputs and scores",
+  "stop_rule": "256 images per model, no updates Stop on missing inputs or nonfinite values.",
+  "dataset": "COCO 2017 bbox",
+  "split": "T128 + P128, V4000 excluded",
+  "seed": 42,
+  "inputs": {
+    "subset": "../data/subset.json",
+    "features": "../data/tcache",
+    "rth": "../data/rth",
+    "source": "experiments/runs/20261229T030820Z-886c86a6ac33/outputs",
+    "rt": "experiments/runs/20261229T030823Z-bb67f9946766/outputs",
+    "expected": "experiments/runs/20261229T031929Z-71f05b036c2b/outputs/summary.json"
+  },
+  "parameters": {}
+}

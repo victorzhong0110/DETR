@@ -1,0 +1,14 @@
+{"at": "2026-12-30T02:20:23.646517+00:00", "phase": "start_test", "rank": 0, "epoch": null, "protocol": "N09", "seed": 42, "sources": {"r234": "20261229T232835Z-19c96a3878cf", "r4": "20261228T193550Z-e19f136dcbcf", "r9": "20261228T193721Z-5d73740b9e10", "r10": "20261228T193744Z-57cdbf28ebe3", "r11": "20261228T194007Z-f4f8a64bcb89", "r12": "20261228T194208Z-88fe558f5db5", "r13": "20261228T194417Z-802e864d276b"}}
+{"at": "2026-12-30T02:20:23.672546+00:00", "phase": "case", "rank": 0, "epoch": null, "row": [5, 8, 3, false, false, false]}
+{"at": "2026-12-30T02:20:23.691012+00:00", "phase": "case", "rank": 0, "epoch": null, "row": [12, 13, 3, false, false, false]}
+{"at": "2026-12-30T02:20:23.796440+00:00", "phase": "case", "rank": 0, "epoch": null, "row": [64, 9, 3, true, true, true]}
+{"at": "2026-12-30T02:20:23.810943+00:00", "phase": "case", "rank": 0, "epoch": null, "row": [69, 7, 4, false, false, false]}
+{"at": "2026-12-30T02:20:23.828937+00:00", "phase": "case", "rank": 0, "epoch": null, "row": [79, 31, 3, false, false, false]}
+{"at": "2026-12-30T02:20:23.876331+00:00", "phase": "case", "rank": 0, "epoch": null, "row": [112, 8, 3, false, false, false]}
+{"at": "2026-12-30T02:20:23.974904+00:00", "phase": "case", "rank": 0, "epoch": null, "row": [175, 6, 5, false, false, false]}
+{"at": "2026-12-30T02:20:23.982399+00:00", "phase": "case", "rank": 0, "epoch": null, "row": [179, 20, 3, false, false, false]}
+{"at": "2026-12-30T02:20:24.028988+00:00", "phase": "case", "rank": 0, "epoch": null, "row": [208, 7, 3, false, false, false]}
+{"at": "2026-12-30T02:20:24.038684+00:00", "phase": "case", "rank": 0, "epoch": null, "row": [215, 2, 3, false, false, false]}
+{"at": "2026-12-30T02:20:24.096410+00:00", "phase": "case", "rank": 0, "epoch": null, "row": [254, 7, 3, true, true, true]}
+{"at": "2026-12-30T02:20:24.096625+00:00", "phase": "case", "rank": 0, "epoch": null, "row": [254, 8, 3, false, false, false]}
+{"at": "2026-12-30T02:20:24.100249+00:00", "phase": "finish_test", "rank": 0, "epoch": null, "protocol": "N09"}

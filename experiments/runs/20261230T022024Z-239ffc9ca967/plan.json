@@ -1,0 +1,20 @@
+{
+  "protocol": "N10",
+  "kind": "research",
+  "seed": 42,
+  "question": "F02B 开发集条件预测",
+  "hypotheses": "F02B",
+  "split": "D256",
+  "dataset": "COCO 2017 dev only, no V4000",
+  "baseline": "e62e346 M系列归档。沿用各自原图和名单。",
+  "change": "逐图重抽比较原始和同密度近邻分层回退率差",
+  "metric": "逐图重抽比较原始和同密度近邻分层回退率差",
+  "decision_rule": "缩小过半且近邻更多支持，缩小不足一半的区间上界也未达线削弱强版本",
+  "stop_rule": "单线程180秒，断言失败停止，图重抽2000次95%区间跨零不判方向。事件图少于20仅限个案。探索性，无多重校正。",
+  "sources": {
+    "r236": "20261229T233022Z-4e720eef5d44"
+  },
+  "inputs": {
+    "r236": "experiments/runs/20261229T233022Z-4e720eef5d44/outputs"
+  }
+}

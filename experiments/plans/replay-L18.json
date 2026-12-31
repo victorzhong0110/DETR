@@ -1,0 +1,31 @@
+{
+  "kind": "research",
+  "protocol": "L18",
+  "question": "F50 Q37 竞争解释的最低成本判别",
+  "baseline": "旧快照 ac2f2b8，按 sources 指定对照，同图或同状态配对，采用原事件原分母。",
+  "change": "对同图同槽比较两个模块相对扰动、最大输出偏差、按图绝对命中得失和符号，给出配对区间。",
+  "dataset": "COCO 2017 仓库已封存输出或原核表事件，仅开发性分析，禁用 V4000 调参",
+  "split": "P128 舍入",
+  "seed": 42,
+  "metric": "对同图同槽比较两个模块相对扰动、最大输出偏差、按图绝对命中得失和符号，给出配对区间。",
+  "decision_rule": "多个位宽输出方向同向仅支持传播线索，未等误差不宣称固有敏感。",
+  "stop_rule": "一轮 CPU 重放，单进程，预算 120 s，最多 2000 次按图重抽（配额置换10000，标签1000）。输入不一致或复核失败则停止此项，另立子运行。事件率不足100例或20个事件图不判群体。禁止用相近代理替代原指标。",
+  "falsification": "相反方向削弱对应的强预测。共因、弱干预、阈值未过或缺数据均保留未决。详见 docs/DETR-competing-hypotheses.md。",
+  "parent": "20261229T051854Z-8ca71b7d82dc",
+  "sources": {
+    "r167": "20261229T051854Z-8ca71b7d82dc",
+    "r168": "20261229T051915Z-2693c0569959",
+    "r169": "20261229T051935Z-d0fa5dd72443",
+    "r170": "20261229T051956Z-08a480f10a21",
+    "r171": "20261229T052019Z-f359a63e8666",
+    "r48": "20261228T201819Z-c535523b0ec1"
+  },
+  "inputs": {
+    "r167": "experiments/runs/20261229T051854Z-8ca71b7d82dc/outputs",
+    "r168": "experiments/runs/20261229T051915Z-2693c0569959/outputs",
+    "r169": "experiments/runs/20261229T051935Z-d0fa5dd72443/outputs",
+    "r170": "experiments/runs/20261229T051956Z-08a480f10a21/outputs",
+    "r171": "experiments/runs/20261229T052019Z-f359a63e8666/outputs",
+    "r48": "experiments/runs/20261228T201819Z-c535523b0ec1/outputs"
+  }
+}

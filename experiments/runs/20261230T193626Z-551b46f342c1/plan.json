@@ -1,0 +1,25 @@
+{
+  "protocol": "P20",
+  "parent": "20261230T192836Z-36afca3671d1",
+  "hypotheses": "F49A",
+  "question": "F49A 同一E256，逐类100对全局100，分开统计最大匹配换配和首个同类合格框本身跌出。只重放输出。",
+  "baseline": "原 R50 e632da11 FP32 或原 RT-R50vd，冻结COCO标注及原顺序。",
+  "change": "同一E256，逐类100对全局100，分开统计最大匹配换配和首个同类合格框本身跌出。只重放输出。",
+  "metric": "完整/全局/逐类命中，低频最早合格框的跨类、类内名次及受影响图数。",
+  "decision_rule": "逐类COCO AP须与P05完整列表相同。首合格全局名次>100且类内≤100才是跨类淘汰个案。少于20张低频事件图不判群体；不改变P05富集判据。",
+  "inputs": {
+    "ann": "../data/pann.json",
+    "raw": "experiments/runs/20261230T192836Z-36afca3671d1/outputs",
+    "freq": "experiments/runs/20261230T024600Z-fab01b7b4e35/outputs/events-0000-000000.jsonl"
+  },
+  "parameters": {
+    "arm": "test"
+  },
+  "seed": 42,
+  "split": "E256 = COCO val2017 固定序 [256,512)",
+  "dataset": "COCO2017 仅开发，V4000禁止推理、选择和评价。",
+  "external_weights": true,
+  "stop_rule": "CPU≤4线程，预算180秒。名单、散列或数值异常停止。按图配对重抽2000次中央95%区间；事件图不足20不判群体方向。探索性，未校正多重比较。",
+  "kind": "research",
+  "seconds": 180
+}

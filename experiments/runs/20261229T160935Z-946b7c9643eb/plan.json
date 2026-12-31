@@ -1,0 +1,41 @@
+{
+  "kind": "research",
+  "protocol": "L06",
+  "question": "F18 F23–25 Q17 Q18 竞争解释的最低成本判别",
+  "baseline": "旧快照 ac2f2b8，按 sources 指定对照，同图或同状态配对，采用原事件原分母。",
+  "change": "用第三层已配对代表槽检验新加入、被移除者，追踪第六层同一 GT 得失。比较固定前10槽在注意力干预后保留数。对照编码器几何网格覆盖与命中。",
+  "dataset": "COCO 2017 仓库已封存输出或原核表事件，仅开发性分析，禁用 V4000 调参",
+  "split": "D64 或前32图",
+  "seed": 42,
+  "metric": "用第三层已配对代表槽检验新加入、被移除者，追踪第六层同一 GT 得失。比较固定前10槽在注意力干预后保留数。对照编码器几何网格覆盖与命中。",
+  "decision_rule": "第3层代表槽净增才削弱候选无增量，不能等同删槽后重配。真值覆盖不低而命中更低削弱只需覆盖假设。",
+  "stop_rule": "一轮 CPU 重放，单进程，预算 120 s，最多 2000 次按图重抽（配额置换10000，标签1000）。输入不一致或复核失败则停止此项，另立子运行。事件率不足100例或20个事件图不判群体。禁止用相近代理替代原指标。",
+  "falsification": "相反方向削弱对应的强预测。共因、弱干预、阈值未过或缺数据均保留未决。详见 docs/DETR-competing-hypotheses.md。",
+  "parent": "20261228T201806Z-93b9474fb853",
+  "sources": {
+    "r47": "20261228T201806Z-93b9474fb853",
+    "r53": "20261228T201954Z-fe45fc6fe10c",
+    "r62": "20261228T202744Z-054c42ab6dab",
+    "r54": "20261228T202156Z-ee754473ebe6",
+    "r64": "20261228T202850Z-b937ce0a7a06",
+    "r34": "20261228T194616Z-f2f6c5c463f8",
+    "r14": "20261228T194419Z-9d13bcd6c50f",
+    "r98": "20261229T031111Z-c521db2454e4",
+    "r103": "20261229T031147Z-0f25d554570b",
+    "r108": "20261229T031221Z-3612871cfab2",
+    "r172": "20261229T052052Z-4b73b6d76818"
+  },
+  "inputs": {
+    "r47": "experiments/runs/20261228T201806Z-93b9474fb853/outputs",
+    "r53": "experiments/runs/20261228T201954Z-fe45fc6fe10c/outputs",
+    "r62": "experiments/runs/20261228T202744Z-054c42ab6dab/outputs",
+    "r54": "experiments/runs/20261228T202156Z-ee754473ebe6/outputs",
+    "r64": "experiments/runs/20261228T202850Z-b937ce0a7a06/outputs",
+    "r34": "experiments/runs/20261228T194616Z-f2f6c5c463f8/outputs",
+    "r14": "experiments/runs/20261228T194419Z-9d13bcd6c50f/outputs",
+    "r98": "experiments/runs/20261229T031111Z-c521db2454e4/outputs",
+    "r103": "experiments/runs/20261229T031147Z-0f25d554570b/outputs",
+    "r108": "experiments/runs/20261229T031221Z-3612871cfab2/outputs",
+    "r172": "experiments/runs/20261229T052052Z-4b73b6d76818/outputs"
+  }
+}

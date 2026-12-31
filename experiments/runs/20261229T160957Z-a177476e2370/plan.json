@@ -1,0 +1,35 @@
+{
+  "kind": "research",
+  "protocol": "L15",
+  "question": "F46 X09 Q27 竞争解释的最低成本判别",
+  "baseline": "旧快照 ac2f2b8，按 sources 指定对照，同图或同状态配对，采用原事件原分母。",
+  "change": "在相同步、尺度下比对优选、原随机和三条严格随机实际数量，并对 P128 第三层与末层独立命中配对。",
+  "dataset": "COCO 2017 仓库已封存输出或原核表事件，仅开发性分析，禁用 V4000 调参",
+  "split": "T128 教师配额",
+  "seed": 42,
+  "metric": "在相同步、尺度下比对优选、原随机和三条严格随机实际数量，并对 P128 第三层与末层独立命中配对。",
+  "decision_rule": "原名额漂移若由各自轨迹优质池大小解释，削弱抽样错误。若优选不能同时胜过等量随机，削弱稳定优选占优。",
+  "stop_rule": "一轮 CPU 重放，单进程，预算 120 s，最多 2000 次按图重抽（配额置换10000，标签1000）。输入不一致或复核失败则停止此项，另立子运行。事件率不足100例或20个事件图不判群体。禁止用相近代理替代原指标。",
+  "falsification": "相反方向削弱对应的强预测。共因、弱干预、阈值未过或缺数据均保留未决。详见 docs/DETR-competing-hypotheses.md。",
+  "parent": "20261229T031220Z-6a037a600e17",
+  "sources": {
+    "r107": "20261229T031220Z-6a037a600e17",
+    "r109": "20261229T031231Z-5fc7c2a2c2fa",
+    "r111": "20261229T031241Z-b6a0330d4bc9",
+    "r113": "20261229T031253Z-1988510796e5",
+    "r158": "20261229T051503Z-1a572f7a7989",
+    "r159": "20261229T051513Z-b24ad94301cc",
+    "r160": "20261229T051521Z-00f362ed52eb",
+    "r48": "20261228T201819Z-c535523b0ec1"
+  },
+  "inputs": {
+    "r107": "experiments/runs/20261229T031220Z-6a037a600e17/outputs",
+    "r109": "experiments/runs/20261229T031231Z-5fc7c2a2c2fa/outputs",
+    "r111": "experiments/runs/20261229T031241Z-b6a0330d4bc9/outputs",
+    "r113": "experiments/runs/20261229T031253Z-1988510796e5/outputs",
+    "r158": "experiments/runs/20261229T051503Z-1a572f7a7989/outputs",
+    "r159": "experiments/runs/20261229T051513Z-b24ad94301cc/outputs",
+    "r160": "experiments/runs/20261229T051521Z-00f362ed52eb/outputs",
+    "r48": "experiments/runs/20261228T201819Z-c535523b0ec1/outputs"
+  }
+}

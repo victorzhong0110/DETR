@@ -1,0 +1,12 @@
+{"at": "2026-12-30T02:20:03.453397+00:00", "phase": "start_test", "rank": 0, "epoch": null, "protocol": "N01", "seed": 42, "sources": {"r231": "20261229T232800Z-a4f9e07132c7"}}
+{"at": "2026-12-30T02:20:03.454933+00:00", "phase": "transition", "rank": 0, "epoch": null, "record": [187396, 1, 11, 1, 0]}
+{"at": "2026-12-30T02:20:03.455193+00:00", "phase": "transition", "rank": 0, "epoch": null, "record": [142942, 0, 4, 0, 1]}
+{"at": "2026-12-30T02:20:03.455304+00:00", "phase": "transition", "rank": 0, "epoch": null, "record": [77854, 1, 6, 1, 0]}
+{"at": "2026-12-30T02:20:03.455395+00:00", "phase": "transition", "rank": 0, "epoch": null, "record": [377716, 0, 6, 0, 2]}
+{"at": "2026-12-30T02:20:03.455483+00:00", "phase": "transition", "rank": 0, "epoch": null, "record": [4246, 0, 5, 0, 1]}
+{"at": "2026-12-30T02:20:03.455561+00:00", "phase": "transition", "rank": 0, "epoch": null, "record": [496575, 1, 12, 1, 0]}
+{"at": "2026-12-30T02:20:03.455947+00:00", "phase": "transition", "rank": 0, "epoch": null, "record": [476575, 0, 14, 0, 1]}
+{"at": "2026-12-30T02:20:03.456069+00:00", "phase": "transition", "rank": 0, "epoch": null, "record": [476575, 1, 19, 1, 0]}
+{"at": "2026-12-30T02:20:03.456171+00:00", "phase": "transition", "rank": 0, "epoch": null, "record": [567290, 1, 5, 2, 0]}
+{"at": "2026-12-30T02:20:03.456255+00:00", "phase": "transition", "rank": 0, "epoch": null, "record": [29525, 0, 12, 0, 1]}
+{"at": "2026-12-30T02:20:03.456807+00:00", "phase": "finish_test", "rank": 0, "epoch": null, "protocol": "N01"}

@@ -1,0 +1,20 @@
+{
+  "protocol": "N03",
+  "kind": "research",
+  "seed": 42,
+  "question": "F21A F21B F20B 开发集条件预测",
+  "hypotheses": "F21A F21B F20B",
+  "split": "D64",
+  "dataset": "COCO 2017 dev only, no V4000",
+  "baseline": "e62e346 M系列归档。沿用各自原图和名单。",
+  "change": "四格严格覆盖、强重复、强非重复误报交互及分数调配严格净差",
+  "metric": "四格严格覆盖、强重复、强非重复误报交互及分数调配严格净差",
+  "decision_rule": "严格覆盖交互正且强重复负支持释放，严格净损失只支持定位分量",
+  "stop_rule": "单线程180秒，断言失败停止，图重抽2000次95%区间跨零不判方向。事件图少于20仅限个案。探索性，无多重校正。",
+  "sources": {
+    "r244": "20261229T233219Z-b11edfc0972d"
+  },
+  "inputs": {
+    "r244": "experiments/runs/20261229T233219Z-b11edfc0972d/outputs"
+  }
+}

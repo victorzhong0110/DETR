@@ -1,0 +1,39 @@
+{
+  "kind": "research",
+  "protocol": "M20R",
+  "question": "F26B F27A F27B F29A F29B Q14A Q32A 未决预测的追加判别",
+  "hypotheses": "F26B F27A F27B F29A F29B Q14A Q32A",
+  "baseline": "56ef8ca 既有分组与归档对照。固定同一图、输出或状态，单独检验指定差异。",
+  "change": "重放五组窗。分别统计合并前、NMS后、前100的0.5和0.75命中以及相对于原整图的大目标漏项。",
+  "dataset": "COCO 2017 归档预测与标注。只用开发数据，不使用 V4000。",
+  "split": "D64 原图。普通目标，APnc仅作无crowd敏感性分析。",
+  "seed": 42,
+  "metric": "重放五组窗。分别统计合并前、NMS后、前100的0.5和0.75命中以及相对于原整图的大目标漏项。",
+  "decision_rule": "逐图复核原名单。大目标严格损失分解后，先缺失多支持候选不足，后丢多支持后处理。密度比轮换更多弱新增或高分重复才支持对应解释。",
+  "stop_rule": "单线程 CPU，每个协议最多 180 秒。原件、对齐或基线校验失败立即停止并保留，不填补。稀少事件（分母不足100或事件图不足20）只报告局部读数。探索性，不作总体显著性结论。",
+  "falsification": "反向结果削弱该预测。代理不能直接裁决原协议，强度不足或跨零保留未决。",
+  "parent": "20261229T233230Z-550f088ede92",
+  "sources": {
+    "r234": "20261229T232835Z-19c96a3878cf",
+    "r4": "20261228T193550Z-e19f136dcbcf",
+    "r92": "20261229T030711Z-5e1760fcaa7a",
+    "r93": "20261229T030734Z-5f2aca95a3ba",
+    "r129": "20261229T031541Z-b38961913806",
+    "r130": "20261229T031548Z-8f4bc52caa33",
+    "r131": "20261229T031555Z-ed6e305f1b9a",
+    "r132": "20261229T031602Z-ea37f48bdfcc",
+    "r133": "20261229T031609Z-57ff57d1a30c"
+  },
+  "inputs": {
+    "r234": "experiments/runs/20261229T232835Z-19c96a3878cf/outputs",
+    "r4": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs",
+    "r92": "experiments/runs/20261229T030711Z-5e1760fcaa7a/outputs",
+    "r93": "experiments/runs/20261229T030734Z-5f2aca95a3ba/outputs",
+    "r129": "experiments/runs/20261229T031541Z-b38961913806/outputs",
+    "r130": "experiments/runs/20261229T031548Z-8f4bc52caa33/outputs",
+    "r131": "experiments/runs/20261229T031555Z-ed6e305f1b9a/outputs",
+    "r132": "experiments/runs/20261229T031602Z-ea37f48bdfcc/outputs",
+    "r133": "experiments/runs/20261229T031609Z-57ff57d1a30c/outputs"
+  },
+  "retry": "首次无坐标偏移版本与旧名单不符。按原torchvision坐标偏移重算，最终名单只取旧记录，中间名单与前100不一致则单列，不拆分该图NMS和截断。保留所有差异。"
+}

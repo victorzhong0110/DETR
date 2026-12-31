@@ -1,0 +1,4 @@
+{"bytes": 20719, "file": "experiments/runs/20261229T031408Z-cf7b1e8d5d33/outputs/events-0000-000000.jsonl", "role": "budget", "sha256": "273e626f47c9b7789e7c255ccafc20c6a6c6a4bff9694fe2e52356ed66e67ec8"}
+{"bytes": 38511, "file": "../repo/experiments/runs/20261228T201954Z-fe45fc6fe10c/outputs/events-0000-000000.jsonl", "role": "distinct", "sha256": "2e14a908ceb907be563d8653d01c8df6486b0cb15fea1d31300af693a63fd0ef"}
+{"bytes": 136821, "file": "experiments/runs/20261229T052052Z-4b73b6d76818/outputs/events-0000-000000.jsonl", "role": "neighbor", "sha256": "43e6662f593691e54e1ab580e997b432835156249682a6fe4c65400ee7e613cb"}
+{"bytes": 38551, "file": "../repo/experiments/runs/20261228T201806Z-93b9474fb853/outputs/events-0000-000000.jsonl", "role": "top", "sha256": "e88378493af6fa15a6a1ebc03fd42a8a055240ed77673aaf32e95de337cf2e9e"}

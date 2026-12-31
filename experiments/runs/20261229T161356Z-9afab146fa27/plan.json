@@ -1,0 +1,30 @@
+{
+  "kind": "research",
+  "protocol": "L28",
+  "question": "Q23 F10 竞争解释的最低成本判别",
+  "baseline": "旧快照 ac2f2b8，按 sources 指定对照，同图或同状态配对，采用原事件原分母。",
+  "change": "相同温度1.5，逐个标量变换及全向量softmax，固定类别和有效槽，复查跨图同类TP与FP严格逆序。",
+  "dataset": "COCO 2017 仓库已封存输出或原核表事件，仅开发性分析，禁用 V4000 调参",
+  "split": "D256 后128图",
+  "seed": 42,
+  "metric": "相同温度1.5，逐个标量变换及全向量softmax，固定类别和有效槽，复查跨图同类TP与FP严格逆序。",
+  "decision_rule": "若未经过滤已出现逆序，支持向量归一化可换序，不能替原论文AP归因。",
+  "stop_rule": "一轮 CPU 重放，单进程，预算 120 s，最多 2000 次按图重抽（配额置换10000，标签1000）。输入不一致或复核失败则停止此项，另立子运行。事件率不足100例或20个事件图不判群体。禁止用相近代理替代原指标。",
+  "falsification": "相反方向削弱对应的强预测。共因、弱干预、阈值未过或缺数据均保留未决。详见 docs/DETR-competing-hypotheses.md。",
+  "parent": "20261229T160928Z-075094abbe37",
+  "sources": {
+    "r18": "20261228T194520Z-e1915c8191c6",
+    "r9": "20261228T193721Z-5d73740b9e10",
+    "r10": "20261228T193744Z-57cdbf28ebe3",
+    "r11": "20261228T194007Z-f4f8a64bcb89",
+    "r12": "20261228T194208Z-88fe558f5db5"
+  },
+  "inputs": {
+    "r18": "experiments/runs/20261228T194520Z-e1915c8191c6/outputs",
+    "r9": "experiments/runs/20261228T193721Z-5d73740b9e10/outputs",
+    "r10": "experiments/runs/20261228T193744Z-57cdbf28ebe3/outputs",
+    "r11": "experiments/runs/20261228T194007Z-f4f8a64bcb89/outputs",
+    "r12": "experiments/runs/20261228T194208Z-88fe558f5db5/outputs"
+  },
+  "extension": "基于首轮结果追加的探索，独立于留出集。训练探针按原顺序种子42，固定初始匹配，所有臂共享AdamW步长0.003、衰减0.0001、裁剪0.1和32批四图。若改背景，负权0.1；回归采用双精度中心差分1e−6。复核P32原评分通过后再执行T128扩展。"
+}

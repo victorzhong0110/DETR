@@ -1,0 +1,33 @@
+{
+  "kind": "research",
+  "protocol": "L07",
+  "question": "F19–22 Q15 Q33 竞争解释的最低成本判别",
+  "baseline": "旧快照 ac2f2b8，按 sources 指定对照，同图或同状态配对，采用原事件原分母。",
+  "change": "固定低高各32张，精确 GT 数分层置换，高低内可交换图和收益分别记录。三个K逐图删除。四格覆盖和近邻逐图并列。",
+  "dataset": "COCO 2017 仓库已封存输出或原核表事件，仅开发性分析，禁用 V4000 调参",
+  "split": "D64 配额两因素",
+  "seed": 42,
+  "metric": "固定低高各32张，精确 GT 数分层置换，高低内可交换图和收益分别记录。三个K逐图删除。四格覆盖和近邻逐图并列。",
+  "decision_rule": "10000次分层后尾频仍低于0.05才削弱纯GT数量代理。若去一图符号可归零则削弱符号稳健性。覆盖不外推AP。",
+  "stop_rule": "一轮 CPU 重放，单进程，预算 120 s，最多 2000 次按图重抽（配额置换10000，标签1000）。输入不一致或复核失败则停止此项，另立子运行。事件率不足100例或20个事件图不判群体。禁止用相近代理替代原指标。",
+  "falsification": "相反方向削弱对应的强预测。共因、弱干预、阈值未过或缺数据均保留未决。详见 docs/DETR-competing-hypotheses.md。",
+  "parent": "20261229T052236Z-71839a1dc7f0",
+  "sources": {
+    "r174": "20261229T052236Z-71839a1dc7f0",
+    "r126": "20261229T031408Z-cf7b1e8d5d33",
+    "r175": "20261229T052440Z-a3e87bfe3871",
+    "r178": "20261229T052518Z-41486a6816d7",
+    "r47": "20261228T201806Z-93b9474fb853",
+    "r53": "20261228T201954Z-fe45fc6fe10c",
+    "r172": "20261229T052052Z-4b73b6d76818"
+  },
+  "inputs": {
+    "r174": "experiments/runs/20261229T052236Z-71839a1dc7f0/outputs",
+    "r126": "experiments/runs/20261229T031408Z-cf7b1e8d5d33/outputs",
+    "r175": "experiments/runs/20261229T052440Z-a3e87bfe3871/outputs",
+    "r178": "experiments/runs/20261229T052518Z-41486a6816d7/outputs",
+    "r47": "experiments/runs/20261228T201806Z-93b9474fb853/outputs",
+    "r53": "experiments/runs/20261228T201954Z-fe45fc6fe10c/outputs",
+    "r172": "experiments/runs/20261229T052052Z-4b73b6d76818/outputs"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "research",
+  "question": "E04 密度选窗能否超过轮换和最高分",
+  "baseline": "DETR R50 e632da11 frozen, paired default arm",
+  "change": "lower",
+  "metric": "小目标AP，整体AP，覆盖",
+  "decision_rule": "密度比轮换高1点且整体不降0.5才值得继续，四窗另列",
+  "stop_rule": "D64 G0 与四角各一次，后续仅重放。非有限或输入不全停止，重试另记。",
+  "dataset": "COCO 2017 bbox",
+  "split": "ab82d75 预定 val D256，train T512 前128及 P128，禁用 V4000",
+  "seed": 42,
+  "inputs": {
+    "ann": "../data/val.json",
+    "ids": "../data/images.json",
+    "cache": "experiments/runs/20261229T030734Z-5f2aca95a3ba/outputs"
+  },
+  "parameters": {},
+  "upstream": "ab82d75df49ea5e7f83a81430c5ce4e3275204d5"
+}

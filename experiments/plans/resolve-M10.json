@@ -1,0 +1,34 @@
+{
+  "kind": "research",
+  "protocol": "M10",
+  "question": "F01A F03A F04A Q12B 未决预测的追加判别",
+  "hypotheses": "F01A F03A F04A Q12B",
+  "baseline": "56ef8ca 既有分组与归档对照。固定同一图、输出或状态，单独检验指定差异。",
+  "change": "逐GT算六层所有槽的最大IoU与原槽IoU，不要求配对。区分追回、回退、双漏及换槽救回。",
+  "dataset": "COCO 2017 归档预测与标注。只用开发数据，不使用 V4000。",
+  "split": "D256 按原 GT 顺序，六层冻结输出。缺 crowd，不报告标准AP。",
+  "seed": 42,
+  "metric": "逐GT算六层所有槽的最大IoU与原槽IoU，不要求配对。区分追回、回退、双漏及换槽救回。",
+  "decision_rule": "过半追回跨过.5支持几何主导，低于半数削弱主导。双漏中全程无框过半支持缺框。原槽先过线丢失、另一槽仍达标才算先后。换槽仍命中是分母差的直接例子。",
+  "stop_rule": "单线程 CPU，每个协议最多 180 秒。原件、对齐或基线校验失败立即停止并保留，不填补。稀少事件（分母不足100或事件图不足20）只报告局部读数。探索性，不作总体显著性结论。",
+  "falsification": "反向结果削弱该预测。代理不能直接裁决原协议，强度不足或跨零保留未决。",
+  "parent": "20261229T232835Z-19c96a3878cf",
+  "sources": {
+    "r234": "20261229T232835Z-19c96a3878cf",
+    "r4": "20261228T193550Z-e19f136dcbcf",
+    "r9": "20261228T193721Z-5d73740b9e10",
+    "r10": "20261228T193744Z-57cdbf28ebe3",
+    "r11": "20261228T194007Z-f4f8a64bcb89",
+    "r12": "20261228T194208Z-88fe558f5db5",
+    "r13": "20261228T194417Z-802e864d276b"
+  },
+  "inputs": {
+    "r234": "experiments/runs/20261229T232835Z-19c96a3878cf/outputs",
+    "r4": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs",
+    "r9": "experiments/runs/20261228T193721Z-5d73740b9e10/outputs",
+    "r10": "experiments/runs/20261228T193744Z-57cdbf28ebe3/outputs",
+    "r11": "experiments/runs/20261228T194007Z-f4f8a64bcb89/outputs",
+    "r12": "experiments/runs/20261228T194208Z-88fe558f5db5/outputs",
+    "r13": "experiments/runs/20261228T194417Z-802e864d276b/outputs"
+  }
+}

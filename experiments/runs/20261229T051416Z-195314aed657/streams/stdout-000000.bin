@@ -1,0 +1,66 @@
+030612 fetch completed
+030711 prefix completed AP=52.99912 APS=31.11077 hits=361 dup=1580
+030734 windows completed
+030820 tc completed AP=41.01891 APS=9.52056 hits=608 dup=1938
+030823 rtcache completed AP=60.86251 APS=45.48972 hits=397 dup=1065
+031101 c5 completed AP=42.35199 APS=9.75196 hits=614 dup=1953
+031111 k1 completed AP=42.25473 APS=9.79571 hits=613 dup=1952 switch=0 retained=0 conflict=0 auxpos=0 teach=0
+031111 energy completed AP=16.44571 APS=5.26459 hits=97 dup=613 covered=[196, 221]
+031121 missing completed AP=42.42428 APS=9.74469 hits=613 dup=1957 switch=0 retained=0 conflict=0 auxpos=0 teach=0
+031131 ignore completed AP=42.40831 APS=9.74484 hits=614 dup=1958 switch=0 retained=0 conflict=0 auxpos=0 teach=0
+031142 k5 completed AP=42.12909 APS=9.66603 hits=612 dup=1961 switch=0 retained=0 conflict=3416 auxpos=4300 teach=0
+031145 fixed completed AP=42.35617 APS=9.84863 hits=613 dup=1955
+031147 random completed AP=14.7861 APS=0.52255 hits=69 dup=535 covered=[164, 221]
+031152 dual completed AP=42.42281 APS=9.73449 hits=614 dup=1952 switch=0 retained=0 conflict=3416 auxpos=4300 teach=0 cosine_mean=0.51813
+031202 isolated completed AP=42.42281 APS=9.73449 hits=614 dup=1952 switch=0 retained=0 conflict=3416 auxpos=4300 teach=0 cosine_mean=0.51813
+031211 private completed AP=42.25473 APS=9.79571 hits=613 dup=1952 switch=0 retained=0 conflict=3416 auxpos=4300 teach=0 cosine_mean=0.52074
+031220 noTeacher completed AP=42.25035 APS=9.8508 hits=612 dup=1955 switch=0 retained=0 conflict=0 auxpos=0 teach=0
+031221 oracle completed AP=16.5905 APS=4.44396 hits=84 dup=644 covered=[191, 221]
+031231 teachAll completed AP=42.23846 APS=9.69198 hits=614 dup=1955 switch=0 retained=0 conflict=0 auxpos=0 teach=884
+031239 budgetRT completed AP=60.18858 APS=43.14335 hits=389 dup=494
+031241 teachBest completed AP=42.23235 APS=9.70138 hits=615 dup=1953 switch=0 retained=0 conflict=0 auxpos=0 teach=478
+031248 cut2 completed
+031253 teachRand completed AP=42.25867 APS=9.69199 hits=614 dup=1955 switch=0 retained=0 conflict=0 auxpos=0 teach=479
+031257 cut4 completed
+031258 top25 completed AP=49.37272 APS=27.79775 hits=312 dup=370
+031305 cut6 completed
+031306 free completed AP=42.25473 APS=9.79571 hits=613 dup=1952 switch=22 retained=0 conflict=0 auxpos=0 teach=0
+031313 top75 completed AP=50.99303 APS=30.58782 hits=354 dup=1257
+031315 mixture completed
+031318 persist completed AP=42.37355 APS=9.71633 hits=612 dup=1959 switch=193 retained=104 conflict=0 auxpos=0 teach=0
+031321 scalar completed AP=42.3562 APS=9.84863 hits=613 dup=1955
+031329 distinct25 completed AP=49.60958 APS=27.37367 hits=317 dup=177
+031329 randpersist completed AP=42.37297 APS=9.71631 hits=612 dup=1959 switch=148 retained=92 conflict=0 auxpos=0 teach=0
+031339 distinct75 completed AP=52.81885 APS=31.37732 hits=355 dup=1018
+031354 strata50 completed AP=51.44973 APS=29.11653 hits=340 dup=695
+031408 denseK completed AP=50.35089 APS=30.46557 hits=350 dup=601
+031415 permK completed AP=49.77712 APS=28.78002 hits=340 dup=783
+031458 gate completed AP=42.3562 APS=9.84863 hits=613 dup=1955
+031541 lower completed AP=44.98112 APS=14.16706 hits=327 dup=321
+031548 rotate completed AP=44.27904 APS=17.24048 hits=335 dup=343
+031555 highest completed AP=43.33296 APS=18.51934 hits=344 dup=375
+031602 density completed AP=44.02563 APS=18.9334 hits=345 dup=383
+031609 allfour completed AP=45.25258 APS=32.99526 hits=373 dup=312
+031621 dec2 completed AP=40.47689 APS=8.85973 hits=597 dup=2343
+031641 enc0 completed AP=0.01085 APS=0.0 hits=33 dup=22
+031733 drop completed AP=42.40811 APS=9.69942 hits=610 dup=1949
+031816 meanGate completed AP=42.3562 APS=9.84863 hits=613 dup=1955
+031929 baselineRT completed AP=70.17225 APS=46.85715 hits=802 dup=2009
+031937 Q10 completed AP=70.1731 APS=46.86564 hits=803 dup=2026
+031937 shuffle failed
+031946 Q11 completed AP=70.17308 APS=46.86572 hits=802 dup=2017
+031954 Q00 completed AP=70.17315 APS=46.86561 hits=802 dup=2004
+032002 Q01 completed AP=70.17299 APS=46.86557 hits=802 dup=2007
+032010 focal completed AP=70.17305 APS=46.86176 hits=802 dup=1987
+032017 qfl completed AP=70.17275 APS=46.86267 hits=802 dup=2001
+032025 vfl completed AP=70.1731 APS=46.8657 hits=802 dup=2011
+032032 double completed AP=70.17545 APS=46.86847 hits=803 dup=1981
+032403 shuffle completed AP=42.35617 APS=9.84863 hits=613 dup=1955
+032524 dc5 completed
+032650 none completed AP=42.29247 APS=9.74753 hits=613 dup=1934
+032650 neck completed AP=42.338 APS=9.72638 hits=613 dup=1953
+032651 both completed AP=42.38313 APS=9.70952 hits=613 dup=1924
+032651 encoder completed AP=42.22244 APS=9.5234 hits=615 dup=1928
+032757 coarse completed AP=43.91355 APS=25.31414 hits=366 dup=1705
+032803 oracleWindow completed AP=47.40435 APS=25.50335 hits=365 dup=353 gain_zero=45
+{'quality': [-1.6746768849884575e-05, -0.0001691709035327449, -0.0001524241346828603], 'transfer': [0.04552829166340899, 0.160694612205603, 0.115166320542194]}

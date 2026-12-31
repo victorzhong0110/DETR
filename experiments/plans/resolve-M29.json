@@ -1,0 +1,36 @@
+{
+  "kind": "research",
+  "protocol": "M29",
+  "question": "Q02A Q02B Q35A Q35B 未决预测的追加判别",
+  "hypotheses": "Q02A Q02B Q35A Q35B",
+  "baseline": "56ef8ca 既有分组与归档对照。固定同一图、输出或状态，单独检验指定差异。",
+  "change": "重放原四格置信指数及三种损失的P128 AP50、AP75及绝对目标偏差。",
+  "dataset": "COCO 2017 归档预测与标注。只用开发数据，不使用 V4000。",
+  "split": "RT冻结 T128/P128",
+  "seed": 42,
+  "metric": "重放原四格置信指数及三种损失的P128 AP50、AP75及绝对目标偏差。",
+  "decision_rule": "锁定IoU仍出现目标变化只支持局部反馈。若固定框出现相反AP变化说明无须移动框也可能发生，不代替跨架构。",
+  "stop_rule": "单线程 CPU，每个协议最多 180 秒。原件、对齐或基线校验失败立即停止并保留，不填补。稀少事件（分母不足100或事件图不足20）只报告局部读数。探索性，不作总体显著性结论。",
+  "falsification": "反向结果削弱该预测。代理不能直接裁决原协议，强度不足或跨零保留未决。",
+  "parent": "20261228T201819Z-c535523b0ec1",
+  "sources": {
+    "r48": "20261228T201819Z-c535523b0ec1",
+    "r139": "20261229T031937Z-4a0a7eb12ac6",
+    "r141": "20261229T031946Z-68ff19e9b3a3",
+    "r142": "20261229T031954Z-701c1fec8603",
+    "r143": "20261229T032002Z-6d9d85e215bf",
+    "r144": "20261229T032010Z-7176d59289cc",
+    "r145": "20261229T032017Z-f06677ec0306",
+    "r146": "20261229T032025Z-5de0fb1abbe3"
+  },
+  "inputs": {
+    "r48": "experiments/runs/20261228T201819Z-c535523b0ec1/outputs",
+    "r139": "experiments/runs/20261229T031937Z-4a0a7eb12ac6/outputs",
+    "r141": "experiments/runs/20261229T031946Z-68ff19e9b3a3/outputs",
+    "r142": "experiments/runs/20261229T031954Z-701c1fec8603/outputs",
+    "r143": "experiments/runs/20261229T032002Z-6d9d85e215bf/outputs",
+    "r144": "experiments/runs/20261229T032010Z-7176d59289cc/outputs",
+    "r145": "experiments/runs/20261229T032017Z-f06677ec0306/outputs",
+    "r146": "experiments/runs/20261229T032025Z-5de0fb1abbe3/outputs"
+  }
+}

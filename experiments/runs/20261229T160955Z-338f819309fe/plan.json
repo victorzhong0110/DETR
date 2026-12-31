@@ -1,0 +1,37 @@
+{
+  "kind": "research",
+  "protocol": "L14",
+  "question": "F43–45 Q03 Q05 Q06 竞争解释的最低成本判别",
+  "baseline": "旧快照 ac2f2b8，按 sources 指定对照，同图或同状态配对，采用原事件原分母。",
+  "change": "核对隐藏掩码与受影响槽，按图查忽略项和保留项。只比较共同32图各步命中得失及槽类别变化。",
+  "dataset": "COCO 2017 仓库已封存输出或原核表事件，仅开发性分析，禁用 V4000 调参",
+  "split": "P128与固定P32",
+  "seed": 42,
+  "metric": "核对隐藏掩码与受影响槽，按图查忽略项和保留项。只比较共同32图各步命中得失及槽类别变化。",
+  "decision_rule": "若终点收益只来自一图不支持普遍改善。命中变化不代表AP交叉。对直接删层仅量化损伤。",
+  "stop_rule": "一轮 CPU 重放，单进程，预算 120 s，最多 2000 次按图重抽（配额置换10000，标签1000）。输入不一致或复核失败则停止此项，另立子运行。事件率不足100例或20个事件图不判群体。禁止用相近代理替代原指标。",
+  "falsification": "相反方向削弱对应的强预测。共因、弱干预、阈值未过或缺数据均保留未决。详见 docs/DETR-competing-hypotheses.md。",
+  "parent": "20261228T201819Z-c535523b0ec1",
+  "sources": {
+    "r48": "20261228T201819Z-c535523b0ec1",
+    "r99": "20261229T031121Z-5b8a046bb949",
+    "r100": "20261229T031131Z-bee3175d0517",
+    "r97": "20261229T031111Z-8a1033d8a3f6",
+    "r96": "20261229T031101Z-727fb51e6ac1",
+    "r136": "20261229T031733Z-cb270389b68c",
+    "r134": "20261229T031621Z-d2621857790a",
+    "r135": "20261229T031641Z-b182bf2d6fd8",
+    "r180": "20261229T052624Z-e4ee5a99a420"
+  },
+  "inputs": {
+    "r48": "experiments/runs/20261228T201819Z-c535523b0ec1/outputs",
+    "r99": "experiments/runs/20261229T031121Z-5b8a046bb949/outputs",
+    "r100": "experiments/runs/20261229T031131Z-bee3175d0517/outputs",
+    "r97": "experiments/runs/20261229T031111Z-8a1033d8a3f6/outputs",
+    "r96": "experiments/runs/20261229T031101Z-727fb51e6ac1/outputs",
+    "r136": "experiments/runs/20261229T031733Z-cb270389b68c/outputs",
+    "r134": "experiments/runs/20261229T031621Z-d2621857790a/outputs",
+    "r135": "experiments/runs/20261229T031641Z-b182bf2d6fd8/outputs",
+    "r180": "experiments/runs/20261229T052624Z-e4ee5a99a420/outputs"
+  }
+}

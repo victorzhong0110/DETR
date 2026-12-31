@@ -1,0 +1,37 @@
+{
+  "kind": "research",
+  "protocol": "L03",
+  "question": "F10–12 Q23 竞争解释的最低成本判别",
+  "baseline": "旧快照 ac2f2b8，按 sources 指定对照，同图或同状态配对，采用原事件原分母。",
+  "change": "与原分数比单调映射 Brier、BCE 和固定箱 ECE，验证标签一致。按同类跨图 TP/FP 查尺寸映射新逆序。全局最高箱以原阈值破并列。",
+  "dataset": "COCO 2017 仓库已封存输出或原核表事件，仅开发性分析，禁用 V4000 调参",
+  "split": "D256 后128图",
+  "seed": 42,
+  "metric": "与原分数比单调映射 Brier、BCE 和固定箱 ECE，验证标签一致。按同类跨图 TP/FP 查尺寸映射新逆序。全局最高箱以原阈值破并列。",
+  "decision_rule": "连续损失同向且配对区间不跨零削弱纯分箱解释。拆分同尺寸与跨尺寸的逆序率，区分逆序和打平。约束误报后恢复召回才支持并列解释。",
+  "stop_rule": "一轮 CPU 重放，单进程，预算 120 s，最多 2000 次按图重抽（配额置换10000，标签1000）。输入不一致或复核失败则停止此项，另立子运行。事件率不足100例或20个事件图不判群体。禁止用相近代理替代原指标。",
+  "falsification": "相反方向削弱对应的强预测。共因、弱干预、阈值未过或缺数据均保留未决。详见 docs/DETR-competing-hypotheses.md。",
+  "parent": "20261228T194520Z-e1915c8191c6",
+  "sources": {
+    "r18": "20261228T194520Z-e1915c8191c6",
+    "r19": "20261228T194523Z-f5c9418944d1",
+    "r20": "20261228T194527Z-23e31ab0889d",
+    "r21": "20261228T194531Z-68d5cf9e15bb",
+    "r4": "20261228T193550Z-e19f136dcbcf",
+    "r9": "20261228T193721Z-5d73740b9e10",
+    "r10": "20261228T193744Z-57cdbf28ebe3",
+    "r11": "20261228T194007Z-f4f8a64bcb89",
+    "r12": "20261228T194208Z-88fe558f5db5"
+  },
+  "inputs": {
+    "r18": "experiments/runs/20261228T194520Z-e1915c8191c6/outputs",
+    "r19": "experiments/runs/20261228T194523Z-f5c9418944d1/outputs",
+    "r20": "experiments/runs/20261228T194527Z-23e31ab0889d/outputs",
+    "r21": "experiments/runs/20261228T194531Z-68d5cf9e15bb/outputs",
+    "r4": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs",
+    "r9": "experiments/runs/20261228T193721Z-5d73740b9e10/outputs",
+    "r10": "experiments/runs/20261228T193744Z-57cdbf28ebe3/outputs",
+    "r11": "experiments/runs/20261228T194007Z-f4f8a64bcb89/outputs",
+    "r12": "experiments/runs/20261228T194208Z-88fe558f5db5/outputs"
+  }
+}

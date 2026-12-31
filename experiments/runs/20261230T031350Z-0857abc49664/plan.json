@@ -1,0 +1,47 @@
+{
+  "kind": "research",
+  "protocol": "N35",
+  "hypotheses": "F43A F43B",
+  "question": "F43A F43B 单图敏感性",
+  "seed": 42,
+  "split": "P128",
+  "dataset": "原COCO train2017开发探针，未用V4000。",
+  "baseline": "冻结原320候选，端点复核误差<.001点。",
+  "change": "同时剔除同一探针图，比较原320三名单与均摊减权相对基准的AP差。",
+  "metric": "同时剔除同一探针图，比较原320三名单与均摊减权相对基准的AP差。",
+  "decision_rule": "128次差均正只支持抗单图删除。存在变号则局部判断保留单图敏感边界，不以128次为独立种子。",
+  "stop_rule": "单线程180秒，任一汇总不符停止。事后敏感性诊断。",
+  "sources": {
+    "r48": "20261228T201819Z-c535523b0ec1",
+    "r311": "20261230T025353Z-6ecdc7d847e7",
+    "r319": "20261230T025632Z-bff906b562ab",
+    "r100": "20261229T031131Z-bee3175d0517",
+    "r99": "20261229T031121Z-5b8a046bb949",
+    "r315": "20261230T025513Z-01a0774ccd81",
+    "r316": "20261230T025535Z-48a32585e76d",
+    "r317": "20261230T025554Z-6896461a9e57",
+    "r318": "20261230T025613Z-e6697d0781b4"
+  },
+  "inputs": {
+    "r48": "experiments/runs/20261228T201819Z-c535523b0ec1/outputs",
+    "r311": "experiments/runs/20261230T025353Z-6ecdc7d847e7/outputs",
+    "r319": "experiments/runs/20261230T025632Z-bff906b562ab/outputs",
+    "r100": "experiments/runs/20261229T031131Z-bee3175d0517/outputs",
+    "r99": "experiments/runs/20261229T031121Z-5b8a046bb949/outputs",
+    "r315": "experiments/runs/20261230T025513Z-01a0774ccd81/outputs",
+    "r316": "experiments/runs/20261230T025535Z-48a32585e76d/outputs",
+    "r317": "experiments/runs/20261230T025554Z-6896461a9e57/outputs",
+    "r318": "experiments/runs/20261230T025613Z-e6697d0781b4/outputs"
+  },
+  "arms": {
+    "base": 311,
+    "soft": 319,
+    "i42": 100,
+    "b42": 99,
+    "i137": 315,
+    "b137": 316,
+    "i2027": 317,
+    "b2027": 318
+  },
+  "parent": "20261230T025353Z-6ecdc7d847e7"
+}

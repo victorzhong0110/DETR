@@ -1,0 +1,32 @@
+{
+  "protocol": "P06s42R",
+  "parent": "20261230T192458Z-9980919becb5",
+  "hypotheses": "F31A F32B",
+  "question": "F31A F32B 同图锁N25该序末步参数及5%范数，C4/错位/C5，42另测局部、图均值、真实/错位邻域及同一真实参数打乱、均值替换。",
+  "baseline": "原 R50 e632da11 FP32 或原 RT-R50vd，冻结COCO标注及原顺序。",
+  "change": "同图锁N25该序末步参数及5%范数，C4/错位/C5，42另测局部、图均值、真实/错位邻域及同一真实参数打乱、均值替换。",
+  "metric": "AP75、AP小、AP小75、小中大严格命中，门控图内标准差。",
+  "decision_rule": "≥128张含小目标。三序均AP75和AP小高于两对照、AP小75配对区间全正削弱无定位；三序均低且全负支持局部劣势。局部SD<.001且邻域>.005并AP小胜局部、同参打乱与均值区间均正支持F32B；两者均低且不胜削弱充分性。",
+  "inputs": {
+    "ann": "../data/pann.json",
+    "weights": "../data/model.pth",
+    "features": "experiments/runs/20261230T192153Z-e8dcdd7c3063/outputs",
+    "aligned": "experiments/runs/20261230T030438Z-a6000cc2a0f5/outputs",
+    "shift": "experiments/runs/20261230T030613Z-eaa4e8231d1f/outputs",
+    "same": "experiments/runs/20261230T030736Z-6d0b575ab687/outputs",
+    "local": "experiments/runs/20261230T030852Z-ff5ae532bd43/outputs",
+    "context": "experiments/runs/20261230T031024Z-c88c5bb6828d/outputs",
+    "hood": "experiments/runs/20261230T075300Z-0086d4e0ee8a/outputs",
+    "permuted": "experiments/runs/20261230T075429Z-b68ee9fbae8b/outputs"
+  },
+  "parameters": {
+    "arm": "test"
+  },
+  "seed": 42,
+  "split": "E256 = COCO val2017 固定序 [256,512)",
+  "dataset": "COCO2017 仅开发，V4000禁止推理、选择和评价。",
+  "external_weights": true,
+  "stop_rule": "CPU≤4线程，预算1200秒。名单、散列或数值异常停止。按图配对重抽2000次中央95%区间；事件图不足20不判群体方向。探索性，未校正多重比较。",
+  "kind": "research",
+  "retry": "仅修正解码器输出的槽轴与臂轴。首试首图未完成，无合法端点。"
+}

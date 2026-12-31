@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/workspace/DETR/ledger.py", line 480, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/workspace/DETR/ledger.py", line 464, in main
+    with locked() as lockfd:
+         ^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "/workspace/DETR/ledger.py", line 149, in locked
+    raise RuntimeError("another experiment is active in this worktree") from None
+RuntimeError: another experiment is active in this worktree

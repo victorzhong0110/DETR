@@ -1,0 +1,40 @@
+{
+  "kind": "research",
+  "protocol": "N31R",
+  "question": "F20A F20B F21A F21B 原标注与条件控制",
+  "hypotheses": "F20A F20B F21A F21B",
+  "seed": 42,
+  "split": "D64",
+  "dataset": "COCO 2017，仅读取训练频次或按原开发集图号白名单评价。禁止V4000评价或选择。",
+  "baseline": "原冻结预测或R50 e632da11；压缩包 https://images.cocodataset.org/annotations/annotations_trainval2017.zip 。完整标注使用原ann2.json指纹。",
+  "change": "四格COCO含crowd AP逐图共用5000次重抽，按阈值处理忽略项；相同检测副本并列。",
+  "metric": "四格COCO含crowd AP逐图共用5000次重抽，按阈值处理忽略项；相同检测副本并列。",
+  "decision_rule": "单次全权重需复核到1e-6点，跨零未决。与原覆盖同向才支持覆盖机制，不能按三次重抽选区间。",
+  "stop_rule": "单线程CPU 180秒。指纹、类别、计数或原始AP校验不符即停，少于20事件图只报告局部。",
+  "sources": {
+    "r4": "20261228T193550Z-e19f136dcbcf",
+    "r234": "20261229T232835Z-19c96a3878cf",
+    "r47": "20261228T201806Z-93b9474fb853",
+    "r53": "20261228T201954Z-fe45fc6fe10c",
+    "r115": "20261229T031258Z-b649a58d35d4",
+    "r118": "20261229T031313Z-646da9ec321f",
+    "r122": "20261229T031329Z-2908b45cb8e3",
+    "r124": "20261229T031339Z-581f885e6a8a",
+    "r126": "20261229T031408Z-cf7b1e8d5d33"
+  },
+  "inputs": {
+    "r4": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs",
+    "r234": "experiments/runs/20261229T232835Z-19c96a3878cf/outputs",
+    "r47": "experiments/runs/20261228T201806Z-93b9474fb853/outputs",
+    "r53": "experiments/runs/20261228T201954Z-fe45fc6fe10c/outputs",
+    "r115": "experiments/runs/20261229T031258Z-b649a58d35d4/outputs",
+    "r118": "experiments/runs/20261229T031313Z-646da9ec321f/outputs",
+    "r122": "experiments/runs/20261229T031329Z-2908b45cb8e3/outputs",
+    "r124": "experiments/runs/20261229T031339Z-581f885e6a8a/outputs",
+    "r126": "experiments/runs/20261229T031408Z-cf7b1e8d5d33/outputs",
+    "annotations": "experiments/runs/20261230T024548Z-5d588cad1295/outputs/development.json"
+  },
+  "external_weights": false,
+  "parent": "20261230T024742Z-383dfccf9bf0",
+  "retry": "修复未定义的图号字典键，以原图ID映射至重抽列，判据、原始数据和种子不变。"
+}

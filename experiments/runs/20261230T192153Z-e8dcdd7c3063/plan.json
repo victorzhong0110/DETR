@@ -1,0 +1,24 @@
+{
+  "protocol": "P06",
+  "parent": "20261230T191007Z-6b450b338d30",
+  "hypotheses": "F31A F32B",
+  "question": "F31A F32B 冻结320/533提取同网格C4与C5，复用历史适配器，无更新。",
+  "baseline": "原 R50 e632da11 FP32 或原 RT-R50vd，冻结COCO标注及原顺序。",
+  "change": "冻结320/533提取同网格C4与C5，复用历史适配器，无更新。",
+  "metric": "逐图特征、尺寸",
+  "decision_rule": "只接受256张齐全且形状相等、无填充的网格，单独不判断。",
+  "inputs": {
+    "ann": "../data/pann.json",
+    "weights": "../data/model.pth",
+    "images": "../data/pval"
+  },
+  "parameters": {
+    "arm": "test"
+  },
+  "seed": 42,
+  "split": "E256 = COCO val2017 固定序 [256,512)",
+  "dataset": "COCO2017 仅开发，V4000禁止推理、选择和评价。",
+  "external_weights": true,
+  "stop_rule": "CPU≤4线程，预算900秒。名单、散列或数值异常停止。按图配对重抽2000次中央95%区间；事件图不足20不判群体方向。探索性，未校正多重比较。",
+  "kind": "research"
+}

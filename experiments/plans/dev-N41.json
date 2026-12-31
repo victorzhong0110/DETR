@@ -1,0 +1,27 @@
+{
+  "kind": "research",
+  "protocol": "N41",
+  "question": "F49A 开发集边界核查",
+  "hypotheses": "F49A",
+  "seed": 42,
+  "split": "T128 P128",
+  "dataset": "COCO 2017，仅读取训练频次或按原开发集图号白名单评价。禁止V4000评价或选择。",
+  "baseline": "原冻结预测或R50 e632da11；压缩包 https://images.cocodataset.org/annotations/annotations_trainval2017.zip 。完整标注使用原ann2.json指纹。",
+  "change": "固定N28阈值。另取RT归档train0–7，与D64不重叠，T/P分开列出。比较前300、全局100和每类首个保底后填满100。",
+  "metric": "同类IoU≥.5最大匹配，低频超额及保底净差，图重抽2000次。",
+  "decision_rule": "至少20损失图且低频占损失过半、份额差区间全正、保底低频净差全正才支持训练图局部富集，份额差全负削弱。不能代替新验证图。",
+  "stop_rule": "单线程CPU 180秒。指纹、类别、计数或原始AP校验不符即停，少于20事件图只报告局部。",
+  "sources": {
+    "r4": "20261228T193550Z-e19f136dcbcf",
+    "r234": "20261229T232835Z-19c96a3878cf",
+    "r95": "20261229T030823Z-bb67f9946766"
+  },
+  "inputs": {
+    "r4": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs",
+    "r234": "experiments/runs/20261229T232835Z-19c96a3878cf/outputs",
+    "r95": "experiments/runs/20261229T030823Z-bb67f9946766/outputs",
+    "archive": "../data/annotations_trainval2017.zip",
+    "subset": "../data/subset.json"
+  },
+  "external_weights": false
+}

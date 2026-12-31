@@ -1,0 +1,56 @@
+registered 20261229T030711Z-5e1760fcaa7a
+/home/agent/.local/lib/python3.12/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/agent/.local/lib/python3.12/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+loading annotations into memory...
+Done (t=0.34s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.02s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=0.43s).
+Accumulating evaluation results...
+DONE (t=0.28s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.530
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.756
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.551
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.311
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.556
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.679
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.416
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.632
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.659
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.361
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.652
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.858
+{'AP': np.float64(52.99912192010077), 'AP75': np.float64(55.13375269106001), 'APS': np.float64(31.110767695411834), 'APL': np.float64(67.90692059923612), 'AR': np.float64(65.88158298709912), 'hits': 361, 'n': 417, 'dup': 1580}
+fatal: Unable to create '/workspace/scratch/1ac2d75f9825/DETR/.git/worktrees/trials/index.lock': File exists.
+
+Another git process seems to be running in this repository, or the lock file may be stale
+Traceback (most recent call last):
+  File "/workspace/scratch/1ac2d75f9825/trials/ledger.py", line 480, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/workspace/scratch/1ac2d75f9825/trials/ledger.py", line 466, in main
+    return launch(args, lockfd)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/1ac2d75f9825/trials/ledger.py", line 287, in launch
+    finish(d, meta)
+  File "/workspace/scratch/1ac2d75f9825/trials/ledger.py", line 212, in finish
+    commit(d, f"Seal {d.name} ({meta['status']})")
+  File "/workspace/scratch/1ac2d75f9825/trials/ledger.py", line 67, in commit
+    git("add", "-f", "--", rel)
+  File "/workspace/scratch/1ac2d75f9825/trials/ledger.py", line 57, in git
+    return subprocess.check_output(["git", *args], cwd=ROOT, text=True).strip()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 466, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'add', '-f', '--', 'experiments/runs/20261229T030711Z-5e1760fcaa7a']' returned non-zero exit status 128.

@@ -1,0 +1,23 @@
+{
+  "kind": "research",
+  "question": "E14 统一前100，E13 伪标签纯度与召回。教师为RT-DETR。",
+  "baseline": "DETR R50 e632da11 frozen, paired default arm",
+  "change": "cut6",
+  "metric": "AP或同类贪心IoU≥0.5精确率和召回，小目标漏检",
+  "decision_rule": "阈值0.2/0.4/0.6与跨模型配对代价双高斯低均值后验≥0.5。相同图类等量差1pp仅作筛查。",
+  "stop_rule": "D64，未向学生提供审计真值，非crowd分母，不忽略crowd候选。与原文筛选器有差异。。非有限或输入不全停止，重试另记。",
+  "dataset": "COCO 2017 bbox",
+  "split": "ab82d75 预定 val D256，train T512 前128及 P128，禁用 V4000",
+  "seed": 42,
+  "inputs": {
+    "ids": "../data/images.json",
+    "ann": "../data/val.json",
+    "ref": "experiments/runs/20261229T030711Z-5e1760fcaa7a/outputs",
+    "rt0": "../native/experiments/runs/20261229T030823Z-bb67f9946766/outputs/val0.000.b64",
+    "rt1": "../native/experiments/runs/20261229T030823Z-bb67f9946766/outputs/val1.000.b64",
+    "cut2": "experiments/runs/20261229T031248Z-870c925b0d3d/outputs",
+    "cut4": "experiments/runs/20261229T031257Z-b21d757d180a/outputs"
+  },
+  "parameters": {},
+  "upstream": "ab82d75df49ea5e7f83a81430c5ce4e3275204d5"
+}

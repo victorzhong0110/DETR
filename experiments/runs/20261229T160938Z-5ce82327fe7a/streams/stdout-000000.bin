@@ -1,0 +1,1 @@
+L07 {"exchangeableImages": 33, "top": {"observed": [350, 6], "mean": 349.3989, "interval": [348.0, 351.0], "tail": 4446, "inHighLow": [[11, -10], [-3, 0]]}, "distinct": {"observed": [352, 6], "mean": 351.2372, "interval": [350.0, 353.0], "tail": 3703, "inHighLow": [[13, -8], [-2, 0]]}, "25": [5, 4, 6, 0], "50": [-1, -2, 2, 3], "75": [1, -1, 4, 2]}

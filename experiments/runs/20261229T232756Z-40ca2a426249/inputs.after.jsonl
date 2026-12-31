@@ -1,0 +1,5 @@
+{"bytes": 27675, "file": "experiments/runs/20261229T161014Z-f2f41b41bc66/outputs/events-0000-000000.jsonl", "role": "r203", "sha256": "36d9412433d9afe79aab05bdbdbb7235dd77cd62dad3f94c32ac429bae8826e1"}
+{"bytes": 187584, "file": "experiments/runs/20261229T161014Z-f2f41b41bc66/outputs/gradient.b64", "role": "r203", "sha256": "617a38f322cf10a245f0b8a884a0fffb93472958805a985df23ec9e1b2b079a7"}
+{"bytes": 285, "file": "experiments/runs/20261229T161014Z-f2f41b41bc66/outputs/summary.json", "role": "r203", "sha256": "12216287a1acf2f9cec931855645f76f2fe53892c25f5302b44da71ea10b9514"}
+{"bytes": 92565, "file": "experiments/runs/20261228T201819Z-c535523b0ec1/outputs/events-0000-000000.jsonl", "role": "r48", "sha256": "b4a2c16fec1ee1e3c063b17285a0412b5061e48e96e0960b1bf66bdbc97be83a"}
+{"bytes": 781969, "file": "experiments/runs/20261228T201819Z-c535523b0ec1/outputs/subset.json", "role": "r48", "sha256": "651f7c8fd3b9e58dce8212d74d84ca10c1d59978c71668d91d14daaa8cbab227"}

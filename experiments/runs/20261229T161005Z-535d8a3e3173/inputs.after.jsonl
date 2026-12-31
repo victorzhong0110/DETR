@@ -1,0 +1,4 @@
+{"bytes": 4873, "file": "experiments/runs/20261228T193653Z-84b59fce3dd0/outputs/events-0000-000000.jsonl", "role": "r6", "sha256": "d9dfbf05512ab344e1706cc4b43d6d16b221affeef3ea001965c7e8699a92488"}
+{"bytes": 311, "file": "experiments/runs/20261228T193653Z-84b59fce3dd0/outputs/summary.json", "role": "r6", "sha256": "6ba277d492d8d2e8d4a9cdcbaaee35dd9f32b2a9cc89ce9ec6bfc4d6bbfebaaa"}
+{"bytes": 984, "file": "experiments/runs/20261228T193653Z-ca5d22fb78a8/outputs/events-0000-000000.jsonl", "role": "r7", "sha256": "b7261e93b98204e0866fa739d3faf33195d0c07548f36df4018cc3fdc6d9432e"}
+{"bytes": 107, "file": "experiments/runs/20261228T193653Z-ca5d22fb78a8/outputs/summary.json", "role": "r7", "sha256": "d1995246b4f7492a04ffd053cb4c5d861b98510017fc9562be2ffd62b34b7ba4"}

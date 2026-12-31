@@ -1,0 +1,27 @@
+{
+  "protocol": "P16",
+  "parent": "20261230T191917Z-acf1dbf64129",
+  "hypotheses": "F15A F15B",
+  "question": "F15A F15B 核对scoring.py的分数及标签，负槽数与条件尾率按两个顺序做加法分解；按P128图重抽第65名负槽阈值，仅量化不确定性，不改阈值。",
+  "baseline": "原 R50 e632da11 FP32 或原 RT-R50vd，冻结COCO标注及原顺序。",
+  "change": "核对scoring.py的分数及标签，负槽数与条件尾率按两个顺序做加法分解；按P128图重抽第65名负槽阈值，仅量化不确定性，不改阈值。",
+  "metric": "两种分层共同层内，先换尾率再换负槽暴露及反向顺序。重抽阈值后E误报超额。",
+  "decision_rule": "沿用P11两分层门槛。两顺序尾率贡献均全正、均大于差的一半且阈值敏感性超额全正才保留组内局部方向，反之标明受限。不能排除未观测构成。",
+  "inputs": {
+    "ann": "../data/pann.json",
+    "source": "experiments/runs/20261230T191917Z-acf1dbf64129/outputs",
+    "cache": "experiments/runs/20261230T191045Z-24595d6abc30/outputs",
+    "threshold": "experiments/runs/20261228T205111Z-f6f6ac5248ec/outputs/summary.json",
+    "probe": "experiments/runs/20261228T205035Z-74ff372f55c4/outputs/samples-480.npy"
+  },
+  "parameters": {
+    "arm": "test"
+  },
+  "seed": 42,
+  "split": "E256 = COCO val2017 固定序 [256,512)",
+  "dataset": "COCO2017 仅开发，V4000禁止推理、选择和评价。",
+  "external_weights": true,
+  "stop_rule": "CPU≤4线程，预算180秒。名单、散列或数值异常停止。按图配对重抽2000次中央95%区间；事件图不足20不判群体方向。探索性，未校正多重比较。",
+  "kind": "research",
+  "seconds": 180
+}

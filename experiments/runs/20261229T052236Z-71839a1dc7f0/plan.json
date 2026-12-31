@@ -1,0 +1,19 @@
+{
+  "kind": "research",
+  "question": "E05 Does allocating K by density explain extra hits beyond random allocation, versus previous K50?",
+  "baseline": "D64 Top50 / Distinct50 / shuffled K25+75",
+  "change": "budgetReplay",
+  "metric": "hit delta pp, original pair damage, wins/losses, image bootstrap and balanced random budgets",
+  "decision_rule": "1pp and lower damage; require lower bound >0 for directional stability. Bootstrap is conditional on fixed allocation, no reselection",
+  "stop_rule": "10000 paired image draws + 10000 balanced random 32/32 draws. No forward Stop on missing inputs or nonfinite values.",
+  "dataset": "COCO 2017 bbox",
+  "split": "D64 417 GT",
+  "seed": 42,
+  "inputs": {
+    "top": "../repo/experiments/runs/20261228T201806Z-93b9474fb853/outputs/events-0000-000000.jsonl",
+    "distinct": "../repo/experiments/runs/20261228T201954Z-fe45fc6fe10c/outputs/events-0000-000000.jsonl",
+    "neighbor": "experiments/runs/20261229T052052Z-4b73b6d76818/outputs/events-0000-000000.jsonl",
+    "budget": "experiments/runs/20261229T031408Z-cf7b1e8d5d33/outputs/events-0000-000000.jsonl"
+  },
+  "parameters": {}
+}

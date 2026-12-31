@@ -1,0 +1,24 @@
+{
+  "protocol": "P07",
+  "parent": "20261230T191045Z-24595d6abc30",
+  "hypotheses": "F23B",
+  "question": "F23B 前三层固定；4/5/6层各单独将真实同槽方向与同槽范数做2×2置换。",
+  "baseline": "原 R50 e632da11 FP32 或原 RT-R50vd，冻结COCO标注及原顺序。",
+  "change": "前三层固定；4/5/6层各单独将真实同槽方向与同槽范数做2×2置换。",
+  "metric": "完整为参照，单换方向、单换范数、两者同换的COCO AP与命中。",
+  "decision_rule": "至少两层换方向比完整低≥1点且方向减范数AP区间全负，支持方向损伤更大；反向对称削弱。",
+  "inputs": {
+    "weights": "../data/model.pth",
+    "ann": "../data/pann.json",
+    "cache": "experiments/runs/20261230T191045Z-24595d6abc30/outputs"
+  },
+  "parameters": {
+    "arm": "test"
+  },
+  "seed": 42,
+  "split": "E前64图",
+  "dataset": "COCO2017 仅开发，V4000禁止推理、选择和评价。",
+  "external_weights": true,
+  "stop_rule": "CPU≤4线程，预算1200秒。名单、散列或数值异常停止。按图配对重抽2000次中央95%区间；事件图不足20不判群体方向。探索性，未校正多重比较。",
+  "kind": "research"
+}

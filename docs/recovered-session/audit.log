@@ -1,0 +1,56 @@
+registered 20261229T031239Z-0dc5255b1ecf
+loading annotations into memory...
+Done (t=0.52s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.01s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=0.39s).
+Accumulating evaluation results...
+DONE (t=0.40s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.602
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.777
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.632
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.431
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.665
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.757
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.461
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.705
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.728
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.530
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.748
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.886
+{'AP': np.float64(60.188575662589486), 'AP75': np.float64(63.24663291123911), 'APS': np.float64(43.14335398344865), 'APL': np.float64(75.67246047424045), 'AR': np.float64(72.75800596217366), 'hits': 389, 'n': 417, 'dup': 494}
+20261229T031239Z-0dc5255b1ecf   completed   0566827d0a578c5dca267bef9e82c769aafc3101
+registered 20261229T031248Z-870c925b0d3d
+loading annotations into memory...
+Done (t=0.58s)
+creating index...
+index created!
+{'kept': 1160, 'tp': 369, 'total': 417, 'small': 166, 'smallHit': 133, 'precision': 0.31810344827586207, 'recall': 0.8848920863309353}
+20261229T031248Z-870c925b0d3d   completed   069326c3009a81d480598a01140ee681bd63576e
+registered 20261229T031257Z-b21d757d180a
+loading annotations into memory...
+Done (t=0.68s)
+creating index...
+index created!
+{'kept': 441, 'tp': 316, 'total': 417, 'small': 166, 'smallHit': 101, 'precision': 0.7165532879818595, 'recall': 0.7577937649880095}
+20261229T031257Z-b21d757d180a   completed   873d941ab9a75d3c835d826541c59e62ad8110a1
+registered 20261229T031305Z-ae5a58105ca1
+loading annotations into memory...
+Done (t=0.84s)
+creating index...
+index created!
+{'kept': 278, 'tp': 247, 'total': 417, 'small': 166, 'smallHit': 69, 'precision': 0.8884892086330936, 'recall': 0.592326139088729}
+20261229T031305Z-ae5a58105ca1   completed   6eb8e8059b55ac8e72f22ccac626432d35928843
+registered 20261229T031315Z-4d4bccbe6a69
+loading annotations into memory...
+Done (t=0.60s)
+creating index...
+index created!
+{'kept': 3806, 'tp': 374, 'total': 417, 'small': 166, 'smallHit': 134, 'precision': 0.09826589595375723, 'recall': 0.8968824940047961, 'cut2': [{'kept': 1094, 'tp': 275, 'total': 417, 'small': 166, 'smallHit': 100, 'precision': 0.2513711151736746, 'recall': 0.6594724220623501}, {'kept': 1094, 'tp': 358, 'total': 417, 'small': 166, 'smallHit': 127, 'precision': 0.3272394881170018, 'recall': 0.8585131894484412}], 'cut4': [{'kept': 440, 'tp': 158, 'total': 417, 'small': 166, 'smallHit': 49, 'precision': 0.35909090909090907, 'recall': 0.37889688249400477}, {'kept': 440, 'tp': 316, 'total': 417, 'small': 166, 'smallHit': 101, 'precision': 0.7181818181818181, 'recall': 0.7577937649880095}], 'cut6': [{'kept': 278, 'tp': 123, 'total': 417, 'small': 166, 'smallHit': 31, 'precision': 0.44244604316546765, 'recall': 0.2949640287769784}, {'kept': 278, 'tp': 247, 'total': 417, 'small': 166, 'smallHit': 69, 'precision': 0.8884892086330936, 'recall': 0.592326139088729}]}
+20261229T031315Z-4d4bccbe6a69   completed   ab2b567292e8abe705514bbddaa0686502e277d7

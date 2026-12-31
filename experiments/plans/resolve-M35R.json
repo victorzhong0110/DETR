@@ -1,0 +1,34 @@
+{
+  "kind": "research",
+  "protocol": "M35R",
+  "question": "F43A F43B F35A F35B 未决预测的追加判别",
+  "hypotheses": "F43A F43B F35A F35B",
+  "baseline": "56ef8ca 既有分组与归档对照。固定同一图、输出或状态，单独检验指定差异。",
+  "change": "同原88项逐图删除名额，固定两项分母，background。仅96维偏置，32步AdamW，学习率.003，裁剪0.1。种子只改名单。",
+  "dataset": "COCO 2017 归档预测与标注。只用开发数据，不使用 V4000。",
+  "split": "T128→P128 800冻结输出，固定原顺序和初始指派。",
+  "seed": 137,
+  "metric": "同原88项逐图删除名额，固定两项分母，background。仅96维偏置，32步AdamW，学习率.003，裁剪0.1。种子只改名单。",
+  "decision_rule": "L32参考先复核，种子42名单须重合。三名单同向且总体过0.5或小目标过1点才判实用效果，符号反复仅提示名单敏感。不能外推原320。",
+  "stop_rule": "单线程 CPU，每个协议最多 180 秒。原件、对齐或基线校验失败立即停止并保留，不填补。稀少事件（分母不足100或事件图不足20）只报告局部读数。探索性，不作总体显著性结论。",
+  "falsification": "反向结果削弱该预测。代理不能直接裁决原协议，强度不足或跨零保留未决。",
+  "parent": "20261229T233646Z-86d02d8f1b69",
+  "sources": {
+    "r212": "20261229T161445Z-b9438978fee2",
+    "r99": "20261229T031121Z-5b8a046bb949",
+    "r48": "20261228T201819Z-c535523b0ec1",
+    "r51": "20261228T201916Z-b4c578b29898",
+    "r55": "20261228T202216Z-cc1e1d4806a3",
+    "r68": "20261228T204411Z-ce94cd15215d"
+  },
+  "inputs": {
+    "r212": "experiments/runs/20261229T161445Z-b9438978fee2/outputs",
+    "r99": "experiments/runs/20261229T031121Z-5b8a046bb949/outputs",
+    "r48": "experiments/runs/20261228T201819Z-c535523b0ec1/outputs",
+    "r51": "experiments/runs/20261228T201916Z-b4c578b29898/outputs",
+    "r55": "experiments/runs/20261228T202216Z-cc1e1d4806a3/outputs",
+    "r68": "experiments/runs/20261228T204411Z-ce94cd15215d/outputs"
+  },
+  "arm": "background",
+  "retry": "原脚本 io 被局部 IoU 数组遮蔽，改用明确导入的 io.BytesIO。其余训练、掩码、评估保持相同。"
+}

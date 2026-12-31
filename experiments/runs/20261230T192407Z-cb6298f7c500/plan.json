@@ -1,0 +1,24 @@
+{
+  "protocol": "P17",
+  "parent": "20261230T191917Z-acf1dbf64129",
+  "hypotheses": "F03A F08A F15A F15B F17B F19A F20B F21A F21B",
+  "question": "F03A F08A F15A F15B F17B F19A F20B F21A F21B P11回退7图、同层可比41图、K25变化8/18图不足门槛。按原开发序一次取余下488，不按结果选图，封顶1000。",
+  "baseline": "原 R50 e632da11 FP32 或原 RT-R50vd，冻结COCO标注及原顺序。",
+  "change": "P11回退7图、同层可比41图、K25变化8/18图不足门槛。按原开发序一次取余下488，不按结果选图，封顶1000。",
+  "metric": "名单、许可ID、文件尺寸与散列。",
+  "decision_rule": "全齐、与已恢复544张无字节重复、仅[512,1000)才进入下一阶段。",
+  "inputs": {
+    "archive": "../data/annotations_trainval2017.zip",
+    "split": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs/split.json",
+    "old": "experiments/runs/20261230T191007Z-6b450b338d30/outputs/events-0000-000000.jsonl"
+  },
+  "parameters": {
+    "arm": "test"
+  },
+  "seed": 42,
+  "split": "固定val开发序[512,1000)，不读取V4000图片",
+  "dataset": "COCO2017 仅开发，V4000禁止推理、选择和评价。",
+  "external_weights": true,
+  "stop_rule": "CPU≤4线程，预算900秒。名单、散列或数值异常停止。按图配对重抽2000次中央95%区间；事件图不足20不判群体方向。探索性，未校正多重比较。",
+  "kind": "engineering"
+}

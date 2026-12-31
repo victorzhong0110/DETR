@@ -1,0 +1,22 @@
+{
+  "kind": "research",
+  "question": "S-H3 Q37 Is weight rounding sensitivity different between transformer encoder and decoder at fixed precision?",
+  "baseline": "DETR R50 e632da11, frozen",
+  "change": "weightclean0",
+  "metric": "AP, APS, AP/clean",
+  "decision_rule": "Precheck clean logits and boxes <=1e-5 and identical metrics. >=.5 AP gap descriptive only. No latency or architecture claim.",
+  "stop_rule": "P128, frozen C5, one forward each, symmetric per-row linear weights incl QKV, float activations and arithmetic Stop on missing inputs or nonfinite values.",
+  "dataset": "COCO 2017 bbox",
+  "split": "P128 320/533 no updates",
+  "seed": 42,
+  "inputs": {
+    "features": "../data/tcache",
+    "weights": "../data/model.pth",
+    "subset": "../data/subset.json",
+    "base": "experiments/runs/20261229T030820Z-886c86a6ac33/outputs/summary.json"
+  },
+  "parameters": {
+    "module": "clean",
+    "bits": 0
+  }
+}

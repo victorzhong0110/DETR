@@ -1,0 +1,31 @@
+{
+  "kind": "research",
+  "protocol": "N32R",
+  "question": "Q14A Q14B 原标注与条件控制",
+  "hypotheses": "Q14A Q14B",
+  "seed": 42,
+  "split": "D32",
+  "dataset": "COCO 2017，仅读取训练频次或按原开发集图号白名单评价。禁止V4000评价或选择。",
+  "baseline": "原冻结预测或R50 e632da11；压缩包 https://images.cocodataset.org/annotations/annotations_trainval2017.zip 。完整标注使用原ann2.json指纹。",
+  "change": "在原分辨率和同一网格上，用规范化零遮窗外。预选完全包含普通目标最多的5/9角窗，仅计内部目标两档同类覆盖。",
+  "metric": "在原分辨率和同一网格上，用规范化零遮窗外。预选完全包含普通目标最多的5/9角窗，仅计内部目标两档同类覆盖。",
+  "decision_rule": "两个重抽区间全正支持独立收益，均负削弱。特权选择只是上界探针，不能复现真实窗口。",
+  "stop_rule": "4 CPU线程180秒，前两图全槽类别不一致停止。",
+  "sources": {
+    "r4": "20261228T193550Z-e19f136dcbcf",
+    "r234": "20261229T232835Z-19c96a3878cf",
+    "r9": "20261228T193721Z-5d73740b9e10",
+    "r10": "20261228T193744Z-57cdbf28ebe3"
+  },
+  "inputs": {
+    "r4": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs",
+    "r234": "experiments/runs/20261229T232835Z-19c96a3878cf/outputs",
+    "r9": "experiments/runs/20261228T193721Z-5d73740b9e10/outputs",
+    "r10": "experiments/runs/20261228T193744Z-57cdbf28ebe3/outputs",
+    "weights": "../data/model.pth",
+    "images": "../data/images"
+  },
+  "external_weights": true,
+  "parent": "20261230T024804Z-b1268ceb857b",
+  "retry": "首试单线程触发180秒上限。本次4线程，仅前两图重算整图核对，所有整图对照均用冻结原预测。原始分辨率、角窗、评价与判据不变。"
+}

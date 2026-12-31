@@ -1,0 +1,39 @@
+{
+  "protocol": "P32",
+  "parent": "20261230T201546Z-5c5a8514f35a",
+  "hypotheses": "F03A F31A F32B Q10A Q10B",
+  "question": "F03A F31A F32B Q10A Q10B 独立检出核验发现M/N有1480次外部路径缺失，共291个路径。只对原清单逐件复原。32张D和subset使用已有相同字节，T128与P128取原COCO图，DC5与M09按旧来源及散列。",
+  "baseline": "原 R50 e632da11 FP32 或原 RT-R50vd，冻结COCO标注及原顺序。",
+  "change": "独立检出核验发现M/N有1480次外部路径缺失，共291个路径。只对原清单逐件复原。32张D和subset使用已有相同字节，T128与P128取原COCO图，DC5与M09按旧来源及散列。",
+  "metric": "逐件字节数与SHA-256，M09附Git对象指纹。",
+  "decision_rule": "只纳入身份匹配的外部材料。M09只比整件指纹，不读表内记录。文件不可用单报，禁止重跑旧实验。",
+  "inputs": {
+    "subset": "experiments/runs/20261228T201819Z-c535523b0ec1/outputs/subset.json",
+    "split": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs/split.json",
+    "export": "experiments/runs/20261229T232835Z-19c96a3878cf/inputs.jsonl",
+    "images": "experiments/runs/20261230T022237Z-5bd554f1a88c/inputs.jsonl",
+    "dc": "experiments/runs/20261230T023853Z-295f182cf4ed/inputs.jsonl",
+    "val": "../data/pval"
+  },
+  "parameters": {
+    "arm": "test"
+  },
+  "seed": 42,
+  "split": "仅原T128及P128图，历史D子集、模型与外部文件只核验身份。",
+  "dataset": "COCO2017 仅开发，V4000禁止推理、选择和评价。",
+  "external_weights": true,
+  "stop_rule": "8路并发，850秒。名单或现有文件异常不覆盖；源失败保留每次尝试。无训练与评估。",
+  "kind": "engineering",
+  "sources": {
+    "train": [
+      "https://images.cocodataset.org/train2017/",
+      "https://s3.amazonaws.com/images.cocodataset.org/train2017/"
+    ],
+    "../data/dc5.pth": [
+      "https://dl.fbaipublicfiles.com/detr/detr-r50-dc5-f0fb7ef5.pth"
+    ],
+    "../round2/objects.csv": [
+      "https://raw.githubusercontent.com/katyazavr/sam2-interactive-segmentation/57a97f9da9c4473729c96e138043ec625f792051/data/processed/objects.csv"
+    ]
+  }
+}

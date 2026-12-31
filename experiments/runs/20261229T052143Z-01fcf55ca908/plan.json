@@ -1,0 +1,19 @@
+{
+  "kind": "research",
+  "question": "E04 Are G0+density and G1 comparable in measured latency at similar pixel count?",
+  "baseline": "G1 800/1333 NMS .7 max 100",
+  "change": "pairedLatency",
+  "metric": "paired wall ratio IQR, AP, APS, actual pixels and crop boundary IDs",
+  "decision_rule": "Median ratio within 5% descriptive only; require +1 APS and <=.5 AP loss. No isolated hardware guarantee.",
+  "stop_rule": "64 randomly ordered within-image pairs + first image warm-up pair. CPU 3 threads batch 1, file open through NMS, no archive time Stop on missing inputs or nonfinite values.",
+  "dataset": "COCO 2017 bbox",
+  "split": "D64",
+  "seed": 42,
+  "inputs": {
+    "ids": "../data/images.json",
+    "pics": "../data/dev",
+    "ann": "../data/val.json",
+    "weights": "../data/model.pth"
+  },
+  "parameters": {}
+}

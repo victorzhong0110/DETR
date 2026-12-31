@@ -1,0 +1,30 @@
+{
+  "kind": "research",
+  "protocol": "M25",
+  "question": "F48A F48B Q31B 未决预测的追加判别",
+  "hypotheses": "F48A F48B Q31B",
+  "baseline": "56ef8ca 既有分组与归档对照。固定同一图、输出或状态，单独检验指定差异。",
+  "change": "核对原两模型低代价配对。统计同类且均不达标数。用预测面积和GT数量两档四组分别重拟合EM，每图每类等名额重排。",
+  "dataset": "COCO 2017 归档预测与标注。只用开发数据，不使用 V4000。",
+  "split": "D64 原GT，不计 crowd。APnc 仅作敏感性分析。",
+  "seed": 42,
+  "metric": "核对原两模型低代价配对。统计同类且均不达标数。用预测面积和GT数量两档四组分别重拟合EM，每图每类等名额重排。",
+  "decision_rule": "原名单须完全复原。共同错误超过同类保留一半支持可靠性风险。分层追回与分数规则缺口过半支持拟合解释。仅作特权诊断。",
+  "stop_rule": "单线程 CPU，每个协议最多 180 秒。原件、对齐或基线校验失败立即停止并保留，不填补。稀少事件（分母不足100或事件图不足20）只报告局部读数。探索性，不作总体显著性结论。",
+  "falsification": "反向结果削弱该预测。代理不能直接裁决原协议，强度不足或跨零保留未决。",
+  "parent": "20261229T232835Z-19c96a3878cf",
+  "sources": {
+    "r234": "20261229T232835Z-19c96a3878cf",
+    "r4": "20261228T193550Z-e19f136dcbcf",
+    "r119": "20261229T031315Z-4d4bccbe6a69",
+    "r95": "20261229T030823Z-bb67f9946766",
+    "r92": "20261229T030711Z-5e1760fcaa7a"
+  },
+  "inputs": {
+    "r234": "experiments/runs/20261229T232835Z-19c96a3878cf/outputs",
+    "r4": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs",
+    "r119": "experiments/runs/20261229T031315Z-4d4bccbe6a69/outputs",
+    "r95": "experiments/runs/20261229T030823Z-bb67f9946766/outputs",
+    "r92": "experiments/runs/20261229T030711Z-5e1760fcaa7a/outputs"
+  }
+}

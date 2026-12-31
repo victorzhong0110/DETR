@@ -1,0 +1,4 @@
+from continue_study import *
+def paths(names):return {a:old(a)/'outputs' for a in names.split()}
+execute('smallGradient','endpoints.py','S-H1 是否主要影响小目标？','Small flips, rejects, gradient norms on images containing small GT','Describe same-state -p comparison only; gradient before batch normalization cannot isolate global update','128 training images, archived per-image gradients',paths('localRef logCost batchReg reject30'),old('localRef').name,baseline='localRef',split='T128')
+execute('commonCurve','endpoints.py','E12 同一32图上早期和终点是否同向？','0/5/11/21/32 AP and trapezoidal area divided by 32','0.5 AP at both step 5 and 32, descriptive only; no extrapolation to full training','Four cached P32 endpoints joined to original P32 scores',dict(subset=base['subset'],**paths('c5 dec2 enc0 drop')),old('c5').name,baseline='c5 frozen 6/6',split='P128 first 32, 320/533')

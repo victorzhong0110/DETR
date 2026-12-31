@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/8302f0b94c89/DETR/resolution_dev.py", line 200, in <module>
+    if __name__=='__main__':run(globals()[mode])
+                            ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/8302f0b94c89/DETR/resolution_core.py", line 150, in run
+    result=native(fn())
+                  ^^^^
+  File "/workspace/scratch/8302f0b94c89/DETR/resolution_dev.py", line 152, in M12
+    ratios=(z[s,4:]-z[s,2:])[keep].prod(1)/wh[j][keep].prod(1)
+            ~~~~~~~^~~~~~~~
+ValueError: operands could not be broadcast together with shapes (19,2) (19,4) 

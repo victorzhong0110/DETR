@@ -1,0 +1,20 @@
+{
+  "protocol": "N02",
+  "kind": "research",
+  "seed": 42,
+  "question": "F19A Q15A 开发集条件预测",
+  "hypotheses": "F19A Q15A",
+  "split": "D64",
+  "dataset": "COCO 2017 dev only, no V4000",
+  "baseline": "e62e346 M系列归档。沿用各自原图和名单。",
+  "change": "去掉中位并列，K25/50/75高减低每图收益",
+  "metric": "去掉中位并列，K25/50/75高减低每图收益",
+  "decision_rule": "K25区间全正支持冗余富集，全负削弱",
+  "stop_rule": "单线程180秒，断言失败停止，图重抽2000次95%区间跨零不判方向。事件图少于20仅限个案。探索性，无多重校正。",
+  "sources": {
+    "r243": "20261229T233217Z-6d22b6cb7856"
+  },
+  "inputs": {
+    "r243": "experiments/runs/20261229T233217Z-6d22b6cb7856/outputs"
+  }
+}
