@@ -1,4 +1,4 @@
-# L、M、N 系列　逐次运行与证据
+# L、M、N、P 系列　逐次运行与证据
 
 [判定总表](DETR-validation.md) · [全部登记](DETR-run-index.md) · [恢复说明](validation-history/README.md)
 
@@ -1906,7 +1906,7 @@ P128。仅以原始数组重建每臂差值极值与正向次数并比对摘要�
 
 ## N25o137aligned　F31A
 
-[20261230T072218Z-6ed333ad1027](../experiments/runs/20261230T072218Z-6ed333ad1027/) · [failed](../experiments/runs/20261230T072218Z-6ed333ad1027/end.json) · [计划](../experiments/runs/20261230T072218Z-6ed333ad1027/plan.json) · [输入](../experiments/runs/20261230T072218Z-6ed333ad1027/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T072218Z-6ed333ad1027/start.json) · [原始流](../experiments/runs/20261230T072218Z-6ed333ad1027/streams/) · [输出](../experiments/runs/20261230T072218Z-6ed333ad1027/outputs/) · 排除 · [批注](../experiments/runs/20261230T072218Z-6ed333ad1027/notes/20261230T075856Z-0c29fc7a8d81.json)
+[20261230T072218Z-6ed333ad1027](../experiments/runs/20261230T072218Z-6ed333ad1027/) · [failed](../experiments/runs/20261230T072218Z-6ed333ad1027/end.json) · [计划](../experiments/runs/20261230T072218Z-6ed333ad1027/plan.json) · [输入](../experiments/runs/20261230T072218Z-6ed333ad1027/inputs.jsonl) · [启动与环境](../experiments/runs/20261230T072218Z-6ed333ad1027/start.json) · [原始流](../experiments/runs/20261230T072218Z-6ed333ad1027/streams/) · [未产出，见封存清单](../experiments/runs/20261230T072218Z-6ed333ad1027/end.json) · 排除 · [批注](../experiments/runs/20261230T072218Z-6ed333ad1027/notes/20261230T075856Z-0c29fc7a8d81.json)
 
 上级 `20261230T030438Z-a6000cc2a0f5`。登记源码 `64e2e8ddb25af8953993b7621c12ecb31191a44a`，仓库入口 [dev_arms.py](../dev_arms.py)。
 
@@ -2107,3 +2107,525 @@ D32三图。D32按长宽比排序，取最小、中位下、最大各一，预�
 **判据**　两顺序均三图编码比<1且按平方和比严格同序支持局部趋势。模型比跨序翻转至少两图支持顺序敏感。仅三图不能区分形状与token。
 
 **记录**　复核22对并补8对。按长宽比升序，双调用先行与整图先行的编码器时间比分别为1.398/0.726、0.924/0.932、0.991/1.069，模型时间比仅中档跨1。两项判据均未过，三图且第三图跨进程。
+
+## P 系列　开发扩样与恢复
+
+### P01　F03A F08A F15A F15B F17B F19A F20B F21A F21B F23B F24B F25B F31A F32B F37A F49A
+
+[20261230T080758Z-3fea4baf2b3d](../experiments/runs/20261230T080758Z-3fea4baf2b3d/) · [父记录 20261228T193550Z-e19f136dcbcf](../experiments/runs/20261228T193550Z-e19f136dcbcf/) · [冻结计划](../experiments/runs/20261230T080758Z-3fea4baf2b3d/plan.json) · [启动与环境](../experiments/runs/20261230T080758Z-3fea4baf2b3d/start.json) · [incomplete](../experiments/runs/20261230T080758Z-3fea4baf2b3d/end.json) · [invalid](../experiments/runs/20261230T080758Z-3fea4baf2b3d/notes/20261230T190757Z-cc91aa2c4abd.json)
+
+**设计**　冻结顺序新增验证图、训练图与恢复RT权重 COCO开发序[0,512)，train子集[128,160)。
+
+**判据**　仅完整且通过校验的对应子集可进入后续，缺项原样列出。
+
+**排除**　原登记仅两件，无可归入此编号的下载产物。P00核对来源，P01R按原名单另行获取。
+
+### P00　F03A F08A F15A F15B F17B F19A F20B F21A F21B F23B F24B F25B F31A F32B F37A F49A
+
+[20261230T190822Z-949e8bcef2a9](../experiments/runs/20261230T190822Z-949e8bcef2a9/) · [父记录 20261230T080758Z-3fea4baf2b3d](../experiments/runs/20261230T080758Z-3fea4baf2b3d/) · [冻结计划](../experiments/runs/20261230T190822Z-949e8bcef2a9/plan.json) · [启动与环境](../experiments/runs/20261230T190822Z-949e8bcef2a9/start.json) · [completed](../experiments/runs/20261230T190822Z-949e8bcef2a9/end.json) · [engineering](../experiments/runs/20261230T190822Z-949e8bcef2a9/notes/20261230T191004Z-6fa221d02962.json)
+
+**设计**　核对开发/训练名单与完整旧 SHA，再取回原权重和官方标注包。 COCO开发序[0,512)，train子集[128,160)。
+
+**判据**　名单唯一且无交叉，仅接受与N19R/N27完整散列一致的文件，缺失停用。
+
+**材料核验**　官方标注包252907541字节，R50为166618694字节，均与历史完整SHA一致。开发序与训练子集ID交集空，图片另核。
+
+### P01R　F03A F08A F15A F15B F17B F19A F20B F21A F21B F23B F24B F25B F31A F32B F37A F49A
+
+[20261230T190847Z-1fb5cd0a4426](../experiments/runs/20261230T190847Z-1fb5cd0a4426/) · [父记录 20261230T080758Z-3fea4baf2b3d](../experiments/runs/20261230T080758Z-3fea4baf2b3d/) · [冻结计划](../experiments/runs/20261230T190847Z-1fb5cd0a4426/plan.json) · [启动与环境](../experiments/runs/20261230T190847Z-1fb5cd0a4426/start.json) · [completed](../experiments/runs/20261230T190847Z-1fb5cd0a4426/end.json) · [engineering](../experiments/runs/20261230T190847Z-1fb5cd0a4426/notes/20261230T191005Z-129f43093ebb.json)
+
+**设计**　冻结顺序新增验证图、训练图与恢复RT权重 COCO开发序[0,512)，train子集[128,160)。
+
+**判据**　仅完整且通过校验的对应子集可进入后续，缺项原样列出。
+
+**材料核验**　P01关联重取547件，缺0。512张开发图、32张训练图及3件RT文件。并不推定P01成功。进一步核对历史复用和散列。
+
+### P02　P01R
+
+[20261230T191007Z-6b450b338d30](../experiments/runs/20261230T191007Z-6b450b338d30/) · [父记录 20261230T190847Z-1fb5cd0a4426](../experiments/runs/20261230T190847Z-1fb5cd0a4426/) · [冻结计划](../experiments/runs/20261230T191007Z-6b450b338d30/plan.json) · [启动与环境](../experiments/runs/20261230T191007Z-6b450b338d30/start.json) · [completed](../experiments/runs/20261230T191007Z-6b450b338d30/end.json) · [engineering](../experiments/runs/20261230T191007Z-6b450b338d30/notes/20261230T191043Z-f1ff95ad173b.json)
+
+**设计**　核验图、权重、名单、旧输入、许可编号 COCO开发序[0,512)，train子集[128,160)。
+
+**判据**　D256逐张同哈希，E256旧图片输入未登记，材料齐全且无重复才继续。训练图历史复用单列。
+
+**材料核验**　D256全部逐图散列相同，开发扩展256、T加32未在所核历史图片清单中命中。全544张无重复；T的标注和旧预测有复用，不视为独立验证。
+
+### P03　F03A F08A F15A F15B F17B F19A F20B F21A F21B F23B F24B F25B F30A F30B
+
+[20261230T191045Z-24595d6abc30](../experiments/runs/20261230T191045Z-24595d6abc30/) · [父记录 20261230T191007Z-6b450b338d30](../experiments/runs/20261230T191007Z-6b450b338d30/) · [冻结计划](../experiments/runs/20261230T191045Z-24595d6abc30/plan.json) · [启动与环境](../experiments/runs/20261230T191045Z-24595d6abc30/start.json) · [completed](../experiments/runs/20261230T191045Z-24595d6abc30/end.json) · [engineering](../experiments/runs/20261230T191045Z-24595d6abc30/notes/20261230T191915Z-6fd622ec061c.json)
+
+**设计**　仅新增256图，800/1333。留存6层全槽及前128张第3层状态、前64张编码器输入；同前缀分数/同类NMS .7回填 ×25/50/75三层尾段配对。 E256 = COCO val2017 固定序 [256,512)。
+
+**判据**　仅完整名单和有限输出可用于后续，不在此选择方法。后续对照与方向单列。
+
+**材料核验**　E256仅顺序扩样。6层完整原件、6个预算臂各256图、128个前缀和64个编码器输入，后续按计划配对重放。
+
+### P11　F03A F08A F15A F15B F17B F19A F20B F21A F21B Q15A
+
+[20261230T191917Z-acf1dbf64129](../experiments/runs/20261230T191917Z-acf1dbf64129/) · [父记录 20261230T191045Z-24595d6abc30](../experiments/runs/20261230T191045Z-24595d6abc30/) · [冻结计划](../experiments/runs/20261230T191917Z-acf1dbf64129/plan.json) · [启动与环境](../experiments/runs/20261230T191917Z-acf1dbf64129/start.json) · [completed](../experiments/runs/20261230T191917Z-acf1dbf64129/end.json) · [inconclusive](../experiments/runs/20261230T191917Z-acf1dbf64129/notes/20261230T192151Z-c4f0baa6f79d.json)
+
+**设计**　新图重放N09、M12、N33、N06、N02、N03R、N31。各项按冻结定义，不把未显著视为等效。 E256 = COCO val2017 固定序 [256,512)。
+
+**判据**　F03原槽首次跌破时仍有同类替补占比区间高于一半且20图才支持先后，低于一半削弱。F08面积>1占比高于一半且扩减缩IoU区间均正支持，均反向削弱。F15密度3档及与人/横幅交叉，共同层双向标准化，两个划分均≥1000有效重抽且均差缩半支持A、均全正支持B。F17同图可比≥100图且非零≥20，近邻风险差区间正支持、负削弱。F19去中位并列K25两组均≥20变化图，组差区间正支持、负削弱。F20新增IoU<.6过半且严格净差区间全负且AP75下降大于AP50支持；反向且低质占比区间低于半削弱。F21A严格覆盖与AP交互区间均正且高额覆盖净增支持。B仅AP区间正且几何不增、留一类反号支持。Q15仅局部计数诊断。
+
+**条件对照**　E256几何回退仅7图，内区偏大比例0.498–0.557，近邻可比41图，K25两组变化8/18图。双向标准化的误报超额仍正，另做负槽分解。调配净增36/23但AP损失0.788，四格AP交互跨零。按事前开发上限补不足事件。
+
+### P04　F37A
+
+[20261230T191954Z-39a58eed89f8](../experiments/runs/20261230T191954Z-39a58eed89f8/) · [父记录 20261230T074149Z-04fef2c1cbde](../experiments/runs/20261230T074149Z-04fef2c1cbde/) · [冻结计划](../experiments/runs/20261230T191954Z-39a58eed89f8/plan.json) · [启动与环境](../experiments/runs/20261230T191954Z-39a58eed89f8/start.json) · [completed](../experiments/runs/20261230T191954Z-39a58eed89f8/end.json) · [inconclusive](../experiments/runs/20261230T191954Z-39a58eed89f8/notes/20261230T192151Z-4b03db15dcad.json)
+
+**设计**　新T32沿用N40 800/1333、每改配代价≤.13517与原P128隐藏态。逐4图，新增合格批与原N40的17批按原定义合并，新增另列。 train子集[128,160)及旧N40 T96/P128，训练图仅作局部探针。
+
+**判据**　合计至少20批，整头区间全正支持、全负削弱，新增方向冲突不判，不并入原选阈值批。
+
+**条件对照**　8批仅3批改配，整头新增−0.01222，与既有17批合并+0.02268，区间−0.04233至+0.11572，方向冲突。同步后外层调度脚本路径错误，未启动下一实验，原始终端存于validation-history/P04-dispatch.log。
+
+### P06　F31A F32B
+
+[20261230T192153Z-e8dcdd7c3063](../experiments/runs/20261230T192153Z-e8dcdd7c3063/) · [父记录 20261230T191007Z-6b450b338d30](../experiments/runs/20261230T191007Z-6b450b338d30/) · [冻结计划](../experiments/runs/20261230T192153Z-e8dcdd7c3063/plan.json) · [启动与环境](../experiments/runs/20261230T192153Z-e8dcdd7c3063/start.json) · [completed](../experiments/runs/20261230T192153Z-e8dcdd7c3063/end.json) · [engineering](../experiments/runs/20261230T192153Z-e8dcdd7c3063/notes/20261230T192536Z-54166ec1e2f1.json)
+
+**设计**　冻结320/533提取同网格C4与C5，复用历史适配器，无更新。 E256 = COCO val2017 固定序 [256,512)。
+
+**判据**　只接受256张齐全且形状相等、无填充的网格，单独不判断。
+
+**材料核验**　E256原图逐张生成320/533同网格C4、C5及位置张量，256份完整，未更新参数。
+
+### P16　F15A F15B
+
+[20261230T192348Z-9c9b9501b562](../experiments/runs/20261230T192348Z-9c9b9501b562/) · [父记录 20261230T191917Z-acf1dbf64129](../experiments/runs/20261230T191917Z-acf1dbf64129/) · [冻结计划](../experiments/runs/20261230T192348Z-9c9b9501b562/plan.json) · [启动与环境](../experiments/runs/20261230T192348Z-9c9b9501b562/start.json) · [completed](../experiments/runs/20261230T192348Z-9c9b9501b562/end.json) · [inconclusive](../experiments/runs/20261230T192348Z-9c9b9501b562/notes/20261230T192537Z-5db13b753da8.json)
+
+**设计**　核对scoring.py的分数及标签，负槽数与条件尾率按两个顺序做加法分解；按P128图重抽第65名负槽阈值，仅量化不确定性，不改阈值。 E256 = COCO val2017 固定序 [256,512)。
+
+**判据**　沿用P11两分层门槛。两顺序尾率贡献均全正、均大于差的一半且阈值敏感性超额全正才保留组内局部方向，反之标明受限。不能排除未观测构成。
+
+**条件对照**　重建原阈值0.937510848一致。密度内两顺序尾率贡献+0.305、+0.316，交叉分层+0.351、+0.300，均过半且区间全正。重抽阈值后E每图超额区间0.172–0.574。局部支持F15B，未识别其他场景因素。
+
+### P17　F03A F08A F15A F15B F17B F19A F20B F21A F21B
+
+[20261230T192407Z-cb6298f7c500](../experiments/runs/20261230T192407Z-cb6298f7c500/) · [父记录 20261230T191917Z-acf1dbf64129](../experiments/runs/20261230T191917Z-acf1dbf64129/) · [冻结计划](../experiments/runs/20261230T192407Z-cb6298f7c500/plan.json) · [启动与环境](../experiments/runs/20261230T192407Z-cb6298f7c500/start.json) · [completed](../experiments/runs/20261230T192407Z-cb6298f7c500/end.json) · [engineering](../experiments/runs/20261230T192407Z-cb6298f7c500/notes/20261230T192537Z-528a85b30958.json)
+
+**设计**　P11回退7图、同层可比41图、K25变化8/18图不足门槛。按原开发序一次取余下488，不按结果选图，封顶1000。 固定val开发序[512,1000)，不读取V4000图片。
+
+**判据**　全齐、与已恢复544张无字节重复、仅[512,1000)才进入下一阶段。
+
+**材料核验**　仅固定开发区最后488张，以ID筛取标注和图片。488份齐全，逐图尺寸合格，与前544张无重复字节。
+
+### P06s42　F31A F32B
+
+[20261230T192458Z-9980919becb5](../experiments/runs/20261230T192458Z-9980919becb5/) · [父记录 20261230T192153Z-e8dcdd7c3063](../experiments/runs/20261230T192153Z-e8dcdd7c3063/) · [冻结计划](../experiments/runs/20261230T192458Z-9980919becb5/plan.json) · [启动与环境](../experiments/runs/20261230T192458Z-9980919becb5/start.json) · [failed](../experiments/runs/20261230T192458Z-9980919becb5/end.json) · [invalid](../experiments/runs/20261230T192458Z-9980919becb5/notes/20261230T192536Z-f4592df55f8d.json)
+
+**设计**　同图锁N25该序末步参数及5%范数，C4/错位/C5，42另测局部、图均值、真实/错位邻域及同一真实参数打乱、均值替换。 E256 = COCO val2017 固定序 [256,512)。
+
+**判据**　≥128张含小目标。三序均AP75和AP小高于两对照、AP小75配对区间全正削弱无定位；三序均低且全负支持局部劣势。局部SD<.001且邻域>.005并AP小胜局部、同参打乱与均值区间均正支持F32B；两者均低且不胜削弱充分性。
+
+**排除**　首图输出以槽为首轴，被误作分支轴，严格zip检查阻断。原始行均无效。关联P06s42R只交换轴并断言形状。
+
+### P06s42R　F31A F32B
+
+[20261230T192539Z-b64478b4bbb2](../experiments/runs/20261230T192539Z-b64478b4bbb2/) · [父记录 20261230T192458Z-9980919becb5](../experiments/runs/20261230T192458Z-9980919becb5/) · [冻结计划](../experiments/runs/20261230T192539Z-b64478b4bbb2/plan.json) · [启动与环境](../experiments/runs/20261230T192539Z-b64478b4bbb2/start.json) · [completed](../experiments/runs/20261230T192539Z-b64478b4bbb2/end.json) · [inconclusive](../experiments/runs/20261230T192539Z-b64478b4bbb2/notes/20261230T193711Z-f38fb94cc33a.json)
+
+**设计**　同图锁N25该序末步参数及5%范数，C4/错位/C5，42另测局部、图均值、真实/错位邻域及同一真实参数打乱、均值替换。 E256 = COCO val2017 固定序 [256,512)。
+
+**判据**　≥128张含小目标。三序均AP75和AP小高于两对照、AP小75配对区间全正削弱无定位；三序均低且全负支持局部劣势。局部SD<.001且邻域>.005并AP小胜局部、同参打乱与均值区间均正支持F32B；两者均低且不胜削弱充分性。
+
+**条件对照**　142张含小目标。42序对齐、错位、等宽AP75为33.252、33.415、32.696。邻域门SD .002494低于.005，AP小6.762，未胜局部6.766，仍需更强描述量。
+
+### P05　F49A
+
+[20261230T192836Z-36afca3671d1](../experiments/runs/20261230T192836Z-36afca3671d1/) · [父记录 20261230T191007Z-6b450b338d30](../experiments/runs/20261230T191007Z-6b450b338d30/) · [冻结计划](../experiments/runs/20261230T192836Z-36afca3671d1/plan.json) · [启动与环境](../experiments/runs/20261230T192836Z-36afca3671d1/start.json) · [completed](../experiments/runs/20261230T192836Z-36afca3671d1/end.json) · [inconclusive](../experiments/runs/20261230T192836Z-36afca3671d1/notes/20261230T193711Z-fc141b3d80bc.json)
+
+**设计**　RT原640方形预处理，N28阈值6061。前300、全局100、各类首个保底再填满100。 E256 = COCO val2017 固定序 [256,512)。
+
+**判据**　至少20损失图且低频占损失过半、份额差区间全正、保底低频净差全正支持低频富集；20图且份额差全负削弱。仅检验富集，不否认个例。
+
+**条件对照**　47图丢79，其中低频13。低频份额差区间−.119至+.076，保底低频净差−1，未检出富集。进一步区分跨类淘汰与换配。
+
+### P13　Q04A Q04B
+
+[20261230T193417Z-5eb655504d85](../experiments/runs/20261230T193417Z-5eb655504d85/) · [父记录 20261230T192836Z-36afca3671d1](../experiments/runs/20261230T192836Z-36afca3671d1/) · [冻结计划](../experiments/runs/20261230T193417Z-5eb655504d85/plan.json) · [启动与环境](../experiments/runs/20261230T193417Z-5eb655504d85/start.json) · [completed](../experiments/runs/20261230T193417Z-5eb655504d85/end.json) · [inconclusive](../experiments/runs/20261230T193417Z-5eb655504d85/notes/20261230T193711Z-60c06baf74c0.json)
+
+**设计**　同一E256上对R50和RT均先按分数留50/100，再同类NMS关/.7/.5，真值密度10分层。 E256 = COCO val2017 固定序 [256,512)。
+
+**判据**　局部两模型变化符号随阈值或上限交叉且AP差绝对值≥.1才支持设置敏感。训练监督未交换，不能判原文配方。
+
+**条件对照**　前100时 DETR AP 48.740→48.605/47.903，RT 57.152→56.979/56.570，前50也同降。无原生监督交换。
+
+### P07　F23B
+
+[20261230T193450Z-111e4c639d5d](../experiments/runs/20261230T193450Z-111e4c639d5d/) · [父记录 20261230T191045Z-24595d6abc30](../experiments/runs/20261230T191045Z-24595d6abc30/) · [冻结计划](../experiments/runs/20261230T193450Z-111e4c639d5d/plan.json) · [启动与环境](../experiments/runs/20261230T193450Z-111e4c639d5d/start.json) · [completed](../experiments/runs/20261230T193450Z-111e4c639d5d/end.json) · [inconclusive](../experiments/runs/20261230T193450Z-111e4c639d5d/notes/20261230T193712Z-4847af44fe6d.json)
+
+**设计**　前三层固定；4/5/6层各单独将真实同槽方向与同槽范数做2×2置换。 E前64图。
+
+**判据**　至少两层换方向比完整低≥1点且方向减范数AP区间全负，支持方向损伤更大；反向对称削弱。
+
+**条件对照**　4/5/6层方向减幅度 AP 差+0.384、−0.080、+0.106，区间均跨零。4层联合损伤6.317点，需另看非加性。
+
+### P10　F30A F30B
+
+[20261230T193535Z-5fc4f9d86a39](../experiments/runs/20261230T193535Z-5fc4f9d86a39/) · [父记录 20261230T191045Z-24595d6abc30](../experiments/runs/20261230T191045Z-24595d6abc30/) · [冻结计划](../experiments/runs/20261230T193535Z-5fc4f9d86a39/plan.json) · [启动与环境](../experiments/runs/20261230T193535Z-5fc4f9d86a39/start.json) · [completed](../experiments/runs/20261230T193535Z-5fc4f9d86a39/end.json) · [inconclusive](../experiments/runs/20261230T193535Z-5fc4f9d86a39/notes/20261230T194006Z-489db9ec9d0a.json)
+
+**设计**　缓存编码器输入，无IO。首层裁尾至4倍数，同token全段、1:3、1:1顺序及等半批并行；预热后两顺序各5次。 E前12图，3线程，共享主机。
+
+**判据**　两顺序各≥10/12图等半<不等<整段支持首层局部计算趋势；同平方和批与序在两顺序均≥10/12同向且中位差>整段耗时10%支持形状敏感。不判原整机主因。
+
+**条件对照**　P22汇总，平方和顺序8/12、4/12，未达门槛；等长分段并批在两顺序均12/12更快。首层对执行形状敏感，不能外推整机。
+
+### P20　F49A
+
+[20261230T193626Z-551b46f342c1](../experiments/runs/20261230T193626Z-551b46f342c1/) · [父记录 20261230T192836Z-36afca3671d1](../experiments/runs/20261230T192836Z-36afca3671d1/) · [冻结计划](../experiments/runs/20261230T193626Z-551b46f342c1/plan.json) · [启动与环境](../experiments/runs/20261230T193626Z-551b46f342c1/start.json) · [failed](../experiments/runs/20261230T193626Z-551b46f342c1/end.json) · [invalid](../experiments/runs/20261230T193626Z-551b46f342c1/notes/20261230T193710Z-4d13211f350b.json)
+
+**设计**　同一E256，逐类100对全局100，分开统计最大匹配换配和首个同类合格框本身跌出。只重放输出。 E256 = COCO val2017 固定序 [256,512)。
+
+**判据**　逐类COCO AP须与P05完整列表相同。首合格全局名次>100且类内≤100才是跨类淘汰个案。少于20张低频事件图不判群体；不改变P05富集判据。
+
+**排除**　预留扩样标记误用了P20，循环取512条而预测来自E256，首图404678应为194724，已写256行全排除。越过256时缺压缩块失败，未触及V4000。P20R显式核对原事件图号后重新配对。
+
+### P20R　F49A
+
+[20261230T193715Z-db666765c785](../experiments/runs/20261230T193715Z-db666765c785/) · [父记录 20261230T193626Z-551b46f342c1](../experiments/runs/20261230T193626Z-551b46f342c1/) · [冻结计划](../experiments/runs/20261230T193715Z-db666765c785/plan.json) · [启动与环境](../experiments/runs/20261230T193715Z-db666765c785/start.json) · [completed](../experiments/runs/20261230T193715Z-db666765c785/end.json) · [inconclusive](../experiments/runs/20261230T193715Z-db666765c785/notes/20261230T194007Z-f2d652ead2c1.json)
+
+**设计**　同一E256，逐类100对全局100，分开统计最大匹配换配和首个同类合格框本身跌出。只重放输出。 E256 = COCO val2017 固定序 [256,512)。
+
+**判据**　逐类COCO AP须与P05完整列表相同。首合格全局名次>100且类内≤100才是跨类淘汰个案。少于20张低频事件图不判群体；不改变P05富集判据。
+
+**条件对照**　逐类100的官方AP与完整列表相同。79项中恢复73，含全部13个低频，首个合格框都被跨类截断。低频事件仅10图，需另段核对。
+
+### P08s42　F24B
+
+[20261230T193739Z-c6989cf1b20b](../experiments/runs/20261230T193739Z-c6989cf1b20b/) · [父记录 20261230T191045Z-24595d6abc30](../experiments/runs/20261230T191045Z-24595d6abc30/) · [冻结计划](../experiments/runs/20261230T193739Z-c6989cf1b20b/plan.json) · [启动与环境](../experiments/runs/20261230T193739Z-c6989cf1b20b/start.json) · [completed](../experiments/runs/20261230T193739Z-c6989cf1b20b/end.json) · [inconclusive](../experiments/runs/20261230T193739Z-c6989cf1b20b/notes/20261230T194326Z-857d2d72fcfc.json)
+
+**设计**　4–6层单头全部QKV行清零、8头各4行清零（等量12.5%）及原30%元素掩码，层随机流种子+层偏移。 E前128图。
+
+**判据**　至少两种子原30%保留<95%或AP降>1，或等量两臂AP变号且一臂区间离零支持掩码敏感；三种子所有臂保留≥95%且AP变化绝对值≤1，削弱偶然掩码强版本。单一模型不能判训练种子。
+
+**条件对照**　42原30%降0.745点，强命中保留557/564，单头和分散均小降，待合看三个种子。
+
+### P22　F23B F30A F30B
+
+[20261230T193826Z-6af402ecc4fc](../experiments/runs/20261230T193826Z-6af402ecc4fc/) · [父记录 20261230T193450Z-111e4c639d5d](../experiments/runs/20261230T193450Z-111e4c639d5d/) · [冻结计划](../experiments/runs/20261230T193826Z-6af402ecc4fc/plan.json) · [启动与环境](../experiments/runs/20261230T193826Z-6af402ecc4fc/start.json) · [completed](../experiments/runs/20261230T193826Z-6af402ecc4fc/end.json) · [inconclusive](../experiments/runs/20261230T193826Z-6af402ecc4fc/notes/20261230T194007Z-76469bef1c53.json)
+
+**设计**　P07后观察到双换与单换不同，按原重抽编号计算二阶差；P10按顺序汇总原定时比。 E前64及前12，复用重抽，事后交互。
+
+**判据**　AP交互区间不含零只记非加性，不据此改写F23B；按P10原10/12及10%门槛，仅限首层。
+
+**条件对照**　第4层双换AP交互−5.216 [−6.563,−2.468]，事后发现。P10并批相对逐段中位差为整段时间−0.451、−0.402，均超10%门槛。
+
+### P08s137　F24B
+
+[20261230T193842Z-d47d0e0754f0](../experiments/runs/20261230T193842Z-d47d0e0754f0/) · [父记录 20261230T191045Z-24595d6abc30](../experiments/runs/20261230T191045Z-24595d6abc30/) · [冻结计划](../experiments/runs/20261230T193842Z-d47d0e0754f0/plan.json) · [启动与环境](../experiments/runs/20261230T193842Z-d47d0e0754f0/start.json) · [completed](../experiments/runs/20261230T193842Z-d47d0e0754f0/end.json) · [inconclusive](../experiments/runs/20261230T193842Z-d47d0e0754f0/notes/20261230T194326Z-f40397509c34.json)
+
+**设计**　4–6层单头全部QKV行清零、8头各4行清零（等量12.5%）及原30%元素掩码，层随机流种子+层偏移。 E前128图。
+
+**判据**　至少两种子原30%保留<95%或AP降>1，或等量两臂AP变号且一臂区间离零支持掩码敏感；三种子所有臂保留≥95%且AP变化绝对值≤1，削弱偶然掩码强版本。单一模型不能判训练种子。
+
+**条件对照**　137原30%降1.178点，强命中保留557/564，单头和分散均小降。
+
+### P08s2027　F24B
+
+[20261230T193925Z-8f7fea6e6f5d](../experiments/runs/20261230T193925Z-8f7fea6e6f5d/) · [父记录 20261230T191045Z-24595d6abc30](../experiments/runs/20261230T191045Z-24595d6abc30/) · [冻结计划](../experiments/runs/20261230T193925Z-8f7fea6e6f5d/plan.json) · [启动与环境](../experiments/runs/20261230T193925Z-8f7fea6e6f5d/start.json) · [completed](../experiments/runs/20261230T193925Z-8f7fea6e6f5d/end.json) · [inconclusive](../experiments/runs/20261230T193925Z-8f7fea6e6f5d/notes/20261230T194326Z-10a18ff3c02a.json)
+
+**设计**　4–6层单头全部QKV行清零、8头各4行清零（等量12.5%）及原30%元素掩码，层随机流种子+层偏移。 E前128图。
+
+**判据**　至少两种子原30%保留<95%或AP降>1，或等量两臂AP变号且一臂区间离零支持掩码敏感；三种子所有臂保留≥95%且AP变化绝对值≤1，削弱偶然掩码强版本。单一模型不能判训练种子。
+
+**条件对照**　2027原30%降0.644点，保留558/564。等量两臂异号但均跨零。仅137超过1点，三种子未达一致判据。
+
+### P23　F23B
+
+[20261230T194010Z-19cc8e1a2d91](../experiments/runs/20261230T194010Z-19cc8e1a2d91/) · [父记录 20261230T193450Z-111e4c639d5d](../experiments/runs/20261230T193450Z-111e4c639d5d/) · [冻结计划](../experiments/runs/20261230T194010Z-19cc8e1a2d91/plan.json) · [启动与环境](../experiments/runs/20261230T194010Z-19cc8e1a2d91/start.json) · [completed](../experiments/runs/20261230T194010Z-19cc8e1a2d91/end.json) · [inconclusive](../experiments/runs/20261230T194010Z-19cc8e1a2d91/notes/20261230T194326Z-1b6bd39dbf56.json)
+
+**设计**　P07后提出非加性，取未作向量干预的后64份P03前缀。相同方向×幅度四格配对。 E[64,128) 与P07分离，均为开发图。
+
+**判据**　第4层双换−只换方向−只换幅度+完整，区间全负才支持额外损伤。方向主效应仍用P07原判据。P03原图与其他对照有复用。
+
+**条件对照**　后64图第4层AP交互−4.936 [−5.568,−1.755]。支持同换额外损伤，三层方向减幅度区间均跨零，仍不能将损伤主要归因于方向。
+
+### P09　F25B
+
+[20261230T194101Z-99227e4a053f](../experiments/runs/20261230T194101Z-99227e4a053f/) · [父记录 20261230T191045Z-24595d6abc30](../experiments/runs/20261230T191045Z-24595d6abc30/) · [冻结计划](../experiments/runs/20261230T194101Z-99227e4a053f/plan.json) · [启动与环境](../experiments/runs/20261230T194101Z-99227e4a053f/start.json) · [completed](../experiments/runs/20261230T194101Z-99227e4a053f/end.json) · [inconclusive](../experiments/runs/20261230T194101Z-99227e4a053f/notes/20261230T200205Z-46d28058305a.json)
+
+**设计**　按N38等30%预算、核心与近邻各更新2次、末层相同。交叉远端两安慰组身份，有效日程相同复用。 E前64图。
+
+**判据**　四个差均正且平均>1 AP、小目标净增支持，反向削弱；部分变号不判断。核心为空无信息。
+
+**条件对照**　固定层预算，同步减异步的四项AP差−0.573、−0.626、+0.509、+0.659，均跨零。小目标差−2、−4、+1、+4，符号随相位改变。后续需在固定相位内换邻域。
+
+### P18　F03A F08A F15A F15B F17B F19A F20B F21A F21B Q15A
+
+[20261230T194329Z-4a9a5551f666](../experiments/runs/20261230T194329Z-4a9a5551f666/) · [父记录 20261230T192407Z-cb6298f7c500](../experiments/runs/20261230T192407Z-cb6298f7c500/) · [冻结计划](../experiments/runs/20261230T194329Z-4a9a5551f666/plan.json) · [启动与环境](../experiments/runs/20261230T194329Z-4a9a5551f666/start.json) · [completed](../experiments/runs/20261230T194329Z-4a9a5551f666/end.json) · [engineering](../experiments/runs/20261230T194329Z-4a9a5551f666/notes/20261230T200206Z-78cfc6c40c8c.json)
+
+**设计**　只前向H488，沿用P03候选与配额六臂，同一模型与输入尺寸。只存六层和配额臂，前缀干预不扩样。 原开发序[512,1000) H488。
+
+**判据**　只接受488张完整，数值有限，追加方向判据同P11，分开报扩样端点。
+
+**材料核验**　已存H488的六层百槽和六种预算结果。图号沿用冻结开发序512至999，另段重放检验，合并仅探索。
+
+### P19　F03A F08A F15A F15B F17B F19A F20B F21A F21B Q15A
+
+[20261230T195928Z-63850f4ebd75](../experiments/runs/20261230T195928Z-63850f4ebd75/) · [父记录 20261230T194329Z-4a9a5551f666](../experiments/runs/20261230T194329Z-4a9a5551f666/) · [冻结计划](../experiments/runs/20261230T195928Z-63850f4ebd75/plan.json) · [启动与环境](../experiments/runs/20261230T195928Z-63850f4ebd75/start.json) · [completed](../experiments/runs/20261230T195928Z-63850f4ebd75/end.json) · [inconclusive](../experiments/runs/20261230T195928Z-63850f4ebd75/notes/20261230T200206Z-acb92b275118.json)
+
+**设计**　开发尾段488独立报告；另按原定义把P11已有几何回退、内区面积、近邻和冗余与本段共744图作描述合并。高低冗余按各段中位去并列。 H488，另列E256+H488，旧D256不纳入。。
+
+**判据**　F03原槽首次跌破时仍有同类替补占比区间高于一半且20图才支持先后，低于一半削弱。F08面积>1占比高于一半且扩减缩IoU区间均正支持，均反向削弱。F15密度3档及与人/横幅交叉，共同层双向标准化，两个划分均≥1000有效重抽且均差缩半支持A、均全正支持B。F17同图可比≥100图且非零≥20，近邻风险差区间正支持、负削弱。F19去中位并列K25两组均≥20变化图，组差区间正支持、负削弱。F20新增IoU<.6过半且严格净差区间全负且AP75下降大于AP50支持；反向且低质占比区间低于半削弱。F21A严格覆盖与AP交互区间均正且高额覆盖净增支持。B仅AP区间正且几何不增、留一类反号支持。Q15仅局部计数诊断。 前段未达事件门槛者，合并结果仅为探索性，方向与H488冲突不判。
+
+**条件对照**　24图26次回退仅1次同类替补，区间0–0.125，削弱先失效后失替补。超额误报0.256经四种标准化仍正，共用P128。面积占比下限0.49884。近邻与K25区间含零。新增低质32/87，严格净增38但AP75降幅更大。四格AP交互+0.306跨零。合并仅探索。
+
+### P06s137　F31A
+
+[20261230T200022Z-1ee5c5e1dcdd](../experiments/runs/20261230T200022Z-1ee5c5e1dcdd/) · [父记录 20261230T192153Z-e8dcdd7c3063](../experiments/runs/20261230T192153Z-e8dcdd7c3063/) · [冻结计划](../experiments/runs/20261230T200022Z-1ee5c5e1dcdd/plan.json) · [启动与环境](../experiments/runs/20261230T200022Z-1ee5c5e1dcdd/start.json) · [completed](../experiments/runs/20261230T200022Z-1ee5c5e1dcdd/end.json) · [inconclusive](../experiments/runs/20261230T200022Z-1ee5c5e1dcdd/notes/20261230T200206Z-069ff49b00fa.json)
+
+**设计**　同图锁N25该序末步参数及5%范数，C4/错位/C5，42另测局部、图均值、真实/错位邻域及同一真实参数打乱、均值替换。 E256 = COCO val2017 固定序 [256,512)。
+
+**判据**　≥128张含小目标。三序均AP75和AP小高于两对照、AP小75配对区间全正削弱无定位；三序均低且全负支持局部劣势。局部SD<.001且邻域>.005并AP小胜局部、同参打乱与均值区间均正支持F32B；两者均低且不胜削弱充分性。
+
+**条件对照**　第137号排列下对齐C4、错位C4和等宽C5的AP小75依次5.985、3.880、5.288。对齐减两对照区间都触及零。待三序合看。
+
+### P24　F49A
+
+[20261230T200210Z-9b9a3e5fa064](../experiments/runs/20261230T200210Z-9b9a3e5fa064/) · [父记录 20261230T193715Z-db666765c785](../experiments/runs/20261230T193715Z-db666765c785/) · [冻结计划](../experiments/runs/20261230T200210Z-9b9a3e5fa064/plan.json) · [启动与环境](../experiments/runs/20261230T200210Z-9b9a3e5fa064/start.json) · [completed](../experiments/runs/20261230T200210Z-9b9a3e5fa064/end.json) · [inconclusive](../experiments/runs/20261230T200210Z-9b9a3e5fa064/notes/20261231T000649Z-badbdad9d8f6.json)
+
+**设计**　P20R仅10张低频截断图。对H488补原RT前300、逐类100、全局100和保底100。对所有丢失低频GT查首个同类合格框的全局与类内名次且须由逐类100实际找回。 H488，另列E与H共744图。
+
+**判据**　仅判直接淘汰是否存在稳定局部证据。E+H至少20张直接低频损失图，且两段各自直接比例区间下限>0.5，支持受损低频目标中跨类截断常见。H若少于20张事件图只能判合并样本。是否低频富集仍按P05标准，二者不得互换。
+
+**条件对照**　H488有18图18项低频直接截断，E+H有28图31项。两段直接比例下限均为1，支持合并组直接跨类损失。H份额差−0.077至+0.050，保底低频净差0，不能判富集。下一步固定全局100与同替换数。
+
+### P06s2027　F31A
+
+[20261230T201248Z-cff1056f18ad](../experiments/runs/20261230T201248Z-cff1056f18ad/) · [父记录 20261230T192153Z-e8dcdd7c3063](../experiments/runs/20261230T192153Z-e8dcdd7c3063/) · [冻结计划](../experiments/runs/20261230T201248Z-cff1056f18ad/plan.json) · [启动与环境](../experiments/runs/20261230T201248Z-cff1056f18ad/start.json) · [completed](../experiments/runs/20261230T201248Z-cff1056f18ad/end.json) · [inconclusive](../experiments/runs/20261230T201248Z-cff1056f18ad/notes/20261231T000650Z-891c3c45bb58.json)
+
+**设计**　同图锁N25该序末步参数及5%范数，C4/错位/C5，42另测局部、图均值、真实/错位邻域及同一真实参数打乱、均值替换。 E256 = COCO val2017 固定序 [256,512)。
+
+**判据**　≥128张含小目标。三序均AP75和AP小高于两对照、AP小75配对区间全正削弱无定位；三序均低且全负支持局部劣势。局部SD<.001且邻域>.005并AP小胜局部、同参打乱与均值区间均正支持F32B；两者均低且不胜削弱充分性。
+
+**条件对照**　2027对齐、错位、等宽AP小75为5.650、3.742、5.292，对齐减两者区间仍跨零，且AP小低于两者。三排列未过联合判据，冻结网格不外推。
+
+### P12　Q14A
+
+[20261230T201412Z-efd879999742](../experiments/runs/20261230T201412Z-efd879999742/) · [父记录 20261230T191045Z-24595d6abc30](../experiments/runs/20261230T191045Z-24595d6abc30/) · [冻结计划](../experiments/runs/20261230T201412Z-efd879999742/plan.json) · [启动与环境](../experiments/runs/20261230T201412Z-efd879999742/start.json) · [completed](../experiments/runs/20261230T201412Z-efd879999742/end.json) · [inconclusive](../experiments/runs/20261230T201412Z-efd879999742/notes/20261231T000650Z-6a0ed15f6b92.json)
+
+**设计**　E前64图，取5/9四角完整普通目标最多窗。整图/真实裁窗 × 原像素及5/9像素。整图高档复用P03，均还原原图。 E前64图。
+
+**判据**　两视野提高像素时两档命中区间均正，且高像素整图不低于同像素窗才支持局部像素替代；反向削弱。每个主比较≥20事件图；特权选窗且未换训练尺度。
+
+**条件对照**　固定234个完整目标，两视野像素提高时分别多命中29、24个，严格多23、37个。宽松差异均仅19图，高像素视野差异15图。需无重叠另一组图，不能据此断言整图可替代。
+
+### P14　Q10A Q10B Q24A Q24B
+
+[20261230T201546Z-5c5a8514f35a](../experiments/runs/20261230T201546Z-5c5a8514f35a/) · [父记录 20261230T024213Z-de1daf4d6a9b](../experiments/runs/20261230T024213Z-de1daf4d6a9b/) · [冻结计划](../experiments/runs/20261230T201546Z-5c5a8514f35a/plan.json) · [启动与环境](../experiments/runs/20261230T201546Z-5c5a8514f35a/start.json) · [completed](../experiments/runs/20261230T201546Z-5c5a8514f35a/end.json) · [engineering](../experiments/runs/20261230T201546Z-5c5a8514f35a/notes/20261231T000650Z-25d1faffd063.json)
+
+**设计**　按N19R与N20原存事件逐图解码，核对散列，禁止以失败的单线程版本代替。 T128、P128，教师仅T128。
+
+**判据**　256+128均通过才启用。
+
+**材料核验**　逐件核对已接受的N19R网格256个与N20教师状态128个，完全一致。仅作冻结训练材料，不引入新图。
+
+### P14k3　Q24A Q24B
+
+[20261230T201601Z-35357d226e7b](../experiments/runs/20261230T201601Z-35357d226e7b/) · [父记录 20261230T201546Z-5c5a8514f35a](../experiments/runs/20261230T201546Z-5c5a8514f35a/) · [冻结计划](../experiments/runs/20261230T201601Z-35357d226e7b/plan.json) · [启动与环境](../experiments/runs/20261230T201601Z-35357d226e7b/start.json) · [completed](../experiments/runs/20261230T201601Z-35357d226e7b/end.json) · [inconclusive](../experiments/runs/20261230T201601Z-35357d226e7b/notes/20261231T000650Z-fe4042bc25cb.json)
+
+**设计**　原massK1/5两侧补守恒k=3，固定100槽与正负总权重，密集图上限99//目标数。冻结头偏置32步。 T128训练、P128回放。
+
+**判据**　k1→3增加覆盖后5、8增量归零且重复仍增加才支持本地平台；等权下不单调只能排除数量完全决定，不等同原生辅助分支。
+
+**条件对照**　k3固定正负总权，偏置头P128覆盖613，AP42.549，重复1962。与原两档及k8逐图比较，不将短程偏置解释为原生训练。
+
+### P14k8　Q24A Q24B
+
+[20261230T201618Z-3a086613478d](../experiments/runs/20261230T201618Z-3a086613478d/) · [父记录 20261230T201546Z-5c5a8514f35a](../experiments/runs/20261230T201546Z-5c5a8514f35a/) · [冻结计划](../experiments/runs/20261230T201618Z-3a086613478d/plan.json) · [启动与环境](../experiments/runs/20261230T201618Z-3a086613478d/start.json) · [completed](../experiments/runs/20261230T201618Z-3a086613478d/end.json) · [inconclusive](../experiments/runs/20261230T201618Z-3a086613478d/notes/20261231T000651Z-0558bc04fbd3.json)
+
+**设计**　原massK1/5两侧补守恒k=8，固定100槽与正负总权重，密集图上限99//目标数。冻结头偏置32步。 T128训练、P128回放。
+
+**判据**　k1→3增加覆盖后5、8增量归零且重复仍增加才支持本地平台；等权下不单调只能排除数量完全决定，不等同原生辅助分支。
+
+**条件对照**　k8偏置头P128覆盖616，AP42.109，重复1962，待逐图核验权重守恒及上限。
+
+### P21　Q24A Q24B
+
+[20261230T201638Z-87e2f8b99ab1](../experiments/runs/20261230T201638Z-87e2f8b99ab1/) · [父记录 20261230T201618Z-3a086613478d](../experiments/runs/20261230T201618Z-3a086613478d/) · [冻结计划](../experiments/runs/20261230T201638Z-87e2f8b99ab1/plan.json) · [启动与环境](../experiments/runs/20261230T201638Z-87e2f8b99ab1/start.json) · [completed](../experiments/runs/20261230T201638Z-87e2f8b99ab1/end.json) · [inconclusive](../experiments/runs/20261230T201638Z-87e2f8b99ab1/notes/20261231T000651Z-e7c17a859d2a.json)
+
+**设计**　同一P128对齐k1/3/5/8的目标增减和冗余，核对正负总权与真实倍率上限。 原训练T128、探针P128。
+
+**判据**　1→3覆盖区间全正，之后覆盖净增为零且重复仍增才支持局部平台。否则保留未决。
+
+**条件对照**　k1/3/5/8权重守恒，覆盖613/613/613/616，变化图10/7/5，均未达门槛。k8有24张训练图受上限约束。需要原主辅两路与实际分配。
+
+### P15s137neck　Q10A Q10B
+
+[20261230T201655Z-ba020e72c044](../experiments/runs/20261230T201655Z-ba020e72c044/) · [父记录 20261230T201546Z-5c5a8514f35a](../experiments/runs/20261230T201546Z-5c5a8514f35a/) · [冻结计划](../experiments/runs/20261230T201655Z-ba020e72c044/plan.json) · [启动与环境](../experiments/runs/20261230T201655Z-ba020e72c044/start.json) · [completed](../experiments/runs/20261230T201655Z-ba020e72c044/end.json) · [inconclusive](../experiments/runs/20261230T201655Z-ba020e72c044/notes/20261231T000651Z-16f390a8de20.json)
+
+**设计**　在N26原冻结适配器上改训练排列，单位置辅助范数仍匹配同状态双处。neck T128训练、P128回放。
+
+**判据**　三种排列双处均超两单处0.1 AP才削弱局部纯范数版本。不涉及原生教师接入和容量归因。
+
+**条件对照**　137颈部单处匹配双处梯度范数，AP41.916。与同排列另两臂一起读，不外推至原生网络。
+
+### P15s137encoder　Q10A Q10B
+
+[20261230T201811Z-b878aeb61d9e](../experiments/runs/20261230T201811Z-b878aeb61d9e/) · [父记录 20261230T201546Z-5c5a8514f35a](../experiments/runs/20261230T201546Z-5c5a8514f35a/) · [冻结计划](../experiments/runs/20261230T201811Z-b878aeb61d9e/plan.json) · [启动与环境](../experiments/runs/20261230T201811Z-b878aeb61d9e/start.json) · [completed](../experiments/runs/20261230T201811Z-b878aeb61d9e/end.json) · [inconclusive](../experiments/runs/20261230T201811Z-b878aeb61d9e/notes/20261231T000651Z-33276d26a66f.json)
+
+**设计**　在N26原冻结适配器上改训练排列，单位置辅助范数仍匹配同状态双处。encoder T128训练、P128回放。
+
+**判据**　三种排列双处均超两单处0.1 AP才削弱局部纯范数版本。不涉及原生教师接入和容量归因。
+
+**条件对照**　137编码器单处匹配范数，AP41.983，待双处比较。
+
+### P15s137both　Q10A Q10B
+
+[20261230T201930Z-d6a676142c00](../experiments/runs/20261230T201930Z-d6a676142c00/) · [父记录 20261230T201546Z-5c5a8514f35a](../experiments/runs/20261230T201546Z-5c5a8514f35a/) · [冻结计划](../experiments/runs/20261230T201930Z-d6a676142c00/plan.json) · [启动与环境](../experiments/runs/20261230T201930Z-d6a676142c00/start.json) · [completed](../experiments/runs/20261230T201930Z-d6a676142c00/end.json) · [inconclusive](../experiments/runs/20261230T201930Z-d6a676142c00/notes/20261231T000652Z-b6019e1aad9e.json)
+
+**设计**　在N26原冻结适配器上改训练排列，单位置辅助范数仍匹配同状态双处。both T128训练、P128回放。
+
+**判据**　三种排列双处均超两单处0.1 AP才削弱局部纯范数版本。不涉及原生教师接入和容量归因。
+
+**条件对照**　137双处AP41.986，比两个单处分别高0.070和0.003点，均未达0.1。三排列稳定优势判据已不满足。
+
+### P15s2027neck　Q10A Q10B
+
+[20261230T202046Z-f4a0c06a0868](../experiments/runs/20261230T202046Z-f4a0c06a0868/) · [父记录 20261230T201546Z-5c5a8514f35a](../experiments/runs/20261230T201546Z-5c5a8514f35a/) · [冻结计划](../experiments/runs/20261230T202046Z-f4a0c06a0868/plan.json) · [启动与环境](../experiments/runs/20261230T202046Z-f4a0c06a0868/start.json) · [completed](../experiments/runs/20261230T202046Z-f4a0c06a0868/end.json) · [inconclusive](../experiments/runs/20261230T202046Z-f4a0c06a0868/notes/20261231T000652Z-b5972e921e1d.json)
+
+**设计**　在N26原冻结适配器上改训练排列，单位置辅助范数仍匹配同状态双处。neck T128训练、P128回放。
+
+**判据**　三种排列双处均超两单处0.1 AP才削弱局部纯范数版本。不涉及原生教师接入和容量归因。
+
+**条件对照**　2027颈部单处匹配范数，AP42.284，待同排列两臂。
+
+### P15s2027encoder　Q10A Q10B
+
+[20261230T202155Z-e93d57387487](../experiments/runs/20261230T202155Z-e93d57387487/) · [父记录 20261230T201546Z-5c5a8514f35a](../experiments/runs/20261230T201546Z-5c5a8514f35a/) · [冻结计划](../experiments/runs/20261230T202155Z-e93d57387487/plan.json) · [启动与环境](../experiments/runs/20261230T202155Z-e93d57387487/start.json) · [completed](../experiments/runs/20261230T202155Z-e93d57387487/end.json) · [inconclusive](../experiments/runs/20261230T202155Z-e93d57387487/notes/20261231T000652Z-545765e8f53a.json)
+
+**设计**　在N26原冻结适配器上改训练排列，单位置辅助范数仍匹配同状态双处。encoder T128训练、P128回放。
+
+**判据**　三种排列双处均超两单处0.1 AP才削弱局部纯范数版本。不涉及原生教师接入和容量归因。
+
+**条件对照**　2027编码器单处匹配范数，AP42.273，待同排列双处。
+
+### P15s2027both　Q10A Q10B
+
+[20261230T202319Z-a45d780229f9](../experiments/runs/20261230T202319Z-a45d780229f9/) · [父记录 20261230T201546Z-5c5a8514f35a](../experiments/runs/20261230T201546Z-5c5a8514f35a/) · [冻结计划](../experiments/runs/20261230T202319Z-a45d780229f9/plan.json) · [启动与环境](../experiments/runs/20261230T202319Z-a45d780229f9/start.json) · [completed](../experiments/runs/20261230T202319Z-a45d780229f9/end.json) · [inconclusive](../experiments/runs/20261230T202319Z-a45d780229f9/notes/20261231T000652Z-84ab3337a8c6.json)
+
+**设计**　在N26原冻结适配器上改训练排列，单位置辅助范数仍匹配同状态双处。both T128训练、P128回放。
+
+**判据**　三种排列双处均超两单处0.1 AP才削弱局部纯范数版本。不涉及原生教师接入和容量归因。
+
+**条件对照**　2027双处AP42.201，低于匹配两单处。原42正向未跨排列复现，说明冻结探针对顺序敏感，需同架构容量与范数交叉。
+
+### P25E　F20B F21A F21B
+
+[20261231T000655Z-93fa89cd8347](../experiments/runs/20261231T000655Z-93fa89cd8347/) · [父记录 20261230T191917Z-acf1dbf64129](../experiments/runs/20261230T191917Z-acf1dbf64129/) · [冻结计划](../experiments/runs/20261231T000655Z-93fa89cd8347/plan.json) · [启动与环境](../experiments/runs/20261231T000655Z-93fa89cd8347/start.json) · [completed](../experiments/runs/20261231T000655Z-93fa89cd8347/end.json) · [inconclusive](../experiments/runs/20261231T000655Z-93fa89cd8347/notes/20261231T001142Z-c1696f2225fe.json)
+
+**设计**　事后同图分解。按P11或P19动态名单保留新进槽，交集槽先用固定50时预测，再分别换上动态框和动态分数及类别。两种次序与末端均保留。 E256，不混组。沿用原名额。。
+
+**判据**　仅定位AP75相对AP50降幅来自哪一环。两顺序换框对差值的区间均负且两段同向才支持局部框路径。分数加标签同理。无法代替F20或F21原联合判据。两端原AP差异达1e-6即停。
+
+**条件对照**　E256同名单交集槽两种顺序换框，AP75相对AP50的差额为+0.321、+0.295，区间均跨零。单换类别和分数为−0.300、−0.326，均跨零。原配额两端复核通过。
+
+### P25H　F20B F21A F21B
+
+[20261231T000726Z-ab43296df2b4](../experiments/runs/20261231T000726Z-ab43296df2b4/) · [父记录 20261230T195928Z-63850f4ebd75](../experiments/runs/20261230T195928Z-63850f4ebd75/) · [冻结计划](../experiments/runs/20261231T000726Z-ab43296df2b4/plan.json) · [启动与环境](../experiments/runs/20261231T000726Z-ab43296df2b4/start.json) · [completed](../experiments/runs/20261231T000726Z-ab43296df2b4/end.json) · [inconclusive](../experiments/runs/20261231T000726Z-ab43296df2b4/notes/20261231T001142Z-9292ffa469db.json)
+
+**设计**　事后同图分解。按P11或P19动态名单保留新进槽，交集槽先用固定50时预测，再分别换上动态框和动态分数及类别。两种次序与末端均保留。 H488，不混组。沿用原名额。。
+
+**判据**　仅定位AP75相对AP50降幅来自哪一环。两顺序换框对差值的区间均负且两段同向才支持局部框路径。分数加标签同理。无法代替F20或F21原联合判据。两端原AP差异达1e-6即停。
+
+**条件对照**　H488仅换框的差额−0.215、−0.266，只有后换时区间全负，与E方向相反。类别分数差额−0.011、−0.062，均跨零。未找到稳定归因，停止用原图微调规则。
+
+### P26　F23B
+
+[20261231T000808Z-5cf1ec53df2e](../experiments/runs/20261231T000808Z-5cf1ec53df2e/) · [父记录 20261230T194010Z-19cc8e1a2d91](../experiments/runs/20261230T194010Z-19cc8e1a2d91/) · [冻结计划](../experiments/runs/20261231T000808Z-5cf1ec53df2e/plan.json) · [启动与环境](../experiments/runs/20261231T000808Z-5cf1ec53df2e/start.json) · [completed](../experiments/runs/20261231T000808Z-5cf1ec53df2e/end.json) · [inconclusive](../experiments/runs/20261231T000808Z-5cf1ec53df2e/notes/20261231T001142Z-9a393c335d6c.json)
+
+**设计**　对P07和P23原128图同槽做第4层真实方向球面中点与范数算术中点，补9格中的5格，四个端点用已存结果。 E前128，合并计算仅为重复图探查。
+
+**判据**　半程×半程交互区间全负才支持联合损伤延续至中点；任一项换成半程后另一项全程时另列。单换方向减幅度区间全负才支持单层方向主导。事后重复图，不更改跨层判据。
+
+**条件对照**　同128图全换交互−6.148，中点组合−0.034 [−0.500,+0.323]，两种半程与全程搭配也均跨零。强交互依赖极端干预，方向或幅度单因仍未分开。
+
+### P12B　Q14A
+
+[20261231T000903Z-f769ee3a8dda](../experiments/runs/20261231T000903Z-f769ee3a8dda/) · [父记录 20261230T201412Z-efd879999742](../experiments/runs/20261230T201412Z-efd879999742/) · [冻结计划](../experiments/runs/20261231T000903Z-f769ee3a8dda/plan.json) · [启动与环境](../experiments/runs/20261231T000903Z-f769ee3a8dda/start.json) · [completed](../experiments/runs/20261231T000903Z-f769ee3a8dda/end.json) · [inconclusive](../experiments/runs/20261231T000903Z-f769ee3a8dda/notes/20261231T001350Z-2ed8daf48594.json)
+
+**设计**　沿用P12真实裁窗与整图、两档目标像素，锁定5/9四角中包含完整标注最多的一个。前64事件不足，预先一次性用下一组128图，不与先前图合并。 E[64,192)，与P12图号不重叠。用过其他任务。。
+
+**判据**　两视野提高像素的宽松与严格命中区间均正，各至少20事件图才支持局部像素路径。高像素整图减裁窗两区间下限均不负且各20事件图才支持替代。使用标注选窗，仅作机制筛查。
+
+**条件对照**　后128图374个完整目标。整图升像素宽松/严格多31/63，真实窗多51/106，四项区间均正，支持局部像素作用。高档整图减窗−9/−14，宽松仅17事件图，替代未证实。需等像素和无标注选窗。
+
+### P29E　F49A
+
+[20261231T001146Z-e849beeda432](../experiments/runs/20261231T001146Z-e849beeda432/) · [父记录 20261230T192836Z-36afca3671d1](../experiments/runs/20261230T192836Z-36afca3671d1/) · [冻结计划](../experiments/runs/20261231T001146Z-e849beeda432/plan.json) · [启动与环境](../experiments/runs/20261231T001146Z-e849beeda432/start.json) · [completed](../experiments/runs/20261231T001146Z-e849beeda432/end.json) · [inconclusive](../experiments/runs/20261231T001146Z-e849beeda432/notes/20261231T001350Z-35318124fa77.json)
+
+**设计**　在已存RT前300上固定100。对同一查询的次类，只在分数低于主类一半时从低到高删，用未入选查询的最高分首类回填。对照为原前100、尽量全去次类、等替换数移除最低分次类。无备选则留原项。 E256，一次冻结两组，不调比例。。
+
+**判据**　两段均需总命中和AP对原前100的区间全正，至少20张命中变化图，且相对同替换数和全部去次类的AP区间均正才保留比例保护规则。简单去次类单列。低频另需20张低频变化且净差区间全正。任一不满足不得声称稳定优势。重复图，不改变F49的截断机制判定。
+
+**条件对照**　E同额100，比例保护比原规则AP+0.017，区间−0.050至+0.111，命中−3。尽量只留主类命中−13。相对等替换数未见增益，待看H。
+
+### P29H　F49A
+
+[20261231T001225Z-0bff849d8151](../experiments/runs/20261231T001225Z-0bff849d8151/) · [父记录 20261230T200210Z-9b9a3e5fa064](../experiments/runs/20261230T200210Z-9b9a3e5fa064/) · [冻结计划](../experiments/runs/20261231T001225Z-0bff849d8151/plan.json) · [启动与环境](../experiments/runs/20261231T001225Z-0bff849d8151/start.json) · [completed](../experiments/runs/20261231T001225Z-0bff849d8151/end.json) · [inconclusive](../experiments/runs/20261231T001225Z-0bff849d8151/notes/20261231T001350Z-a849fcf08b6b.json)
+
+**设计**　在已存RT前300上固定100。对同一查询的次类，只在分数低于主类一半时从低到高删，用未入选查询的最高分首类回填。对照为原前100、尽量全去次类、等替换数移除最低分次类。无备选则留原项。 H488，一次冻结两组，不调比例。。
+
+**判据**　两段均需总命中和AP对原前100的区间全正，至少20张命中变化图，且相对同替换数和全部去次类的AP区间均正才保留比例保护规则。简单去次类单列。低频另需20张低频变化且净差区间全正。任一不满足不得声称稳定优势。重复图，不改变F49的截断机制判定。
+
+**条件对照**　H同额100，保护规则命中−21 [−33,−10]，AP−0.125。等量对照AP高0.128。尽量只留主类损失45个净命中。两段都不满足，停止该规则。
+
+### P30　F15A F15B
+
+[20261231T001315Z-f9714e0d20a9](../experiments/runs/20261231T001315Z-f9714e0d20a9/) · [父记录 20261230T195928Z-63850f4ebd75](../experiments/runs/20261230T195928Z-63850f4ebd75/) · [冻结计划](../experiments/runs/20261231T001315Z-f9714e0d20a9/plan.json) · [启动与环境](../experiments/runs/20261231T001315Z-f9714e0d20a9/start.json) · [failed](../experiments/runs/20261231T001315Z-f9714e0d20a9/end.json) · [invalid](../experiments/runs/20261231T001315Z-f9714e0d20a9/notes/20261231T001351Z-6e64905fb13c.json)
+
+**设计**　只改R50末层排序。末层分数乘sqrt((1+同槽五六层IoU)(1+第五层对末层类的概率))/2，另测仅框项、仅分数项、错位50槽及原排序。每臂仅用E第129高负槽作严格阈值，H固定读取。 E256校准→H488复核。均为开发图。。
+
+**判据**　H误报点估计≤0.5，且相对单独两项、原分、错位的AP差区间均正，并相对原分TP差下界非负且有20变化图，才支持进入训练。仅方向有益或预算漂移则停。阈值固定后按H重抽，不以H调整。两段此前有其他用途。
+
+**排除**　首张把六层张量的槽轴当作类别轴切片，100个槽号与91项数组维数不符，首个分数即报错。没有阈值和有效预测。P30R修正类别轴并断言形状，保留判断规则。
+
+### P30R　F15A F15B
+
+[20261231T001354Z-173b4318571a](../experiments/runs/20261231T001354Z-173b4318571a/) · [父记录 20261231T001315Z-f9714e0d20a9](../experiments/runs/20261231T001315Z-f9714e0d20a9/) · [冻结计划](../experiments/runs/20261231T001354Z-173b4318571a/plan.json) · [启动与环境](../experiments/runs/20261231T001354Z-173b4318571a/start.json) · [completed](../experiments/runs/20261231T001354Z-173b4318571a/end.json) · [inconclusive](../experiments/runs/20261231T001354Z-173b4318571a/notes/20261231T001507Z-357cd8c41b83.json)
+
+**设计**　只改R50末层排序。末层分数乘sqrt((1+同槽五六层IoU)(1+第五层对末层类的概率))/2，另测仅框项、仅分数项、错位50槽及原排序。每臂仅用E第129高负槽作严格阈值，H固定读取。 E256校准→H488复核。均为开发图。。
+
+**判据**　H误报点估计≤0.5，且相对单独两项、原分、错位的AP差区间均正，并相对原分TP差下界非负且有20变化图，才支持进入训练。仅方向有益或预算漂移则停。阈值固定后按H重抽，不以H调整。两段此前有其他用途。
+
+**条件对照**　E各臂校准128个误报，H原排序AP42.441，联合42.410，差−0.032 [−0.306,+0.196]，阈值下TP差−1，误报207对206。联合优于错位，未超过单项及原分，停止该重排。
+
+### P31　Q14A Q32A Q32B
+
+[20261231T001510Z-003253f27a7f](../experiments/runs/20261231T001510Z-003253f27a7f/) · [父记录 20261231T000903Z-f769ee3a8dda](../experiments/runs/20261231T000903Z-f769ee3a8dda/) · [冻结计划](../experiments/runs/20261231T001510Z-003253f27a7f/plan.json) · [启动与环境](../experiments/runs/20261231T001510Z-003253f27a7f/start.json) · [completed](../experiments/runs/20261231T001510Z-003253f27a7f/end.json) · [inconclusive](../experiments/runs/20261231T001510Z-003253f27a7f/notes/20261231T002254Z-3f21d56311be.json)
+
+**设计**　H前128张。以5/9整图前向选一个同像素面积的原尺度角窗。按中心归属，窗内用裁窗、窗外用整图，最多100项。主规则为分数p≥0.1的槽按p(1−p)/(1+缩小图框面积/1024)求和。对照为同阈值计数密度、依序轮换角窗、一次整图边长sqrt(2)倍低档。四窗全存供配对，决策只读低档，原高档复用P18。最后用标注选窗复核P12B，不用它选阈值和策略。 H[0,128)，与P12及P12B不重叠，用于其他开发对照。。
+
+**判据**　主规则对等像素整图、密度、轮换三者的AP区间下限均正，小目标AP均不降且各至少20图命中变化，才值得做选窗学习。与密度同窗≥80%支持局部重合。特权诊断中两视野两阈值像素增益下界均正且各20事件图才确认局部像素作用，严格差中差下界正且20变化图才支持裁窗对倍率更敏感。不能推原模型训练机制。无第二轮调参。
+
+**条件对照**　H前128图同像素整图AP42.393，效用窗29.755，差−12.638 [−16.832,−8.701]。与密度同窗106图，两规则差区间含零。特权选窗双视野像素增益均正，严格交互+23 [−1.025,+48]。按中心覆盖整图在当前协议下失败，用缓存检查合并损伤，不训练选窗器。
+
+### P32　F03A F31A F32B Q10A Q10B
+
+[20261231T002258Z-b7ebe8f9da12](../experiments/runs/20261231T002258Z-b7ebe8f9da12/) · [父记录 20261230T201546Z-5c5a8514f35a](../experiments/runs/20261230T201546Z-5c5a8514f35a/) · [冻结计划](../experiments/runs/20261231T002258Z-b7ebe8f9da12/plan.json) · [启动与环境](../experiments/runs/20261231T002258Z-b7ebe8f9da12/start.json) · [completed](../experiments/runs/20261231T002258Z-b7ebe8f9da12/end.json) · [engineering](../experiments/runs/20261231T002258Z-b7ebe8f9da12/notes/20261231T002350Z-b9c53c49d424.json)
+
+**设计**　独立检出核验发现M/N有1480次外部路径缺失，共291个路径。只对原清单逐件复原。32张D和subset使用已有相同字节，T128与P128取原COCO图，DC5与M09按旧来源及散列。 仅原T128及P128图，历史D子集、模型与外部文件只核验身份。。
+
+**判据**　只纳入身份匹配的外部材料。M09只比整件指纹，不读表内记录。文件不可用单报，禁止重跑旧实验。
+
+**材料核验**　补齐291个旧路径，按原字节数和SHA逐件一致。32张开发图与训练子表复用已有文件，256张原训练及探针图、DC5权重、M09外部CSV从登记源重取。CSV只核对整件散列与Git对象身份。无模型执行，无新增验证样本。
+
+### P33　Q14A Q32A Q32B
+
+[20261231T002352Z-4bbb87d290d3](../experiments/runs/20261231T002352Z-4bbb87d290d3/) · [父记录 20261231T001510Z-003253f27a7f](../experiments/runs/20261231T001510Z-003253f27a7f/) · [冻结计划](../experiments/runs/20261231T002352Z-4bbb87d290d3/plan.json) · [启动与环境](../experiments/runs/20261231T002352Z-4bbb87d290d3/start.json) · [failed](../experiments/runs/20261231T002352Z-4bbb87d290d3/end.json) · [invalid](../experiments/runs/20261231T002352Z-4bbb87d290d3/notes/20261231T002433Z-722491d16727.json)
+
+**设计**　P31按中心替换低于等像素整图12.6点。只换合并，沿用原窗与原预测。原低档加裁窗分数前100、按类NMS0.7、去掉碰到内部切边5%带的裁窗框后按类NMS0.7。对照同融合密度和轮换。逐图计4窗和不追加的最高严格命中作为此融合规则上界。 原P31 H前128图，同一预测缓存。。
+
+**判据**　同窗保留整图且做NMS相对中心替换的AP和严格净差区间全正且至少20图严格变化才支持合并损伤。边界控制须同样超过普通NMS才支持额外收益。只有边界控制加效用选窗AP同时胜密度和等像素整图且AP小不降、20图命中变化才保留选窗学习。一次事后诊断，不再调窗、阈值和融合。
+
+**排除**　P33首图在内部边界筛选时未跳过分数、类别两列，四列与两列坐标无法广播。前两条局部事件全排除。P33R仅纠正坐标切片，保留原四窗和门槛。
+
+### P33R　Q14A Q32A Q32B
+
+[20261231T002436Z-58fe737a0c05](../experiments/runs/20261231T002436Z-58fe737a0c05/) · [父记录 20261231T002352Z-4bbb87d290d3](../experiments/runs/20261231T002352Z-4bbb87d290d3/) · [冻结计划](../experiments/runs/20261231T002436Z-58fe737a0c05/plan.json) · [启动与环境](../experiments/runs/20261231T002436Z-58fe737a0c05/start.json) · [completed](../experiments/runs/20261231T002436Z-58fe737a0c05/end.json) · [inconclusive](../experiments/runs/20261231T002436Z-58fe737a0c05/notes/20261231T002550Z-a6e0feaecc02.json)
+
+**设计**　P31按中心替换低于等像素整图12.6点。只换合并，沿用原窗与原预测。原低档加裁窗分数前100、按类NMS0.7、去掉碰到内部切边5%带的裁窗框后按类NMS0.7。对照同融合密度和轮换。逐图计4窗和不追加的最高严格命中作为此融合规则上界。 原P31 H前128图，同一预测缓存。。
+
+**判据**　同窗保留整图且做NMS相对中心替换的AP和严格净差区间全正且至少20图严格变化才支持合并损伤。边界控制须同样超过普通NMS才支持额外收益。只有边界控制加效用选窗AP同时胜密度和等像素整图且AP小不降、20图命中变化才保留选窗学习。一次事后诊断，不再调窗、阈值和融合。
+
+**条件对照**　同窗保留整图配按类NMS相对中心替换+9.573 AP [6.098,13.282]，严格+83 [62,104]。切边过滤比普通NMS差+0.484跨零，仍低等像素整图2.581点。四窗及不追加的逐图严格命中上界528对533，差区间−25至16。停选窗学习。

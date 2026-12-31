@@ -1,6 +1,6 @@
 # DETR 本科研究项目
 
-[125 条未决假设续核](docs/DETR-followup.md) · [178 条判定](docs/DETR-validation.md) · [剩余逐项成本](docs/DETR-undecided.csv) · [全部登记](docs/DETR-run-index.md)
+[82 条复核与累计判定](docs/DETR-followup.md) · [开发集实测](docs/DETR-development.md) · [候选算法与相近工作](docs/DETR-next.md) · [逐项复核](docs/DETR-P-review.csv) · [178 条判定](docs/DETR-validation.md) · [剩余逐项成本](docs/DETR-undecided.csv) · [全部登记](docs/DETR-run-index.md)
 
 本项目研究目标尺度、可用细节与检测性能的关系。多尺度特征融合是一项[待验证假设](experiments/plans/fusion-hypothesis.json)。实验需要回答增加细节在什么条件下有用、能否稳定优化，以及性能收益能否抵消成本。
 

@@ -1,0 +1,24 @@
+{
+  "status": "proposal-only",
+  "protocol": "K01",
+  "kind": "engineering",
+  "hypotheses": "F30A F30B Q14A Q32A Q32B",
+  "question": "若等像素选窗在精度筛查中达标，双调用是否在同一 GPU 的两种顺序下都快于单次等像素整图？",
+  "baseline": "同一 R50 FP32 输入，单次等像素整图。",
+  "change": "P31 低档整图加按置信度与面积选一窗，按中心合并。含缩放、上传、下载和合并，共用原图解码及初始预处理。",
+  "metric": "逐图两次预热，十次配对。每图每方向取五个时间比的中位数，跨图报告中位数和快于基线的图数。",
+  "dataset": "原 COCO 开发序，限定 H 前 32 图。只计时，不作精度复核。",
+  "split": "val 开发序 [512,544)",
+  "decision_rule": "两顺序各至少24/32图更快且时间比中位均小于0.95才支持速度优势。不以成功运行代替精度或硬件结论。",
+  "stop_rule": "身份或有限性异常立停，单GPU单进程FP32，1800秒停止，不在此计划下重试。",
+  "external_weights": true,
+  "parent": "20261231T001510Z-003253f27a7f",
+  "seed": 42,
+  "inputs": {
+    "weights": "../data/model.pth",
+    "images": "../data/kg-window",
+    "split": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs/split.json",
+    "ann": "experiments/runs/20261230T192407Z-cb6298f7c500/outputs/extra.json",
+    "source": "experiments/runs/20261230T192407Z-cb6298f7c500/outputs"
+  }
+}

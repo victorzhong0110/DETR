@@ -52,9 +52,23 @@ def check():
         assert d.name in details
         assert (d/'notes').exists()
         for key in p['hypotheses'].split():
+            if p.get('protocol')=='P02' and key=='P01R':
+                assert p['kind']=='engineering'
+                continue
             r=next(r for r in validation if r['编号']==key[:3])
             assert d.name in (r['纳入运行ID']+' '+r['失败排除ID']).split(),key
-    for doc in (main,idx,details,Path('docs/DETR-followup.md').read_text()):
+    review=rows('P-review')
+    assert len(review)==82 and len({r['假设'] for r in review})==82
+    assert all(r['原判定']=='仍无法区分' and current[r['假设']]==r['本轮判定'] for r in review)
+    assert all(all(r[k].strip() for k in ('本轮结果或缺口','判别信号','下一步设计','材料及最低成本')) for r in review)
+    assert {r['假设'] for r in review if r['本轮判定']=='仍无法区分'}=={r['假设'] for r in unresolved}
+    run_table=rows('P-runs')
+    used={r['方案'] for r in run_table if r['纳入范围']=='条件对照'}
+    for r in review:
+        if r['本轮方案']!='无同协议可用输入':
+            assert set(r['本轮方案'].split())<=used, r['假设']
+    for doc in (main,idx,details,Path('docs/DETR-followup.md').read_text(),
+                Path('docs/DETR-development.md').read_text()):
         for href in re.findall(r'\]\((\.\./experiments/runs/[^)]+)\)',doc):
             assert (Path('docs')/href).exists(),href
     print(len(current),'predictions,',len(updates),'updated,',len(unresolved),'unresolved, ledger links OK')

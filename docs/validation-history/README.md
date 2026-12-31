@@ -1,5 +1,39 @@
 # 低成本验证的证据与恢复方法
 
+## P 阶段核验
+
+[研究报告](../DETR-development.md) · [候选对照](../DETR-next.md) · [逐项复核](../DETR-P-review.csv) · [运行映射](../DETR-P-runs.csv)
+
+以 `b517d7bd51cf273dce6c7825485524428b55d955` 的 82 条未决为分母。首份未封存登记在 `1ba274d2f0da4cff415bea398eafa039d9ee84c7`。P01 的计划和启动文件仍为当时字节。新工作区不可见旧容器进程和下载文件，封存时间是恢复操作时间。P00、P01R 引用原登记，不移植新退出码。所有新执行先提交独立计划和源码，再由记录器登记，推送确认后执行。P04 同步完成后外层调度命令出现路径错误，下一条尚未启动，见 [调度日志](P04-dispatch.log)。后续实验各用自己的登记。
+
+P18 等待期间会话连接中断。原进程继续封存 P18、P19 和 P06s137，核对远端 a4adf24 后只启动其余计划。再次续接时，远端和本地均已到 ff29b27，原 P24 到 P15s2027both 保持封存。P06s42、P20、P30 和 P33 四次执行失败分别由 P06s42R、P20R、P30R 和 P33R 接续。P31 首次尝试获取锁时 P30R 尚在同步，编号分配前已拒绝，见[调度日志](P31-dispatch.log)。实际 P31 只登记并启动一次。历史失败 N25o137aligned 在写输出前已结束，逐次表改指其封存清单，以免链接到 Git 不存储的空目录。
+
+[共享机制分组](P-families.psv)把原 82 条逐项映射到七组，判定以每条原预测为准。表中的本轮方案只列出实际条件对照。全量纳入和排除含工程输入及失败，以运行映射、总表和批注为准。
+
+P32 针对独立检出时 M/N 输入检查里出现的 1,480 条缺失引用，按 291 个不同路径补齐。32 张开发图与训练子集清单直接从已核验副本恢复。原 T128、P128 图片、DC5 和 M09 由旧来源与散列核对。M09 只核对文件级 SHA-256 和 Git blob，不解析或使用任何记录。旧实验目录保持原状。未重新发布外部图片、外部表格或权重。下载记录、原网址、失败及散列见对应事件。换一台机器仅检出 Git 后，外部文件仍需在许可允许下按相同指纹恢复。
+
+在仓库根目录使用 Python 3.12。运行环境逐条见 start.json，CPU PyTorch 2.7.1、torchvision 0.22.1、transformers 4.53.3、pycocotools 2.0.11。将 OpenBLAS、OMP 和 MKL 的线程数环境变量设为 1，脚本按计划设置 PyTorch 工作线程。复核脚本本身不启动实验。
+
+```bash
+python3 ledger.py verify
+python3 ledger.py index
+python3 ledger.py query 'SELECT status, count(*) FROM runs GROUP BY status'
+python3 docs/validation-history/check_report.py
+python3 docs/validation-history/check_p.py
+```
+
+最后一步核对 P 阶段计划原件、来源树、父记录、状态、输入前后散列、开发顺序和归档压缩块。未分发的外部材料会单报；复原原路径后可加 `--require-external`。历史 M、N 的 `check_inputs.py` 和 `check_caches.py` 仍分别使用原口径。工作副本复原时原图和外部权重依来源、许可与 SHA 获取，不将下载操作伪装成历史实验。重做实验从运行映射找源码和 plan，复制为新计划，关联原父编号，不能在原目录运行。
+
+`*.000.b64` 等按编号拼接后 base64 解码、zlib 解压，内容是 NPZ。P03 的 layers 按层保存槽位 logits 及归一化框，quota 按各臂保存分数、类号与像素角点；state 为前缀。P06 的 grid 是 C4、C5、位置与网格宽度。P05 的 raw 为 RT logits、归一化框、候选索引及像素结果。各次重抽权重或样本索引均在相应运行下。P11、P19 的 step 是各段本地顺序，不能直接跨段拼接图号。P04 的 probe 读 N40，其中缓存名 128–255 映射到原 train 子集 512–639，而输出 image128–159 属于新 T32，不得混用。
+
+表格由 `render_p.py` 读取前一快照、当前登记、[逐项判据](P-literature.psv)和[复核判断](P-decisions.json)生成。运行 `python3 docs/validation-history/render_p.py` 后检查相关 Markdown 和 CSV 无差异。原 `render.py` 只适用于历史阶段。
+
+### P 阶段的核对基准
+
+本轮 52 份登记，38 份条件对照、9 份材料核验、4 份失败和 P01 一份不完整。合计 407 份登记。当前复原路径下 P 阶段 34,053 条输入、M/N 阶段 19,976 条输入按历史散列核对。按引用次数累计，不能换算成独立样本量。P03、P18 合计 744 组 R50 输出和 P05、P24 合计 744 组 RT 输出通过压缩包完整性核验。P32 单列 291 个旧路径。
+
+独立核验时，在另一 Git 对象库获取研究分支，取同一个 SHA 的全新分离检出。先用 `git fsck --full` 检查对象，再按上面的命令重建登记、核对索引和输入。外部材料是当前云环境同一份已核验源文件，不是重新从不同渠道获取的第二份样本。工作树重建后应无差异。用 `git ls-remote origin refs/heads/studies/detr-recovery refs/pull/10/head` 核对两条引用。P 阶段及历史归档中的普通 Git 分块通过逐文件散列检查。
+
 ## M 与 N 的恢复边界
 
 从研究分支快照 `e62e3465c95b7ca6567ee589cbbf4a22f6340100` 读入 274 次登记。L 阶段及以下旧说明按当时快照保留。以[续核](../DETR-followup.md)、[登记索引](../DETR-run-index.md)和[逐次批注](../DETR-validation-runs.md)为当前入口。
