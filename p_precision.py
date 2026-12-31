@@ -6,7 +6,8 @@ from pathlib import Path
 
 import numpy as np
 from scipy.optimize import brentq
-from scipy.stats import binom, binomtest, nct, t
+from scipy.stats import binom, binomtest, ncf, t, chi2, norm
+from scipy.integrate import quad
 
 from experiment_log import active, emit, native
 
@@ -52,17 +53,38 @@ emit('dispersion', sample_sd=sd, leave_one_out=leave, rate=rate, rate95=list(bou
 def power(n, effect, sigma=sd):
     critical = t.ppf(.975,n-1)
     nc = effect*math.sqrt(n)/sigma
-    return nct.sf(critical,n-1,nc)+nct.cdf(-critical,n-1,nc)
+    v=ncf.sf(critical**2,1,n-1,nc**2)
+    assert np.isfinite(v) and 0 <= v <= 1.0000001
+    return float(v)
+
+
+def crosscheck(n, effect):
+    # T = (Z+nc)/sqrt(V/df). Integrate over a uniform quantile of V.
+    df=n-1
+    critical=t.ppf(.975,df)
+    nc=effect*math.sqrt(n)/sd
+    def integrand(q):
+        v=critical*math.sqrt(chi2.ppf(q,df)/df)
+        return norm.cdf(nc-v)+norm.cdf(-nc-v)
+    check,err=quad(integrand,0,1,epsabs=1e-8)
+    v=power(n,effect)
+    emit('numeric_check', n=n, effect=effect, direct=v, quadrature=check, error=err)
+    assert abs(v-check)<1.e-6
+    return v
 
 
 def needed(d, sigma=sd):
-    lo,hi = 2,10000
+    lo,hi = 2,4
+    while power(hi,d,sigma)<.8:
+        hi*=2
+        assert hi<=16384
     while hi-lo>1:
         mid=(hi+lo)//2
         if power(mid,d,sigma)>=.8:
             hi=mid
         else:
             lo=mid
+    assert power(hi-1,d,sigma)<.8<=power(hi,d,sigma)
     return hi
 
 
@@ -71,6 +93,7 @@ target = needed(delta)
 requirements=[]
 for diff in [.025,delta,.10]:
     n=needed(diff)
+    assert crosscheck(n-1,diff)<.8 <= crosscheck(n,diff)
     m=math.ceil(n/rate)
     while binom.sf(n-1,m,rate)<.9:
         m+=1
@@ -78,6 +101,7 @@ for diff in [.025,delta,.10]:
              rate_lower_batches=math.ceil(n/bound.low), loo_range=[needed(diff,min(leave)),needed(diff,max(leave))])
     requirements.append(res)
     emit('requirement', **res)
+assert requirements[0]["effective"]>target>requirements[2]["effective"]
 projections=[]
 for capacity, prior, role in [(32,0,'128_additional'),(56,0,'reserve128'),(88,0,'reuse_probe'),
                              (88,20,'pool_with_pilot')]:
@@ -86,9 +110,10 @@ for capacity, prior, role in [(32,0,'128_additional'),(56,0,'reserve128'),(88,0,
         n = new+prior
         res=dict(role=role,raw=capacity,assumption=assumption,effective=n,
                  half_width=t.ppf(.975,n-1)*sd/math.sqrt(n),
-                 mde80=brentq(lambda d:power(n,d)-.8,.00001,2.),
+                 mde80=brentq(lambda d:power(n,d)-.8,.00001,8*sd/math.sqrt(n)),
                  power05=power(n,delta),power10=power(n,.1),
                  p_reach_at_pilot=binom.sf(target-prior-1,capacity,rate))
+        assert abs(crosscheck(n,res['mde80'])-.8)<1.e-6
         projections.append(res)
         emit('projection', **res)
 out=native(dict(sd=sd,rate=rate,rate95=list(bound),requirements=requirements,
