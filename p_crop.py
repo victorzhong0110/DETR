@@ -4,8 +4,11 @@ from torchvision.transforms.functional import resize as resize_tensor
 torch.set_num_threads(4)
 net=model()
 data=[]
+offset=64 if cfg['protocol']=='P12B' else 0
+n=128 if offset else 64
+if offset:assert [r['id'] for r in rows]==json.load(open(P['split']))[256:512]
 with torch.inference_mode():
-    for i,r in enumerate(rows[:64]):
+    for i,r in enumerate(rows[offset:offset+n],start=offset):
         x=prep(Image.open(P['images']/r['file_name']).convert('RGB'))
         h,w=x.shape[-2:]
         b,y,area=objects(r)
@@ -40,4 +43,4 @@ s=w@a
 result={}
 for key,v in [('wholePixel',s[:,1:3]-s[:,3:5]),('cropPixel',s[:,5:7]-s[:,7:9]),('highFOV',s[:,1:3]-s[:,5:7]),('lowFOV',s[:,3:5]-s[:,7:9])]:
     result[key]=[v[0],ci(v[1:])]
-report(dict(total=s[0],contrasts=result,events=[np.count_nonzero(a[:,k]!=a[:,j]) for k,j in [(1,3),(5,7),(1,5),(3,7)]]))
+report(dict(strictEvents=[np.count_nonzero(a[:,k]!=a[:,j]) for k,j in [(2,4),(6,8),(2,6),(4,8)]],total=s[0],contrasts=result,events=[np.count_nonzero(a[:,k]!=a[:,j]) for k,j in [(1,3),(5,7),(1,5),(3,7)]]))

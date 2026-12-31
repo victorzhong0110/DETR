@@ -1,0 +1,27 @@
+{
+  "protocol": "P12B",
+  "parent": "20261230T201412Z-efd879999742",
+  "hypotheses": "Q14A",
+  "question": "Q14A 沿用P12真实裁窗与整图、两档目标像素，锁定5/9四角中包含完整标注最多的一个。前64事件不足，预先一次性用下一组128图，不与先前图合并。",
+  "baseline": "原 R50 e632da11 FP32 或原 RT-R50vd，冻结COCO标注及原顺序。",
+  "change": "沿用P12真实裁窗与整图、两档目标像素，锁定5/9四角中包含完整标注最多的一个。前64事件不足，预先一次性用下一组128图，不与先前图合并。",
+  "metric": "共同目标IoU .5/.75，逐图配对差及两阈值各自非零图数。",
+  "decision_rule": "两视野提高像素的宽松与严格命中区间均正，各至少20事件图才支持局部像素路径。高像素整图减裁窗两区间下限均不负且各20事件图才支持替代。使用标注选窗，仅作机制筛查。",
+  "inputs": {
+    "cache": "experiments/runs/20261230T191045Z-24595d6abc30/outputs",
+    "ann": "../data/pann.json",
+    "weights": "../data/model.pth",
+    "images": "../data/pval",
+    "split": "experiments/runs/20261228T193550Z-e19f136dcbcf/outputs/split.json"
+  },
+  "parameters": {
+    "arm": "test"
+  },
+  "seed": 42,
+  "split": "E[64,192)，与P12图号不重叠。用过其他任务。",
+  "dataset": "COCO2017 仅开发，V4000禁止推理、选择和评价。",
+  "external_weights": true,
+  "stop_rule": "CPU≤4线程，预算900秒。名单、散列或数值异常停止。按图配对重抽2000次中央95%区间；事件图不足20不判群体方向。探索性，未校正多重比较。",
+  "kind": "research",
+  "seconds": 900
+}
