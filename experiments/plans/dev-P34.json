@@ -1,0 +1,26 @@
+{
+  "protocol": "P34",
+  "parent": "20261230T191954Z-39a58eed89f8",
+  "hypotheses": "F37A",
+  "question": "F37A 能否在余下训练池里用新批提高整头梯度方向的可判别性？",
+  "baseline": "N40 与 P04 的 32 批、20 个实际改配批，均排除 E07 定阈值的前32图。旧整头点估计不作目标。",
+  "change": "按 T512/P128 原序核对 E07、M40、N40、P04 的图和批界。只用已封存的20批差值估标准差和改配率，留一敏感性；不取新图、不改阈值。需同尺度独立整头批。",
+  "metric": "固定探针，批独立同方差正态近似，双侧5%非中心t达到80%功效的最小差和所需批数，t半宽，改配率精确区间和二项容量。按单位更新在单位探针方向上多投影1/20即0.05作为启动短训筛查的最小关心差；0.025、0.10仅敏感性。不是AP门槛。",
+  "decision_rule": "目标0.05。另留128探针后56批的预期有效数能达到目标再考虑独立整头复核。若仅88批可达，仅容许固定旧探针的条件复核。旧20批合并仅列精度，不用于过门槛。上限不足或仅大效应可见即停止，不改变F37A判定。",
+  "inputs": {
+    "subset": "experiments/runs/20261228T201819Z-c535523b0ec1/outputs/subset.json",
+    "n40": "experiments/runs/20261230T074149Z-04fef2c1cbde/outputs",
+    "p04": "experiments/runs/20261230T191954Z-39a58eed89f8/outputs",
+    "m40": "experiments/runs/20261229T233657Z-06a3bac68522/outputs",
+    "threshold": "docs/DETR-phase-3-5.md"
+  },
+  "parameters": {
+    "delta": 0.05
+  },
+  "seed": 42,
+  "split": "train子集[0,640)，候选整头[160,512)，备选探针[384,512)，原探针[512,640)。无val。",
+  "dataset": "COCO train2017 原子集和已归档结果。",
+  "external_weights": false,
+  "stop_rule": "单CPU 120秒，输入错位或原均值不符即停。预估不保证非正态、共同探针或跨权重的实际功效。",
+  "kind": "research"
+}
