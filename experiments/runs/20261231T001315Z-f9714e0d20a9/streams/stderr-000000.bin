@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/DETR/p_stability.py", line 26, in <module>
+    s=p[1,j,c]
+      ~^^^^^^^
+IndexError: shape mismatch: indexing arrays could not be broadcast together with shapes (100,) (91,) 
